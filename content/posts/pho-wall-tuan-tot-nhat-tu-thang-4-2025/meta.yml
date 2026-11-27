@@ -1,0 +1,27 @@
+type: article
+publish_at: '2026-11-28T06:00:00Z'
+edition: '2026-11-28'
+hold: false
+pick: true
+analysis: false
+category: market
+rank: 1
+read_minutes: 4
+image_alt:
+  vi: Biểu đồ mức tăng trong tuần và trong tháng 11 của S&P 500, Nasdaq và Dow Jones
+  en: Chart of weekly and November changes for the S&P 500, Nasdaq and Dow Jones
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: JBizNews, The Company Chronicle, AP.'
+  en: 'Graphic: Prim. Data: JBizNews, The Company Chronicle, AP.'
+sources:
+- title: 'JBizNews: US stocks close sharply higher in shortened Black Friday session'
+  url: https://jbiznews.com/u-s-stocks-close-sharply-higher-in-shortened-black-friday-session-and-post-big-weekly-gains-dow-jones-industrial-average-up-1-18-sp-500-up-1-60-nasdaq-composite-up-2-31/
+- title: 'The Company Chronicle: Stocks close, S&P 500 +1.6%, Nasdaq +2.3% in a half-day'
+  url: https://thecompanychronicle.com/story/stocks-close-sp500-up-1-6-percent-nasdaq-up-2-3-percent-vix-24-half-day-november-27-2026
+- title: 'AP via Times Leader: Stocks jump to close out Wall Street''s best week in more than a year'
+  url: https://www.timesleader.com/business/1766634/stocks-jump-to-close-out-an-erratic-week-that-was-also-wall-streets-best-in-more-than-a-year
+- title: 'Stock Titan: Stock market today, 27/11/2026'
+  url: https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026
+- title: 'Forbes: Stock futures surge as battered AI shares rebound'
+  url: https://www.forbes.com/sites/siladityaray/2026/11/27/stock-futures-surge-as-battered-ai-shares-rebound-ahead-of-shorterned-friday-trading/
+image: graphic-{lang}.svg

@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-11-28T06:00:00Z'
+edition: '2026-11-28'
+hold: false
+pick: false
+analysis: true
+category: tech
+rank: 2
+read_minutes: 5
+image_alt:
+  vi: Biểu đồ mức tăng của Sandisk, Anthropic, Micron, AMD, Broadcom và Nvidia ngày 27/11
+  en: Chart of 27 November gains for Sandisk, Anthropic, Micron, AMD, Broadcom and Nvidia
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Stock Titan, Current Logic, AP.'
+  en: 'Graphic: Prim. Data: Stock Titan, Current Logic, AP.'
+low_reliability:
+  vi: Mức tăng của AMD và lý do tăng của Sandisk, Micron chỉ đến từ một bản tổng hợp thị trường; tin cổ phiếu bán dẫn Trung Quốc tăng kỷ lục được dẫn lại qua nguồn thứ cấp.
+  en: AMD's gain and the reasons given for Sandisk's and Micron's moves come from a single market recap; the record jump in Chinese chip stocks is relayed by secondary sources.
+sources:
+- title: 'Stock Titan: Stock market today, 27/11/2026'
+  url: https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026
+- title: 'Current Logic: Dispersion Brief, 27/11/2026'
+  url: https://currentlogic.substack.com/p/dispersion-brief-nov-27-2026
+- title: 'AP via Times Leader: Stocks jump to close out an erratic week'
+  url: https://www.timesleader.com/business/1766634/stocks-jump-to-close-out-an-erratic-week-that-was-also-wall-streets-best-in-more-than-a-year
+- title: 'Forbes: Stock futures surge as battered AI shares rebound'
+  url: https://www.forbes.com/sites/siladityaray/2026/11/27/stock-futures-surge-as-battered-ai-shares-rebound-ahead-of-shorterned-friday-trading/
+- title: 'Distill Intelligence: Semiconductors & AI chips weekly briefing'
+  url: https://www.distillintelligence.com/briefings/semiconductors-ai-chips-2026-11-27
+image: graphic-{lang}.svg

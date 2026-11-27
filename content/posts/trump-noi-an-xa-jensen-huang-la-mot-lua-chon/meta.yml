@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-11-28T06:00:00Z'
+edition: '2026-11-28'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 11
+read_minutes: 1
+sources:
+- title: 'Tom''s Hardware: Trump says a pardon for Jensen Huang is ''always an option'''
+  url: https://www.tomshardware.com/tech-industry/big-tech/trump-says-a-pardon-for-nvidia-ceo-jensen-huang-is-always-an-option-urges-him-not-to-plead-the-fifth-ahead-of-house-committee-grilling
+- title: 'Quartz: Trump says pardon for Nvidia CEO Jensen Huang is an option'
+  url: https://qz.com/trump-pardon-option-nvidia-ceo-jensen-huang-112426
+- title: 'Daily Caller: Trump says pardoning Jensen Huang is ''always an option'''
+  url: https://dailycaller.com/2026/11/24/trump-jensen-huang-pardon-nvidia-congress-testimony/

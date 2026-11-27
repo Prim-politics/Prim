@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-11-28T06:00:00Z'
+edition: '2026-11-28'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 13
+read_minutes: 1
+sources:
+- title: 'AP via KSAT: Asian shares mostly rise ahead of Wall Street''s reopening'
+  url: https://www.ksat.com/business/2026/11/27/asian-shares-mostly-rise-ahead-of-wall-streets-reopening-after-thanksgiving/
+- title: 'TMGM: Daily financial breakfast, 27/11/2026'
+  url: https://www.tmgm.com/en/analysis/market-insight/morning-brief-2026-11-26
+- title: 'Current Logic: Dispersion Brief, 27/11/2026'
+  url: https://currentlogic.substack.com/p/dispersion-brief-nov-27-2026

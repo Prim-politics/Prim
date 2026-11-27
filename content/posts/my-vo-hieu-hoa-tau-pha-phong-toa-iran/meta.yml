@@ -1,0 +1,26 @@
+type: article
+publish_at: '2026-11-28T06:00:00Z'
+edition: '2026-11-28'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 5
+read_minutes: 3
+image_alt:
+  vi: Dòng thời gian cuộc phong tỏa cảng Iran của Mỹ từ tháng 4 đến 26/11/2026
+  en: Timeline of the US blockade of Iranian ports from April to 26 November 2026
+image_credit:
+  vi: 'Đồ họa: Prim.'
+  en: 'Graphic: Prim.'
+low_reliability:
+  vi: Tuyên bố của IRGC về tàu trúng thủy lôi chưa được kiểm chứng; lời đe dọa của chỉ huy hải quân Iran hiện chỉ có một nguồn đưa tin.
+  en: The IRGC claim that a tanker hit a mine is unverified; the Iranian navy commander's threat is reported by a single outlet.
+sources:
+- title: 'AP via KSAT: US military says it disabled another ship that tried to breach naval blockade'
+  url: https://www.ksat.com/news/politics/2026/11/27/us-military-says-it-disabled-another-ship-that-tried-to-breach-naval-blockade-on-iranian-ports/
+- title: 'Al Jazeera: US military says it disabled merchant ship trying to breach Iran blockade'
+  url: https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade
+- title: 'The Washington Times: US military says it disabled another ship'
+  url: https://www.washingtontimes.com/news/2026/nov/27/us-military-says-disabled-another-ship-attempted-breach-naval/
+image: graphic-{lang}.svg

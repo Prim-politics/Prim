@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-11-28T06:00:00Z'
+edition: '2026-11-28'
+hold: false
+pick: false
+analysis: true
+category: market
+rank: 6
+read_minutes: 4
+image_alt:
+  vi: Thẻ lãi suất hiện hành của Fed, ECB, BOJ và BoE cùng ngày họp tháng 12
+  en: Cards showing current Fed, ECB, BOJ and BoE policy rates and December meeting dates
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: IC Markets, Trading Economics, Forbes.'
+  en: 'Graphic: Prim. Data: IC Markets, Trading Economics, Forbes.'
+low_reliability:
+  vi: Số lạm phát của Pháp và Tây Ban Nha cùng xác suất BOJ tăng lãi suất (khoảng 71%) hiện chỉ có một nguồn thứ cấp.
+  en: The French and Spanish inflation figures and the roughly 71% probability of a BOJ hike each come from a single secondary source.
+sources:
+- title: 'Forbes: Stock futures surge as battered AI shares rebound (CME FedWatch)'
+  url: https://www.forbes.com/sites/siladityaray/2026/11/27/stock-futures-surge-as-battered-ai-shares-rebound-ahead-of-shorterned-friday-trading/
+- title: 'The Concept Trader: Market snapshot, 27/11/2026'
+  url: https://prop.theconcepttrader.com/market-snapshot-november-27th-2026/
+- title: 'FXNX: Tokyo inflation edges up in November'
+  url: https://fxnx.com/en/analysis/tokyo-inflation-edges-up-in-november-but-comes-in-a-touch-under-forecasts-ahead-of-the-boj-febdeea8
+- title: 'XTB: Inflation in Europe surprises to the downside, 27/11/2026'
+  url: https://www.xtb.com/int/market-analysis/news-and-research/economic-calendar-inflation-in-europe-surprises-to-the-downside-27-11-2026
+- title: 'IC Markets: Europe fundamental forecast, 27/11/2026'
+  url: https://www.ic.com/blog/europe-fundamental-forecast-27-november-2026-ic/
+image: graphic-{lang}.svg

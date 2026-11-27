@@ -1,0 +1,259 @@
+{
+ "date": "2026-11-27",
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.297,49",
+      "en": "7,297.49"
+     },
+     "change": {
+      "vi": "+1,60%",
+      "en": "+1.60%"
+     },
+     "note": {
+      "vi": "Phiên nửa ngày; tuần +5,6%",
+      "en": "Half-day session; week +5.6%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "24.129,50",
+      "en": "24,129.50"
+     },
+     "change": {
+      "vi": "+2,31%",
+      "en": "+2.31%"
+     },
+     "note": {
+      "vi": "Tuần +6,7%; tháng 11 −5,1%",
+      "en": "Week +6.7%; November −5.1%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "50.774,94",
+      "en": "50,774.94"
+     },
+     "change": {
+      "vi": "+1,18%",
+      "en": "+1.18%"
+     },
+     "note": {
+      "vi": "+592 điểm",
+      "en": "+592 points"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "58.711,11",
+      "en": "58,711.11"
+     },
+     "change": {
+      "vi": "+2,1%",
+      "en": "+2.1%"
+     },
+     "note": {
+      "vi": "Theo AP",
+      "en": "Per AP"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "22.694,77",
+      "en": "22,694.77"
+     },
+     "change": {
+      "vi": "+2,1%",
+      "en": "+2.1%"
+     },
+     "note": {
+      "vi": "Theo AP",
+      "en": "Per AP"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.606,49",
+      "en": "3,606.49"
+     },
+     "change": {
+      "vi": "+3,7%",
+      "en": "+3.7%"
+     },
+     "note": {
+      "vi": "TMGM ghi +2,95%",
+      "en": "TMGM gives +2.95%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "643,85",
+      "en": "643.85"
+     },
+     "change": {
+      "vi": "+1,0%",
+      "en": "+1.0%"
+     },
+     "note": {
+      "vi": "Tuần tăng mạnh nhất từ giữa tháng 5",
+      "en": "Best week since mid-May"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE)",
+      "en": "Brent crude (ICE)"
+     },
+     "value": {
+      "vi": "95,44",
+      "en": "95.44"
+     },
+     "change": {
+      "vi": "−1,2%",
+      "en": "−1.2%"
+     },
+     "note": {
+      "vi": "Tuần +3%",
+      "en": "Week +3%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX)",
+      "en": "WTI crude (NYMEX)"
+     },
+     "value": {
+      "vi": "83,08",
+      "en": "83.08"
+     },
+     "change": {
+      "vi": "−0,7%",
+      "en": "−0.7%"
+     },
+     "note": {
+      "vi": "So với 25/11",
+      "en": "Versus 25 Nov"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng giao ngay (USD/oz)",
+      "en": "Spot gold (USD/oz)"
+     },
+     "value": {
+      "vi": "3.653,53",
+      "en": "3,653.53"
+     },
+     "change": {
+      "vi": "+2,43%",
+      "en": "+2.43%"
+     },
+     "note": {
+      "vi": "Tuần +3,25%",
+      "en": "Week +3.25%"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "≈ 159,43",
+      "en": "≈ 159.43"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Phiên châu Á",
+      "en": "Asian session"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "≈ 1,0967",
+      "en": "≈ 1.0967"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Phiên châu Á",
+      "en": "Asian session"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.152",
+      "en": "25,152"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN, +6 đồng",
+      "en": "SBV central rate, +6 dong"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "vi": "Nguồn: JBizNews, The Company Chronicle, AP, Reuters, Irish Times, Wallstreetcn qua Longbridge, The Concept Trader. Ngày 26/11 sàn Mỹ nghỉ lễ; ngày 27/11 là phiên nửa ngày.",
+  "en": "Sources: JBizNews, The Company Chronicle, AP, Reuters, Irish Times, Wallstreetcn via Longbridge, The Concept Trader. US markets were closed on 26 Nov; 27 Nov was a half-day session."
+ }
+}

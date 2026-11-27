@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-11-28T06:00:00Z'
+edition: '2026-11-28'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 3
+read_minutes: 4
+image_alt:
+  vi: 'Thẻ số liệu: Brent 95,44, WTI 83,08, xăng 3,55 và diesel 5,70 USD/gallon'
+  en: 'Stat cards: Brent 95.44, WTI 83.08, gasoline 3.55 and diesel 5.70 dollars a gallon'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Reuters, AAA.'
+  en: 'Graphic: Prim. Data: Reuters, AAA.'
+low_reliability:
+  vi: Tin OPEC+ giữ nguyên hạn mức dựa trên nguồn giấu tên; vụ tấn công Ras Tanura mới là tuyên bố, chưa được xác nhận độc lập.
+  en: The OPEC+ quota report rests on unnamed sources; the Ras Tanura attack is a claim not yet independently confirmed.
+sources:
+- title: 'Reuters via AOL: Oil notches first weekly gain in November on supply fears'
+  url: https://www.aol.com/articles/brent-trades-near-months-high-015047000.html
+- title: 'The Circuitry: Brent settles Friday at $95.44 and WTI at $83.08'
+  url: https://thecircuitry.to/article/brent-settles-friday-at-9544-and-wti-at-8308-mwzhz7en
+- title: 'Political.org: Oil posts first weekly gain of November'
+  url: https://political.org/2026/11/27/oil-posts-first-weekly-gain-of-november-as-attacks-on-tankers-and-saudi-facilities-revive-supply-fears/
+- title: 'AAA: National average gas prices'
+  url: https://gasprices.aaa.com/
+- title: 'Energy News Beat: Wright says US diesel will keep falling'
+  url: https://energynewsbeat.co/crude-oil/wright-says-u-s-diesel-will-keep-falling-the-national-average-is-5-82-and-inventories-are-still-tight/
+image: graphic-{lang}.svg

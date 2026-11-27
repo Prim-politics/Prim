@@ -1,0 +1,15 @@
+type: brief
+publish_at: '2026-11-28T06:00:00Z'
+edition: '2026-11-28'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 16
+read_minutes: 1
+low_reliability:
+  vi: Tin này Prim đọc qua một nguồn thứ cấp dẫn Bloomberg và hồ sơ 6-K của Bradesco.
+  en: Prim read this via one secondary source citing Bloomberg and Bradesco's 6-K filing.
+sources:
+- title: 'Stock Titan: Stock market today, 27/11/2026'
+  url: https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026

@@ -1,0 +1,25 @@
+type: article
+publish_at: '2026-11-28T06:00:00Z'
+edition: '2026-11-28'
+hold: false
+pick: true
+analysis: true
+category: geo
+rank: 4
+read_minutes: 5
+image_alt:
+  vi: Biểu đồ mức thuế Section 301 tối đa Mỹ đề xuất với các nền kinh tế, Việt Nam cao nhất 35%
+  en: Chart of the maximum Section 301 tariffs proposed by the US, with Vietnam highest at 35%
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: USTR, Baker McKenzie.'
+  en: 'Graphic: Prim. Data: USTR, Baker McKenzie.'
+sources:
+- title: 'USTR: Determinations and proposed actions in 14 Section 301 investigations'
+  url: https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural
+- title: 'Baker McKenzie: USTR proposes Section 301 tariffs on 14 economies'
+  url: https://globalimportblog.bakermckenzie.com/2026/11/25/us-ustr-proposes-section-301-tariffs-on-14-economies-over-structural-excess-capacity/
+- title: 'Flexport: USTR proposes Section 301 tariffs on 14 economies'
+  url: https://www.flexport.com/blog/ustr-proposes-section-301-tariffs-on-14-economies/
+- title: 'The Vietnamese Magazine: US proposes up to 35% tariffs on Vietnam'
+  url: https://thevietnamese.org/2026/11/u-s-proposes-up-to-35-tariffs-on-viet-nam-over-workers-rights-and-trade-surplus/
+image: graphic-{lang}.svg

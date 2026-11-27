@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-11-28T06:00:00Z'
+edition: '2026-11-28'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 14
+read_minutes: 1
+low_reliability:
+  vi: Giá chốt của Stoxx 600 và FTSE 100 hiện chỉ có một nguồn (Reuters qua Irish Times).
+  en: The Stoxx 600 and FTSE 100 closes come from a single source (Reuters via the Irish Times).
+sources:
+- title: 'Irish Times (Reuters): European shares log strong weekly gains as markets await Spanish election'
+  url: https://www.irishtimes.com/business/2026/11/27/european-shares-log-strong-weekly-gains-as-markets-await-spanish-election/
+- title: 'The Edge: Europe market wrap, 27/11/2026'
+  url: https://edgeconsultancykw.com/europe-market-wrap-27-november-2026/

@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-11-28T06:00:00Z'
+edition: '2026-11-28'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 12
+read_minutes: 1
+low_reliability:
+  vi: Tin này Prim chỉ đọc được qua bản tóm tắt của Political Wire dẫn Washington Post; chưa đọc được bài gốc.
+  en: Prim could only read this via Political Wire's summary of a Washington Post report, not the original.
+sources:
+- title: 'Political Wire: White House moves to speed Trump projects'
+  url: https://politicalwire.com/2026/11/27/white-house-moves-to-speed-trump-projects/
+- title: 'The Washington Post: White House to speed Trump projects with special meeting'
+  url: https://www.washingtonpost.com/politics/2026/11/27/white-house-speed-trump-projects-with-special-meeting-ahead-new-congress/
