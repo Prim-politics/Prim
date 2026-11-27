@@ -393,7 +393,7 @@ def build_archive(live, lang):
 
 TV_SYMBOLS = [
     ("FOREXCOM:SPXUSD", "S&P 500"), ("FOREXCOM:DJI", "Dow Jones"), ("FOREXCOM:NSXUSD", "Nasdaq 100"),
-    ("TVC:NI225", "Nikkei 225"), ("TVC:HSI", "Hang Seng"), ("OANDA:XAUUSD", "Gold"),
+    ("OANDA:JP225USD", "Nikkei 225"), ("OANDA:HK33HKD", "Hang Seng"), ("OANDA:XAUUSD", "Gold"),
     ("TVC:UKOIL", "Brent"), ("TVC:USOIL", "WTI"), ("FX_IDC:USDVND", "USD/VND"),
 ]
 
