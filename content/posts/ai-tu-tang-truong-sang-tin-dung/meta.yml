@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-11-27T06:00:00Z'
+edition: '2026-11-27'
+hold: false
+pick: false
+analysis: true
+category: tech
+rank: 6
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Bốn chỉ báo căng thẳng tín dụng liên quan đến AI
+  en: Four AI-related credit stress indicators
+image_credit:
+  vi: 'Đồ họa: Prim.'
+  en: 'Graphic: Prim.'
+low_reliability:
+  vi: Một số số liệu (CDS, lợi suất trái phiếu CoreWeave, giá thuê GPU) chỉ đến từ một bản tổng hợp dẫn mạng xã hội.
+  en: Some figures (CDS, CoreWeave bond yield, GPU rental prices) come only from a single aggregator citing social media.
+sources:
+- title: 'AP via BNN Bloomberg: Global stocks rise and tech shares rebound as US closes for Thanksgiving'
+  url: https://www.bnnbloomberg.ca/markets/2026/11/26/global-stocks-rise-and-tech-shares-rebound-as-us-closes-for-thanksgiving/
+- title: 'Forbes: Stock futures surge as battered AI shares rebound'
+  url: https://www.forbes.com/sites/siladityaray/2026/11/27/stock-futures-surge-as-battered-ai-shares-rebound-ahead-of-shorterned-friday-trading/
+- title: 'FX.co: US Market News Digest, 26/11/2026'
+  url: https://www.fx.co/en/analysis/464901
+- title: 'Tickmill: Daily Market Outlook, 26/11/2026'
+  url: https://www.tickmill.com/blog/daily-market-outlook-november-26-2026
+- title: No1's Daily Digest, 26/11/2026 (mostly social-media sourced)
+  url: https://no1sdailydigest.substack.com/p/daily-digest-2026-11-26

@@ -1,0 +1,15 @@
+type: brief
+publish_at: '2026-11-27T06:00:00Z'
+edition: '2026-11-27'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 14
+read_minutes: 1
+sources:
+- title: No1's Daily Digest, 26/11/2026 (mostly social-media sourced)
+  url: https://no1sdailydigest.substack.com/p/daily-digest-2026-11-26
+low_reliability:
+  vi: Tin này chỉ có một nguồn tổng hợp dẫn mạng xã hội, độ tin cậy chưa cao.
+  en: This story relies on a single aggregator citing social media and is not yet verified.

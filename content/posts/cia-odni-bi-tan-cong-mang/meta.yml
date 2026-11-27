@@ -1,0 +1,15 @@
+type: brief
+publish_at: '2026-11-27T06:00:00Z'
+edition: '2026-11-27'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 13
+read_minutes: 1
+sources:
+- title: 'Nocta: Daily Brief, 26/11/2026'
+  url: https://noctaaa.substack.com/p/daily-brief-thursday-26-november-2026
+low_reliability:
+  vi: Tin này chỉ có một nguồn thứ cấp, độ tin cậy chưa cao.
+  en: This story relies on a single secondary source and is not yet verified.

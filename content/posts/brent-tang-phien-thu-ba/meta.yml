@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-11-27T06:00:00Z'
+edition: '2026-11-27'
+hold: false
+pick: true
+analysis: false
+category: market
+rank: 1
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ giá Brent tăng từ 89,37 lên 96,57 USD/thùng
+  en: Chart of Brent rising from 89.37 to 96.57 dollars a barrel
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: ICE qua Reuters.'
+  en: 'Graphic: Prim. Data: ICE via Reuters.'
+low_reliability:
+  vi: Tin hai tàu dầu trúng thủy lôi gần Hormuz hiện chỉ dựa trên tuyên bố của IRGC, chưa có xác nhận độc lập.
+  en: The report of two tankers hitting mines near Hormuz rests only on an IRGC statement and has not been independently confirmed.
+sources:
+- title: 'GSM Global News (Reuters): Brent settles at $96.57'
+  url: https://gsmglobalnews.com/article/d20261126-brent96571.html
+- title: 'The Library: Futures & Options Market Report, 26/11/2026'
+  url: https://thelibraryestate.com/futures-options-market-report-brent-settles-higher-on-gulf-supply-claims-as-u-s-markets-sit-closed-for-thanksgiving-nov-26-2026/
+- title: 'The Edge: Commodities Wrap, 26/11/2026'
+  url: https://edgeconsultancykw.com/commodities-wrap-26-november-2026/
+- title: 'CMB News: WTI and Brent rally as front curve turns steeply backwardated'
+  url: https://commodity-board.com/wti-and-brent-rally-at-front-curve-turns-steeply-backwardated
+- title: 'AAA: Gas prices'
+  url: https://gasprices.aaa.com/

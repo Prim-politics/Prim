@@ -1,0 +1,23 @@
+type: article
+publish_at: '2026-11-27T06:00:00Z'
+edition: '2026-11-27'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 2
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Đồ họa: kinh phí chiến tranh và Quốc hội mới cùng hội tụ vào tháng 1/2027'
+  en: 'Graphic: war funding and the new Congress converge in January 2027'
+image_credit:
+  vi: 'Đồ họa: Prim.'
+  en: 'Graphic: Prim.'
+sources:
+- title: Political Wire (citing WSJ, NYT, Washington Post, Axios, CNN, Politico)
+  url: https://politicalwire.com/
+- title: 'Times of Israel: liveblog, 26/11/2026'
+  url: https://timesofisrael.com/liveblog-november-26-2026
+- title: 'Nocta: Daily Brief, 26/11/2026'
+  url: https://noctaaa.substack.com/p/daily-brief-thursday-26-november-2026

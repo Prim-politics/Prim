@@ -1,0 +1,259 @@
+{
+ "date": "2026-11-26",
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.182,78",
+      "en": "7,182.78"
+     },
+     "change": {
+      "vi": "−0,25%",
+      "en": "−0.25%"
+     },
+     "note": {
+      "vi": "Chốt 25/11; Mỹ nghỉ Lễ Tạ ơn 26/11",
+      "en": "25 Nov close; US closed for Thanksgiving"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "23.585,80",
+      "en": "23,585.80"
+     },
+     "change": {
+      "vi": "−0,62%",
+      "en": "−0.62%"
+     },
+     "note": {
+      "vi": "Chốt 25/11",
+      "en": "25 Nov close"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "50.182,95",
+      "en": "50,182.95"
+     },
+     "change": {
+      "vi": "+0,33%",
+      "en": "+0.33%"
+     },
+     "note": {
+      "vi": "Chốt 25/11, kỷ lục mới",
+      "en": "25 Nov close, record high"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "57.499,16",
+      "en": "57,499.16"
+     },
+     "change": {
+      "vi": "+0,9%",
+      "en": "+0.9%"
+     },
+     "note": {
+      "vi": "SoftBank +7,3%",
+      "en": "SoftBank +7.3%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "22.226,88",
+      "en": "22,226.88"
+     },
+     "change": {
+      "vi": "+1,2%",
+      "en": "+1.2%"
+     },
+     "note": {
+      "vi": "Chấm dứt chuỗi 7 phiên giảm",
+      "en": "Ends a 7-session losing streak"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.476,88",
+      "en": "3,476.88"
+     },
+     "change": {
+      "vi": "≈ 0,0%",
+      "en": "≈ 0.0%"
+     },
+     "note": {
+      "vi": "Đi ngang",
+      "en": "Flat"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "636,98",
+      "en": "636.98"
+     },
+     "change": {
+      "vi": "+1,8%",
+      "en": "+1.8%"
+     },
+     "note": {
+      "vi": "Phiên tăng thứ 2 trong 9 phiên",
+      "en": "Second gain in nine sessions"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE)",
+      "en": "Brent crude (ICE)"
+     },
+     "value": {
+      "vi": "96,57",
+      "en": "96.57"
+     },
+     "change": {
+      "vi": "+2,07%",
+      "en": "+2.07%"
+     },
+     "note": {
+      "vi": "Tăng phiên thứ 3 liên tiếp",
+      "en": "Third straight gain"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX)",
+      "en": "WTI crude (NYMEX)"
+     },
+     "value": {
+      "vi": "≈ 84,9",
+      "en": "≈ 84.9"
+     },
+     "change": {
+      "vi": "+1,5%",
+      "en": "+1.5%"
+     },
+     "note": {
+      "vi": "Giao dịch cuối, không có giá chốt",
+      "en": "Last trade, no settlement (holiday)"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng (USD/oz)",
+      "en": "Gold (USD/oz)"
+     },
+     "value": {
+      "vi": "≈ 3.571–3.582",
+      "en": "≈ 3,571–3,582"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Giá theo thời điểm",
+      "en": "Spot, not a settlement"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "159,30",
+      "en": "159.30"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Sát mốc 160",
+      "en": "Close to 160"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "1,0968",
+      "en": "1.0968"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "",
+      "en": ""
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "—",
+      "en": "—"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Chưa có số liệu ngày này",
+      "en": "No data for this day"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "vi": "Nguồn: AP qua BNN Bloomberg, ICE qua Reuters, Kitco, Eurasia Business News. Ngày 26/11 sàn Mỹ đóng cửa nên chỉ số Mỹ là giá chốt 25/11.",
+  "en": "Sources: AP via BNN Bloomberg, ICE via Reuters, Kitco, Eurasia Business News. US markets were closed on 26 Nov, so US indices show the 25 Nov close."
+ }
+}

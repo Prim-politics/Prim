@@ -1,0 +1,23 @@
+type: article
+publish_at: '2026-11-27T06:00:00Z'
+edition: '2026-11-27'
+hold: false
+pick: false
+analysis: true
+category: market
+rank: 4
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ cột: GDP quý 3 ước tính 3,4%, dự báo 3,5%, số sửa đổi 4,3%'
+  en: 'Bar chart: Q3 GDP earlier estimate 3.4%, forecast 3.5%, revised 4.3%'
+image_credit:
+  vi: 'Đồ họa: Prim.'
+  en: 'Graphic: Prim.'
+sources:
+- title: 'Daily Beast: Trump''s Thanksgiving message'
+  url: https://www.thedailybeast.com/crazed-trump-80-explodes-in-deranged-thanksgiving-message
+- title: Political Wire (citing WSJ, NYT, Washington Post, Axios, CNN, Politico)
+  url: https://politicalwire.com/
+- title: 'JournalArta: S&P 500 slips as tariff proposals and inflation rattle Wall Street'
+  url: https://www.journalarta.com/en/2026/11/26/sp-500-slips-as-tariff-proposals-and-inflation-rattle-wall-street/

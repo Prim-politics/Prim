@@ -1,0 +1,25 @@
+type: article
+publish_at: '2026-11-27T06:00:00Z'
+edition: '2026-11-27'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 5
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: Bảng tín hiệu lãi suất của Fed, BOK, ECB, BoE, BOJ và RBA
+  en: Rate signals from the Fed, BOK, ECB, BoE, BOJ and RBA
+image_credit:
+  vi: 'Đồ họa: Prim.'
+  en: 'Graphic: Prim.'
+sources:
+- title: 'Eurasia Business News: Stock Markets Today, 26/11/2026'
+  url: https://eurasiabusinessnews.com/2026/11/27/stock-markets-today-november-26-2026-european-and-asian-stocks-rally-as-tariff-fears-ease/
+- title: 'AP via BNN Bloomberg: Global stocks rise and tech shares rebound as US closes for Thanksgiving'
+  url: https://www.bnnbloomberg.ca/markets/2026/11/26/global-stocks-rise-and-tech-shares-rebound-as-us-closes-for-thanksgiving/
+- title: 'Tickmill: Daily Market Outlook, 26/11/2026'
+  url: https://www.tickmill.com/blog/daily-market-outlook-november-26-2026
+- title: 'Reuters via Yahoo Finance: Wall St futures surge'
+  url: https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-surge-investors-073405748.html

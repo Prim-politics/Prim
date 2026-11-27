@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-11-27T06:00:00Z'
+edition: '2026-11-27'
+hold: false
+pick: true
+analysis: true
+category: tech
+rank: 3
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian các mốc chính của vụ Nvidia từ 29/10 đến đầu tháng 12
+  en: Timeline of the Nvidia affair from 29 October to early December
+image_credit:
+  vi: 'Đồ họa: Prim.'
+  en: 'Graphic: Prim.'
+low_reliability:
+  vi: Số liệu CDS và thông tin về hồ sơ xin phép xuất khẩu chip đến từ một bản tổng hợp dẫn mạng xã hội, chưa được xác minh.
+  en: The CDS figure and the details on chip export licence filings come from a single aggregator citing social media and are unverified.
+sources:
+- title: 'TechCrunch: Is Alice Huang a spy or not?'
+  url: https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/
+- title: Political Wire (citing WSJ, NYT, Washington Post, Axios, CNN, Politico)
+  url: https://politicalwire.com/
+- title: 'Daily Beast: Trump''s Thanksgiving message'
+  url: https://www.thedailybeast.com/crazed-trump-80-explodes-in-deranged-thanksgiving-message
+- title: 'Nocta: Daily Brief, 26/11/2026'
+  url: https://noctaaa.substack.com/p/daily-brief-thursday-26-november-2026
+- title: No1's Daily Digest, 26/11/2026 (mostly social-media sourced)
+  url: https://no1sdailydigest.substack.com/p/daily-digest-2026-11-26
