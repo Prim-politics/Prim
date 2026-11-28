@@ -1,12 +1,12 @@
-type: brief
+type: article
 publish_at: '2026-11-28T06:00:00Z'
 edition: '2026-11-28'
 hold: false
 pick: false
-analysis: false
+analysis: true
 category: market
-rank: 15
-read_minutes: 1
+rank: 8
+read_minutes: 6
 low_reliability:
   vi: Giá kim loại lấy từ một hãng tin tổng hợp (Wallstreetcn qua Longbridge); các bản tin khác nhau về giá hợp đồng tương lai.
   en: Metal prices come from one aggregator (Wallstreetcn via Longbridge); reports differ on futures prices.
@@ -17,3 +17,16 @@ sources:
   url: https://longbridge.com/en/news/307063612
 - title: 'Gold Stock Canada: Post-market summary for precious metals, 27/11/2026'
   url: https://goldstockcanada.com/news/post-market-summary-for-precious-metals-november-27-2026-3452
+- title: 'Stocktwits: GLD, SLV sink to near 14-month lows'
+  url: https://stocktwits.com/news-articles/markets/equity/gld-slv-sink-to-near-14-month-lows-gold-silver-prices/cNbXzasR9LJ
+- title: 'StoneX: Gold and silver forecast, stretched dollar'
+  url: https://www.stonex.com/en-gb/news-and-analysis/gold-and-silver-forecast-stretched-dollar-leaves-xau-and-xag-in-need-of-a-reversal-2026-11-19/
+- title: 'Money Metals: Gold and silver get slammed again'
+  url: https://www.moneymetals.com/news/2026/11/16/gold-and-silver-get-slammed-again-heres-whats-happening-005378
+image_alt:
+  vi: Thẻ số liệu giá vàng, bạc, đồng ngày 27/11 và đáy của vàng ngày 25/11
+  en: Stat cards for gold, silver and copper on 27 November and gold's 25 November low
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Wallstreetcn qua Longbridge.'
+  en: 'Graphic: Prim. Data: Wallstreetcn via Longbridge.'
+image: graphic-{lang}.svg

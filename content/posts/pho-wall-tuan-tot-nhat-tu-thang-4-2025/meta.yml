@@ -3,10 +3,10 @@ publish_at: '2026-11-28T06:00:00Z'
 edition: '2026-11-28'
 hold: false
 pick: true
-analysis: false
+analysis: true
 category: market
 rank: 1
-read_minutes: 4
+read_minutes: 7
 image_alt:
   vi: Biểu đồ mức tăng trong tuần và trong tháng 11 của S&P 500, Nasdaq và Dow Jones
   en: Chart of weekly and November changes for the S&P 500, Nasdaq and Dow Jones

@@ -1,12 +1,12 @@
-type: brief
+type: article
 publish_at: '2026-11-28T06:00:00Z'
 edition: '2026-11-28'
 hold: false
 pick: false
-analysis: false
+analysis: true
 category: tech
-rank: 11
-read_minutes: 1
+rank: 7
+read_minutes: 6
 sources:
 - title: 'Tom''s Hardware: Trump says a pardon for Jensen Huang is ''always an option'''
   url: https://www.tomshardware.com/tech-industry/big-tech/trump-says-a-pardon-for-nvidia-ceo-jensen-huang-is-always-an-option-urges-him-not-to-plead-the-fifth-ahead-of-house-committee-grilling
@@ -14,3 +14,19 @@ sources:
   url: https://qz.com/trump-pardon-option-nvidia-ceo-jensen-huang-112426
 - title: 'Daily Caller: Trump says pardoning Jensen Huang is ''always an option'''
   url: https://dailycaller.com/2026/11/24/trump-jensen-huang-pardon-nvidia-congress-testimony/
+- title: 'FourWeekMBA (citing WSJ): Megaspeed arranged ~$12B of Nvidia orders for China'
+  url: https://fourweekmba.com/ai-records-megaspeed-arranged-12b-of-nvidia-orders-for-china/
+- title: 'Let''s Data Science (citing Bloomberg): Banned Nvidia chips reportedly installed at Shanghai data center'
+  url: https://letsdatascience.com/news/banned-nvidia-chips-reportedly-installed-at-shanghai-data-ce-f12a07b6
+- title: 'Distill Intelligence: Semiconductors & AI chips weekly briefing'
+  url: https://www.distillintelligence.com/briefings/semiconductors-ai-chips-2026-11-27
+image_alt:
+  vi: Dòng thời gian vụ Jensen Huang từ 23/11 đến khi Quốc hội mới nhậm chức tháng 1/2027
+  en: Timeline of the Jensen Huang affair from 23 November to the new Congress in January 2027
+image_credit:
+  vi: 'Đồ họa: Prim.'
+  en: 'Graphic: Prim.'
+low_reliability:
+  vi: Chi tiết lời nói của Tổng thống Trump và lịch điều trần dựa chủ yếu vào Tom's Hardware; tin về chip bị cấm ở Thượng Hải chỉ có một nguồn gốc (Bloomberg).
+  en: Details of President Trump's remarks and the hearing schedule rely mainly on Tom's Hardware; the report of banned chips in Shanghai has a single original source (Bloomberg).
+image: graphic-{lang}.svg

@@ -1,15 +1,26 @@
-type: brief
+type: article
 publish_at: '2026-11-28T06:00:00Z'
 edition: '2026-11-28'
 hold: false
 pick: false
-analysis: false
+analysis: true
 category: market
-rank: 16
-read_minutes: 1
+rank: 9
+read_minutes: 6
 low_reliability:
-  vi: Tin này Prim đọc qua một nguồn thứ cấp dẫn Bloomberg và hồ sơ 6-K của Bradesco.
-  en: Prim read this via one secondary source citing Bloomberg and Bradesco's 6-K filing.
+  vi: Mức lãi suất 13,75% và tỷ lệ nợ công khoảng 83% GDP chỉ có một nguồn (Reuters); mức tăng của quỹ EWZ và cổ phiếu Bradesco tại Mỹ chỉ có một nguồn thứ cấp.
+  en: The 13.75% policy rate and public debt of about 83% of GDP come from a single source (Reuters); the EWZ and US-listed Bradesco moves come from one secondary source.
 sources:
 - title: 'Stock Titan: Stock market today, 27/11/2026'
   url: https://www.stocktitan.net/articles/stock-market-today-live-november-27-2026
+- title: 'Reuters via Investing.com: Brazilian markets rally after Lula taps Bradesco chairman'
+  url: https://www.investing.com/news/economy-news/brazilian-markets-rally-after-lula-taps-bradesco-chairman-for-finance-chief-5053727
+- title: 'AP via ABC News: Lula''s choice of Bradesco banker lifts markets'
+  url: https://abcnews.com/International/wireStory/lulas-choice-bradesco-banker-brazils-finance-minister-lifts-138482032
+image_alt:
+  vi: 'Thẻ số liệu thị trường Brazil: đồng real, Bovespa, quỹ EWZ, lãi suất và nợ công'
+  en: 'Stat cards for Brazil''s markets: the real, Bovespa, the EWZ fund, interest rates and public debt'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Reuters, AP, Stock Titan.'
+  en: 'Graphic: Prim. Data: Reuters, AP, Stock Titan.'
+image: graphic-{lang}.svg
