@@ -1,0 +1,23 @@
+type: article
+publish_at: '2026-11-29T06:00:00Z'
+edition: '2026-11-29'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 6
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ số ghế thị trưởng và huyện trưởng: KMT 11, DPP 10, độc lập 1'
+  en: 'Bar chart of mayor and county seats: KMT 11, DPP 10, independent 1'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: CNA/Focus Taiwan (sơ bộ).'
+  en: 'Graphic: Prim. Data: CNA/Focus Taiwan (preliminary).'
+sources:
+- title: 'Focus Taiwan (CNA): Local election results'
+  url: https://focustaiwan.tw/politics/202611280023
+- title: 'JBizNews: Taiwan''s ruling party wins 10 of 22 seats, KMT 11'
+  url: https://jbiznews.com/taiwans-ruling-party-wins-10-of-22-mayor-and-county-seats-the-opposition-kmt-11-as-kmt-holds-taipei/
+- title: 'SCMP: KMT holds Taipei and New Taipei, loses Taichung'
+  url: https://www.scmp.com/news/china/politics/article/3376154/taiwan-elections-kmt-holds-taipei-new-taipei-loses-taichung-challenges-rise

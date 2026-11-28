@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-11-29T06:00:00Z'
+edition: '2026-11-29'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 11
+read_minutes: 1
+low_reliability:
+  vi: Tin này chỉ có một nguồn chính (Reuters, độc quyền), Không quân Mỹ chưa xác nhận.
+  en: This story relies on a single primary source (a Reuters exclusive); the Air Force has not confirmed it.
+sources:
+- title: 'Deccan Chronicle (Reuters): Hackers breach US Air Force cloud computing platform'
+  url: https://www.deccanchronicle.com/amp/world/americas/hackers-breach-us-air-force-cloud-computing-platform-2008703
+- title: 'BleepingComputer: US Air Force cloud platform reportedly hacked'
+  url: https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/

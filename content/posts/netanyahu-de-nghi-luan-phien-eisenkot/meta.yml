@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-11-29T06:00:00Z'
+edition: '2026-11-29'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 14
+read_minutes: 1
+sources:
+- title: 'ABC News (Australia): Netanyahu, Eisenkot and Israel''s coalition talks'
+  url: https://www.abc.net.au/news/2026-11-29/netanyahu-eisenkot-israel-election-coalition/107439480
+- title: 'France 24: Eisenkot agrees coalition deal with left-wing Democrats'
+  url: https://www.france24.com/en/middle-east/20261127-israel-s-eisenkot-agrees-to-coalition-deal-with-left-wing-democrats

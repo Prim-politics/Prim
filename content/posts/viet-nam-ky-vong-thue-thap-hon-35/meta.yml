@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-11-29T06:00:00Z'
+edition: '2026-11-29'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 13
+read_minutes: 1
+low_reliability:
+  vi: Phát biểu của Thủ tướng hiện chỉ thấy ở một nguồn tin quốc tế; Prim chưa đọc được thông cáo của Bộ Công Thương.
+  en: The prime minister's remarks appear in a single international outlet; Prim could not read the Trade Ministry statement.
+sources:
+- title: 'TechNode Global: Vietnam expects trade deal with US soon'
+  url: https://technode.global/2026/11/27/vietnam-expects-trade-deal-with-us-soon-tariff-much-lower-than-proposed-35/
+- title: 'USTR: Federal Register notice on Vietnam'
+  url: https://ustr.gov/sites/default/files/files/Press/Releases/2026/Vietnam%20FRN%20Final%20Signed.pdf

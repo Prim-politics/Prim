@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-11-29T06:00:00Z'
+edition: '2026-11-29'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 15
+read_minutes: 1
+sources:
+- title: 'UPI: Spain snap elections and the far right'
+  url: https://www.upi.com/Top_News/World-News/2026/11/28/spain-snap-elections-far-right-franco/8991795904506
+- title: 'Irish Times: European shares await Spanish election'
+  url: https://www.irishtimes.com/business/2026/11/27/european-shares-log-strong-weekly-gains-as-markets-await-spanish-election/

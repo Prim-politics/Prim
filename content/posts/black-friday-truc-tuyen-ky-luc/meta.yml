@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-11-29T06:00:00Z'
+edition: '2026-11-29'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 12
+read_minutes: 1
+sources:
+- title: 'Yahoo Finance: Black Friday online shopping rises'
+  url: https://finance.yahoo.com/markets/articles/black-friday-online-shopping-rises-140859722.html
+- title: 'Detroit News: Black Friday online shopping rises to $13.1 billion'
+  url: https://www.detroitnews.com/story/business/retail/2026/11/28/black-friday-online-shopping-rises-to-13-1-billion-in-u-s/92992601007/

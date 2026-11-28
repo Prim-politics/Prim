@@ -1,0 +1,33 @@
+type: article
+publish_at: '2026-11-29T06:00:00Z'
+edition: '2026-11-29'
+hold: false
+pick: true
+analysis: true
+category: market
+rank: 2
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ giá Brent từ 92,57 lên 96,57 rồi về 95,44 USD/thùng trong tuần 20–27/11
+  en: Chart of Brent moving from 92.57 to 96.57 and back to 95.44 dollars over 20–27 November
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: ICE qua Reuters, IBTimes, FinanceFeeds.'
+  en: 'Graphic: Prim. Data: ICE via Reuters, IBTimes, FinanceFeeds.'
+sources:
+- title: 'Business Recorder (Reuters): OPEC+ set to keep oil production targets steady'
+  url: https://www.brecorder.com/news/40451105/opec-set-to-keep-oil-production-targets-steady
+- title: 'JBizNews: OPEC+ set to keep Q1 2027 output targets unchanged, sources say'
+  url: https://jbiznews.com/opec-set-to-keep-q1-2027-output-targets-unchanged-at-sunday-meeting-sources-say/
+- title: 'OPEC: Press release, 1 November 2026'
+  url: https://www.opec.org/pr-detail/620-1-november-2026.html
+- title: 'IBTimes Australia: Brent posts weekly gain on Middle East attacks'
+  url: https://www.ibtimes.com.au/oil-prices-brent-weekly-gain-middle-east-attacks-opec-1879508
+- title: 'FinanceFeeds: Brent $95.44 the day before OPEC+ 2027 quotas'
+  url: https://financefeeds.com/brent-crude-oil-price-95-44-saturday-day-before-opec-plus-2027-quotas-bull-98-bear-92-57/
+- title: 'Daily Caller: Thanksgiving drivers dodged a gas price record'
+  url: https://dailycaller.com/2026/11/27/thanksgiving-drivers-dodged-a-gas-price-record-by-just-two-cents/
+- title: 'Conservative Daily News: Gas falls to $3.55 (AAA data)'
+  url: https://conservativedailynews.com/2026/11/gas-falls-to-3-55-after-dodging-a-thanksgiving-record-but-oil-jumps-on-saudi-refinery-attacks/
+- title: 'Militarnyi: Drone strikes spark fires at Novoshakhtinsk refinery'
+  url: https://militarnyi.com/en/news/drone-strikes-spark-fires-at-novoshakhtinsk-oil-refinery-and-samara-oil-station-in-russia/

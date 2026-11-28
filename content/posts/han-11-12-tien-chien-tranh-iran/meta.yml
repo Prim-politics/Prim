@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-11-29T06:00:00Z'
+edition: '2026-11-29'
+hold: false
+pick: true
+analysis: true
+category: geo
+rank: 3
+read_minutes: 6
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian các mốc chính trị Mỹ từ 1/12/2026 đến 3/1/2027
+  en: Timeline of US political milestones from 1 December 2026 to 3 January 2027
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: The Fiscal Times, The Hill, Washington Post.'
+  en: 'Graphic: Prim. Data: The Fiscal Times, The Hill, Washington Post.'
+low_reliability:
+  vi: Thông tin về kế hoạch điều tra năm 2027 của phe Dân chủ dựa trên bài của The Guardian được một trang tin thứ cấp dẫn lại; Prim chưa đọc được bài gốc.
+  en: The report on Democrats' 2027 investigation plans rests on a Guardian story relayed by a secondary outlet; Prim has not read the original.
+sources:
+- title: 'The Fiscal Times: Iran war funding dispute as Congress races to avoid shutdown'
+  url: https://www.thefiscaltimes.com/newsletter/20261123-Iran-War-Funding-Dispute-Congress-Races-Avoid-Shutdown
+- title: 'Washington Post: Senate GOP leaders signal openness to cutting off Iran war funding'
+  url: https://www.washingtonpost.com/business/2026/11/23/senate-gop-leaders-signal-openness-cutting-off-iran-war-funding/
+- title: 'UNN (The Guardian): Democrats prepare investigations into billionaires in Trump''s circle'
+  url: https://unn.ua/en/news/in-the-united-states-democrats-are-preparing-investigations-into-billionaires-from-trumps-circle-who-is-in-the-crosshairs
+- title: 'The Hill: Nvidia CEO, AI hearing in December'
+  url: https://thehill.com/homenews/senate/6238064-nvidia-ceo-ai-hearing-december/
+- title: 'Atlanta Black Star (Washington Post): Planning meeting set for New Year''s Eve'
+  url: https://atlantablackstar.com/2026/11/28/trumps-allies-have-one-last-trick-up-their-sleeves-and-theyre-saving-it-for-new-years-eve/
+- title: '247 Wall St: The Fed enters its blackout period'
+  url: https://247wallst.com/investing/2026/11/28/the-fed-enters-its-blackout-period-this-weekend-with-a-december-rate-hike-100-priced-in/

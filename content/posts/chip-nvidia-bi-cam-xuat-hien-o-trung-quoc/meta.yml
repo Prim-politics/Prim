@@ -1,0 +1,31 @@
+type: article
+publish_at: '2026-11-29T06:00:00Z'
+edition: '2026-11-29'
+hold: false
+pick: false
+analysis: true
+category: tech
+rank: 4
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian vụ Nvidia từ giữa tháng 11 đến các phiên điều trần 1–3/12
+  en: Timeline of the Nvidia affair from mid-November to the 1–3 December hearings
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Tom''s Hardware, Fortune, The Hill, Forbes.'
+  en: 'Graphic: Prim. Data: Tom''s Hardware, Fortune, The Hill, Forbes.'
+sources:
+- title: 'Tom''s Hardware: Banned Nvidia Blackwell racks surface in China data center'
+  url: https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang
+- title: 'Engadget: Restricted Nvidia chips installed at a Chinese data center'
+  url: https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/
+- title: 'Fortune: Jensen Huang, Congress and Nvidia''s China chip exports'
+  url: https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports/
+- title: 'The Hill: Nvidia CEO hearing in December'
+  url: https://thehill.com/homenews/senate/6238064-nvidia-ceo-ai-hearing-december/
+- title: 'Forbes: Nvidia reportedly halts AI chip shipments to Southeast Asia'
+  url: https://www.forbes.com/sites/siladityaray/2026/11/26/nvidia-reportedly-halts-ai-chip-shipments-to-southeast-asia-as-us-tightens-china-curbs/
+- title: 'TrendForce: Nvidia reportedly suspends AI server shipments to four Southeast Asian countries'
+  url: https://www.trendforce.com/news/2026/11/26/news-nvidia-reportedly-suspends-ai-server-shipments-to-four-southeast-asian-countries-as-u-s-targets-chinese-ai-access/
+- title: 'The Standard (CNBC): Trump accounts traded up to $97.5 million in Nvidia'
+  url: https://www.thestandard.com.hk/world/article/348818/Trump-accounts-traded-up-to-975-million-in-Nvidia-as-Huang-gained-White-House-access

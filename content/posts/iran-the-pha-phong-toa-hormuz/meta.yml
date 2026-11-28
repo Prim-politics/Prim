@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-11-29T06:00:00Z'
+edition: '2026-11-29'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 1
+read_minutes: 6
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: lượt tàu qua Hormuz giảm từ khoảng 85 xuống 1 mỗi ngày; 17 tàu dầu bị tấn công từ 1/11; ít nhất 15 tàu bị Mỹ vô hiệu hóa'
+  en: 'Data cards: Hormuz transits down from about 85 to 1 a day; 17 tankers struck since 1 Nov; at least 15 ships disabled by the US'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: IMF PortWatch, JMIC, AP.'
+  en: 'Graphic: Prim. Data: IMF PortWatch, JMIC, AP.'
+low_reliability:
+  vi: Tuyên bố của IRGC về hai tàu dầu trúng thủy lôi ngày 28/11 chưa được xác nhận độc lập; số lượt tàu qua Hormuz lấy từ một trang tổng hợp dẫn IMF PortWatch.
+  en: The IRGC claim that two tankers hit mines on 28 November is not independently confirmed; the Hormuz transit count comes from an aggregator citing IMF PortWatch.
+sources:
+- title: 'WOAI/iHeart (AP, JPost, Arab News): Iran vows to break US blockade and keep Hormuz closed'
+  url: https://woai.iheart.com/featured/houston-texas-news/content/2026-11-28-iran-vows-to-break-us-blockade-and-close-strait-of-hormuz/
+- title: 'ANI: IRGC Navy claims tanker struck by naval mine at Khasab port'
+  url: https://aninews.in/news/world/middle-east/irgc-navy-claims-tanker-struck-by-naval-mine-at-khasab-port-another-explodes-near-strait-of-hormuz20261128091553/
+- title: 'CNBC: Iran says tankers hit mines despite US escort (24/11)'
+  url: https://www.cnbc.com/2026/11/24/iran-trump-hormuz-crude-.html
+- title: 'Straits.live: Daily brief, 28/11/2026'
+  url: https://straits.live/briefs/2026-11-28
+- title: 'The Iran Saga: Update 28 November'
+  url: https://ianjvv2.substack.com/p/the-iran-saga-update-28-november

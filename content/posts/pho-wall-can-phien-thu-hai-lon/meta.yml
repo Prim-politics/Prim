@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-11-29T06:00:00Z'
+edition: '2026-11-29'
+hold: false
+pick: false
+analysis: true
+category: market
+rank: 5
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ thanh: từ đầu tháng 11 đến 27/11, Nasdaq −5,14%, S&P 500 −3,73%, Dow −1,92%'
+  en: 'Bar chart: November to 27 Nov, Nasdaq −5.14%, S&P 500 −3.73%, Dow −1.92%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: 24/7 Wall St.'
+  en: 'Graphic: Prim. Data: 24/7 Wall St.'
+low_reliability:
+  vi: Mức tăng của từng cổ phiếu trong phiên 27/11 chủ yếu dựa trên một bản tổng hợp; các nguồn cũng lệch nhau về mức tăng của tuần.
+  en: Individual stock moves on 27 November rest mainly on one market recap; sources also disagree on weekly gains.
+sources:
+- title: '247 Wall St: The S&P 500 needs a huge Monday to avoid its worst November since 2008'
+  url: https://247wallst.com/investing/2026/11/28/one-day-left-the-sp-500-needs-a-huge-monday-to-avoid-its-worst-november-since-2008/
+- title: '247 Wall St: The Fed enters its blackout period with a December hike priced in'
+  url: https://247wallst.com/investing/2026/11/28/the-fed-enters-its-blackout-period-this-weekend-with-a-december-rate-hike-100-priced-in/
+- title: 'TradingKey: Nasdaq leads Black Friday rally'
+  url: https://www.tradingkey.com/analysis/stocks/us-stocks/262325775-nasdaq-leads-black-friday-rally-dow-posts-best-week-since-2022-tradingkey
+- title: 'Capp Notes: Closing look, Friday 27 November 2026'
+  url: https://cappnotes.substack.com/p/closing-look-friday-november-27-2026
+- title: 'Longbridge: US stocks close, 27 November'
+  url: https://longbridge.com/en/news/307059320
+- title: 'Finscans: US core inflation hits 3.3%'
+  url: https://finscans.com/news/2026/11/26/us-core-inflation-hits-33-as-markets-price-944-chance-of
