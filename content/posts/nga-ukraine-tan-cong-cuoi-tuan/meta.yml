@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-11-30T06:00:00Z'
+edition: '2026-11-30'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 11
+read_minutes: 1
+sources:
+- title: 'Irish Times (AP): Russian attacks kill at least four in Ukraine'
+  url: https://www.irishtimes.com/world/europe/2026/11/29/russian-attacks-kill-at-least-four-in-ukraine/
+- title: 'Kyiv Post: Drone strikes on Tolyatti and Nizhnekamsk'
+  url: https://www.kyivpost.com/post/91518

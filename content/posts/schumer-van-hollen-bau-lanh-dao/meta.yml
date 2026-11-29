@@ -1,0 +1,19 @@
+type: brief
+publish_at: '2026-11-30T06:00:00Z'
+edition: '2026-11-30'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 14
+read_minutes: 1
+low_reliability:
+  vi: Con số ủng hộ là tự công bố hoặc ước tính của bình luận viên, chưa được kiểm chứng.
+  en: Support counts are self-reported or a commentator's estimate and are unverified.
+sources:
+- title: 'CBS News: Chris Van Hollen on Face the Nation, 29/11/2026'
+  url: https://www.cbsnews.com/news/chris-van-hollen-maryland-democrat-face-the-nation-transcript-11-29-2026/
+- title: 'ABC News: This Week transcript, 29/11/2026'
+  url: https://abcnews.com/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638
+- title: 'KALW: Senate Democrats to pick Schumer or Van Hollen as leader on Dec 1'
+  url: https://www.kalw.org/show/your-call/2026-11-25/senate-democrats-to-pick-schumer-or-van-hollen-as-leader-on-dec-1

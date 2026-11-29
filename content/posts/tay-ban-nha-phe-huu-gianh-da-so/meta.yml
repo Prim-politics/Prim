@@ -1,0 +1,23 @@
+type: article
+publish_at: '2026-11-30T06:00:00Z'
+edition: '2026-11-30'
+hold: false
+pick: true
+analysis: true
+category: geo
+rank: 1
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ số ghế: PP 134, PSOE 116, Vox 52, Frente Amplio 13; PP cộng Vox khoảng 186, vượt mốc đa số 176'
+  en: 'Seat chart: PP 134, PSOE 116, Vox 52, Frente Amplio 13; PP plus Vox about 186, above the 176 majority line'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: El Demócrata, Xinhua, The Local (tạm tính).'
+  en: 'Graphic: Prim. Data: El Demócrata, Xinhua, The Local (provisional).'
+sources:
+- title: 'The Local: Sánchez concedes defeat as right wing wins Spain''s election'
+  url: https://www.thelocal.es/20261129/live-spain-awaits-results-of-general-election-vote
+- title: 'El Demócrata: Feijóo beats Sánchez and will depend on Vox'
+  url: https://www.democrata.es/en/politics/feijoo-achieves-revenge-against-sanchez-on-his-second-attempt-but-it-will-depend-on-vox-to-govern/
+- title: 'Xinhua: Spain''s right-wing parties secure majority'
+  url: https://english.news.cn/20261130/4d137843a3394409ae2a00085ed6d6ee/c.html

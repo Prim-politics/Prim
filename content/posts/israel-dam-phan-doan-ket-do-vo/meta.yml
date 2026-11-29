@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-11-30T06:00:00Z'
+edition: '2026-11-30'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 6
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ số ghế: khối Netanyahu 53, khối Eisenkot 48, đa số cần 61'
+  en: 'Seat chart: Netanyahu bloc 53, Eisenkot bloc 48, majority 61'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: NYT, Times of Israel.'
+  en: 'Graphic: Prim. Data: NYT, Times of Israel.'
+low_reliability:
+  vi: Thứ tự luân phiên thủ tướng được các nguồn mô tả trái ngược nhau; tin về phòng khám MSF chỉ có một nguồn.
+  en: Sources disagree on the proposed rotation order; the MSF clinic report is single-sourced.
+sources:
+- title: 'AP via ABC News: Israel unity government prospect fizzles'
+  url: https://abcnews.com/International/wireStory/israel-unity-government-prospect-fizzles-netanyahu-eisenkot-talks-138511807
+- title: 'NYT via The Inquirer: No sign of unity deal in Israel'
+  url: https://www.inquirer.com/politics/israel-election-talks-netanyahu-eisenkot-no-agreement-20261129.html
+- title: 'Times of Israel: Netanyahu-Eisenkot unity talks said to collapse'
+  url: https://www.timesofisrael.com/netanyahu-eisenkot-unity-talks-said-to-collapse-no-further-meetings-planned/
+- title: 'Euronews: Evening bulletin, 29/11/2026'
+  url: https://www.euronews.com/video/2026/11/29/latest-news-bulletin-november-29th-2026-evening
+- title: 'Gulf News: Middle East tensions live, 29/11/2026'
+  url: https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697

@@ -1,0 +1,36 @@
+type: article
+publish_at: '2026-11-30T06:00:00Z'
+edition: '2026-11-30'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 3
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: Iran nói mở lại eo trong 2 ngày nếu Mỹ chấp nhận; IRGC tuyên bố 2 tàu trúng thủy lôi; 17 tàu dầu bị tấn công từ 1/11; 5 mục tiêu Houthi ở Ras Isa bị phá hủy'
+  en: 'Data cards: Iran says strait could reopen in 2 days; IRGC claims 2 tankers hit mines; 17 tankers attacked since 1 Nov; 5 Houthi targets at Ras Isa destroyed'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Iran International, Xinhua, JMIC, Reuters.'
+  en: 'Graphic: Prim. Data: Iran International, Xinhua, JMIC, Reuters.'
+low_reliability:
+  vi: Tin hai tàu dầu trúng thủy lôi chỉ dựa trên tuyên bố của IRGC; tin Houthi tấn công Jeddah chưa được Ả Rập Xê Út xác nhận; danh sách điều kiện của Iran lấy từ một trang tổng hợp; tin tàu cá và tin Starlink chỉ có một nguồn.
+  en: The tanker-mine claim rests only on the IRGC; the Houthi attack on Jeddah is unconfirmed by Saudi Arabia; Iran's list of conditions comes from an aggregator; the fishing-boat and Starlink items are single-sourced.
+sources:
+- title: 'Iran International: Strait of Hormuz will remain closed, Iran''s navy chief says'
+  url: https://www.iranintl.com/en/202611298145
+- title: 'Gulf News: Iran warns over Hormuz; Saudi Arabia-Houthi trade strikes'
+  url: https://gulfnews.com/world/mena/middle-east-tensions-iran-warns-over-hormuz-saudi-arabia-houthi-trade-strikes-israel-eyes-coalition-talks-1.500764697
+- title: 'Xinhua: Iran''s IRGC says 2 ''violating'' oil tankers exploded'
+  url: https://english.news.cn/20261129/0cdbfde9a3ab4bfeb3b4f3acb9fa109b/c.html
+- title: 'The Star: Iran says two ''violating'' oil tankers hit sea mines'
+  url: https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/the-middle-east-war---iran-says-two-039violating039-oil-tankers-hit-sea-mines-in--the-strait-of-hormuz
+- title: 'ThePrint (Reuters): Yemen''s Houthis say they attacked Saudi Arabia''s Jeddah port'
+  url: https://theprint.in/world/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port/3112646/
+- title: 'anews: Houthis threaten Saudi Red Sea ports after coalition calls for Ras Isa evacuation'
+  url: https://www.anews.com.tr/world/2026/11/29/houthis-threaten-saudi-red-sea-ports-after-coalition-calls-for-ras-isa-evacuation
+- title: 'Gulf News: US CENTCOM rejects Iranian commanders'' claims (28/11)'
+  url: https://gulfnews.com/world/mena/us-iran-tensions-centcom-rejects-iranian-military-commanders-claims-over-naval-operations-1.500763812
+- title: 'Barlekha Today: Hormuz will reopen within two days if conditions are met'
+  url: https://barlekhatoday.com/en/news/bn-20261129-15871

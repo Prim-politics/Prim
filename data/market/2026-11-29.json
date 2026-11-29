@@ -1,0 +1,259 @@
+{
+ "date": "2026-11-27",
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.297,49",
+      "en": "7,297.49"
+     },
+     "change": {
+      "vi": "+1,60%",
+      "en": "+1.60%"
+     },
+     "note": {
+      "vi": "Tuần +5,6%; từ đầu tháng −3,73%",
+      "en": "Week +5.6%; month to date −3.73%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "24.129,50",
+      "en": "24,129.50"
+     },
+     "change": {
+      "vi": "+2,31%",
+      "en": "+2.31%"
+     },
+     "note": {
+      "vi": "Tuần +6,7%; từ đầu tháng −5,14%",
+      "en": "Week +6.7%; month to date −5.14%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "50.774,94",
+      "en": "50,774.94"
+     },
+     "change": {
+      "vi": "+1,18%",
+      "en": "+1.18%"
+     },
+     "note": {
+      "vi": "Tuần +5,5%; từ đầu tháng −1,92%",
+      "en": "Week +5.5%; month to date −1.92%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "58.711,11",
+      "en": "58,711.11"
+     },
+     "change": {
+      "vi": "+2,11%",
+      "en": "+2.11%"
+     },
+     "note": {
+      "vi": "+1.212 điểm",
+      "en": "+1,212 points"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "22.694,77",
+      "en": "22,694.77"
+     },
+     "change": {
+      "vi": "+2,11%",
+      "en": "+2.11%"
+     },
+     "note": {
+      "vi": "Tuần +1,27%",
+      "en": "Week +1.27%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.606,49",
+      "en": "3,606.49"
+     },
+     "change": {
+      "vi": "+3,73%",
+      "en": "+3.73%"
+     },
+     "note": {
+      "vi": "Phiên tăng mạnh nhất từ 10/2024",
+      "en": "Best day since Oct 2024"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "643,85",
+      "en": "643.85"
+     },
+     "change": {
+      "vi": "+1,0%",
+      "en": "+1.0%"
+     },
+     "note": {
+      "vi": "Tuần gần +3%",
+      "en": "Week nearly +3%"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, tháng 1)",
+      "en": "Brent crude (ICE, Jan)"
+     },
+     "value": {
+      "vi": "95,44",
+      "en": "95.44"
+     },
+     "change": {
+      "vi": "−1,2%",
+      "en": "−1.2%"
+     },
+     "note": {
+      "vi": "HĐ tháng 1 đáo hạn 30/11; tháng 2 chốt 90,84. OPEC+ hoãn quyết định sản lượng đến 6/2027",
+      "en": "Jan contract expires 30 Nov; Feb settled at 90.84. OPEC+ deferred output decision to June 2027"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX)",
+      "en": "WTI crude (NYMEX)"
+     },
+     "value": {
+      "vi": "83,08",
+      "en": "83.08"
+     },
+     "change": {
+      "vi": "−0,7%",
+      "en": "−0.7%"
+     },
+     "note": {
+      "vi": "Chênh lệch Brent–WTI khoảng 12,4 USD",
+      "en": "Brent–WTI spread about $12.4"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng giao ngay (USD/oz)",
+      "en": "Spot gold (USD/oz)"
+     },
+     "value": {
+      "vi": "3.654",
+      "en": "3,654"
+     },
+     "change": {
+      "vi": "+2,4%",
+      "en": "+2.4%"
+     },
+     "note": {
+      "vi": "HĐ tương lai tháng 2 chốt 3.668,50; từ đầu tháng khoảng −6%",
+      "en": "Feb futures settled at 3,668.50; month to date about −6%"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "159,51",
+      "en": "159.51"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Sát mốc 160, vùng Nhật từng can thiệp",
+      "en": "Near 160, seen as Japan’s intervention line"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "1,0933",
+      "en": "1.0933"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Chỉ số USD (DXY) khoảng 103,8–104,0",
+      "en": "Dollar index (DXY) about 103.8–104.0"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.687",
+      "en": "25,687"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN niêm yết 30/11 (một nguồn)",
+      "en": "SBV central rate listed for 30 Nov (single source)"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "vi": "Thị trường nghỉ cuối tuần 28–29/11; số liệu là giá chốt thứ Sáu 27/11 (sàn Mỹ họp nửa ngày). Hợp đồng tương lai mở cửa lại tối Chủ nhật (giờ New York), chưa có số liệu lúc lập bảng. Nguồn: 24/7 Wall St, The Company Chronicle, Business Standard (Reuters), FXStreet, FinanceFeeds, TradersAgency, Vietbao, cùng bảng ngày 28/11.",
+  "en": "Markets were closed on 28–29 Nov; figures are Friday 27 Nov closes (half-day US session). Futures reopened on Sunday evening New York time; no data was available when this table was made. Sources: 24/7 Wall St, The Company Chronicle, Business Standard (Reuters), FXStreet, FinanceFeeds, TradersAgency, Vietbao, plus the 28 Nov table."
+ }
+}

@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-11-30T06:00:00Z'
+edition: '2026-11-30'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 13
+read_minutes: 1
+sources:
+- title: 'WSAU (Reuters): BOJ likely to raise rates in December, Maeda says'
+  url: https://wsau.com/2026/11/29/boj-likely-to-raise-rates-in-december-may-reach-2-25-next-year-maeda-says/
+- title: 'FXStreet: The BOJ is priced for a 70% chance of a December hike'
+  url: https://www.fxstreet.com/analysis/the-boj-is-priced-for-a-70-chance-of-a-december-hike-to-150-202611261806

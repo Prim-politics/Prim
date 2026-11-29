@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-11-30T06:00:00Z'
+edition: '2026-11-30'
+hold: false
+pick: true
+analysis: false
+category: market
+rank: 2
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Dòng thời gian OPEC+: 1/11 giữ sản lượng, 29/11 duyệt đánh giá công suất, 31/3/2027 hạn bàn thêm, 6/6/2027 họp chốt sản lượng'
+  en: 'OPEC+ timeline: 1 Nov output held, 29 Nov capacity review endorsed, 31 Mar 2027 deadline for talks, 6 Jun 2027 meeting to set output'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: OPEC, AP.'
+  en: 'Graphic: Prim. Data: OPEC, AP.'
+low_reliability:
+  vi: Giá diesel ngày 28/11 và dự báo của GasBuddy chỉ có một nguồn; con số 6 triệu thùng/ngày mà Iraq đòi và việc giữ nguyên hạn mức quý 1 chưa có trong thông cáo chính thức.
+  en: The 28 November diesel price and the GasBuddy forecast come from a single source; Iraq's reported 6 million b/d demand and the unchanged Q1 targets are not in the official statement.
+sources:
+- title: 'OPEC: 42nd OPEC and non-OPEC Ministerial Meeting, 29/11/2026'
+  url: https://www.opec.org/pr-detail/628-29-november-2026.html
+- title: 'AP via ABC News: Major OPEC members end meeting without disclosing 2027 production'
+  url: https://abcnews.com/Business/wireStory/major-opec-members-end-meeting-disclosing-2027-production-138518175
+- title: 'FinChannel: OPEC+ leaves 2027 quotas unpublished as capacity talks continue'
+  url: https://finchannel.com/opec-leaves-2027-quotas-unpublished-as-capacity-talks-continue/143342/world-2/2026/11
+- title: 'Discovery Alert: OPEC+ output policy freeze until June 2027'
+  url: https://discoveryalert.com/news/opec-output-policy-freeze-baseline-june-2027-november-2026/
+- title: 'AAA: Gas prices'
+  url: https://gasprices.aaa.com/
+- title: 'JBizNews: Gas prices down about 72 cents in a month'
+  url: https://jbiznews.com/gas-prices-are-down-about-72-cents-in-a-month-to-3-53-a-gallon-aaa-says-gasbuddy-expects-georgia-pump-prices-to-jump-tuesday/

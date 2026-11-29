@@ -1,0 +1,40 @@
+type: article
+publish_at: '2026-11-30T06:00:00Z'
+edition: '2026-11-30'
+hold: false
+pick: false
+analysis: true
+category: tech
+rank: 4
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Dòng thời gian: 1/12 ông Huang trả lời kín 3 ủy ban Hạ viện; 2/12 tổng cố vấn Tim Teter; 3/12 ông Huang điều trần công khai ở Thượng viện; khoảng 10/12 ông Lutnick, chưa chốt'
+  en: 'Timeline: 1 Dec Huang closed-door with 3 House panels; 2 Dec general counsel Tim Teter; 3 Dec Huang public Senate hearing; around 10 Dec Lutnick, not final'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: The Independent, WBTV, frnt.'
+  en: 'Graphic: Prim. Data: The Independent, WBTV, frnt.'
+low_reliability:
+  vi: Phát biểu của ông Hassett trên CNN chỉ có qua nguồn thứ cấp; ngày điều trần của ông Lutnick chưa được xác nhận.
+  en: Mr Hassett's CNN remarks are known only through secondary sources; Mr Lutnick's hearing date is unconfirmed.
+sources:
+- title: 'CBS News: Kevin Hassett on Face the Nation, 29/11/2026'
+  url: https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/
+- title: 'CBS News: Chris Van Hollen on Face the Nation, 29/11/2026'
+  url: https://www.cbsnews.com/news/chris-van-hollen-maryland-democrat-face-the-nation-transcript-11-29-2026/
+- title: 'ABC News: This Week transcript, 29/11/2026'
+  url: https://abcnews.com/Politics/week-transcript-11-29-26-rep-michael-mccaul/story?id=138503638
+- title: 'ABC News: House Republican on Trump''s intervention in Huang reinstatement'
+  url: https://abcnews.com/Politics/house-republican-trump-intervention-jensen-huang-nvidia-reinstatement/story?id=138512296
+- title: 'Newsweek: Nikki Haley on Trump, Nvidia and Jensen Huang'
+  url: https://www.newsweek.com/nikki-haley-trump-nvidia-jensen-huang-reinstatement-12776696
+- title: 'The Hill: Khanna denies Nvidia stock knowledge'
+  url: https://thehill.com/homenews/house/6246573-khanna-denies-nvidia-stock-knowledge/amp/
+- title: 'Yahoo News (The Independent): Lutnick and Huang testifying'
+  url: https://www.yahoo.com/news/politics/articles/lutnick-huang-testifying-trump-nvidia-212306832.html
+- title: 'Frnt: Lutnick to testify before Senate on Nvidia export controls'
+  url: https://frnt.com/story/88308/commerce-secretary-howard-lutnick-to-testify-before-senate-on-nvidia-export-controls
+- title: 'ABC Australia: Trump''s bromance with Jensen Huang'
+  url: https://www.abc.net.au/news/2026-11-29/trump-s-bromance-with-jensen-huang-silicon-valley/107425234
+- title: 'Yahoo Malaysia: Nvidia halts sales to 4 countries'
+  url: https://malaysia.news.yahoo.com/nvidia-halts-sales-4-countries-152558070.html
