@@ -41,6 +41,8 @@ T = {
         "mk_title": "Chứng khoán, hàng hóa và tỷ giá",
         "mk_dek": "Bảng giá bên dưới tự cập nhật từ TradingView. Chỉ số chứng khoán thường trễ khoảng 10–15 phút so với sàn; vàng, dầu và tỷ giá gần thời gian thực hơn.",
         "mk_close": "Chốt phiên ngày", "mk_daily": "Cập nhật mỗi ngày lúc 13:00 (GMT+7)",
+        "tech_title": "Cổ phiếu công nghệ", "tech_dek": "Khoảng 20 công ty lớn của mỗi ngành, theo cách TradingView phân ngành. Bấm vào tên công ty để xem biểu đồ của công ty đó.",
+        "tab_elec": "Công nghệ điện tử", "tab_svc": "Dịch vụ công nghệ",
         "col_name": "Chỉ số", "col_val": "Mức", "col_chg": "% ngày", "col_note": "Ghi chú",
         "archive": "Lưu trữ", "ar_dek": "Tất cả bài đã đăng, mới nhất trước.",
         "estimate": "ƯỚC TÍNH", "brief": "Tin ngắn",
@@ -66,6 +68,8 @@ T = {
         "mk_title": "Stocks, commodities and currencies",
         "mk_dek": "The quotes below update live from TradingView. Stock indices are usually delayed by about 10–15 minutes; gold, oil and currencies are closer to real time.",
         "mk_close": "Closing levels for", "mk_daily": "Updated daily at 13:00 (GMT+7)",
+        "tech_title": "Technology stocks", "tech_dek": "About 20 of the largest companies in each sector, using TradingView's sector classification. Click a company to see its chart.",
+        "tab_elec": "Electronic Technology", "tab_svc": "Technology Services",
         "col_name": "Index", "col_val": "Level", "col_chg": "Day %", "col_note": "Note",
         "archive": "Archive", "ar_dek": "Every published story, newest first.",
         "estimate": "ESTIMATE", "brief": "Brief",
@@ -398,6 +402,25 @@ TV_SYMBOLS = [
 ]
 
 
+TECH_ELEC = [
+    ("NASDAQ:NVDA", "Nvidia"), ("NASDAQ:AAPL", "Apple"), ("NASDAQ:AVGO", "Broadcom"), ("NYSE:TSM", "TSMC (ADR)"),
+    ("NASDAQ:AMD", "AMD"), ("NASDAQ:MU", "Micron"), ("NASDAQ:ASML", "ASML"), ("NASDAQ:QCOM", "Qualcomm"),
+    ("NASDAQ:CSCO", "Cisco"), ("NYSE:ANET", "Arista Networks"), ("NASDAQ:TXN", "Texas Instruments"),
+    ("NASDAQ:AMAT", "Applied Materials"), ("NASDAQ:LRCX", "Lam Research"), ("NASDAQ:KLAC", "KLA"),
+    ("NASDAQ:ADI", "Analog Devices"), ("NASDAQ:INTC", "Intel"), ("NASDAQ:MRVL", "Marvell"),
+    ("NYSE:DELL", "Dell"), ("NASDAQ:SMCI", "Super Micro"), ("NASDAQ:WDC", "Western Digital"),
+    ("NASDAQ:STX", "Seagate"), ("NASDAQ:SNDK", "SanDisk"),
+]
+TECH_SVC = [
+    ("NASDAQ:MSFT", "Microsoft"), ("NASDAQ:GOOGL", "Alphabet"), ("NASDAQ:META", "Meta"), ("NYSE:ORCL", "Oracle"),
+    ("NASDAQ:NFLX", "Netflix"), ("NASDAQ:PLTR", "Palantir"), ("NYSE:CRM", "Salesforce"), ("NYSE:IBM", "IBM"),
+    ("NYSE:NOW", "ServiceNow"), ("NASDAQ:ADBE", "Adobe"), ("NYSE:ACN", "Accenture"), ("NASDAQ:INTU", "Intuit"),
+    ("NASDAQ:APP", "AppLovin"), ("NASDAQ:PANW", "Palo Alto Networks"), ("NASDAQ:CRWD", "CrowdStrike"),
+    ("NASDAQ:FTNT", "Fortinet"), ("NYSE:SNOW", "Snowflake"), ("NASDAQ:DDOG", "Datadog"),
+    ("NASDAQ:CRWV", "CoreWeave"), ("NASDAQ:ADP", "ADP"),
+]
+
+
 def tv_widget(name, cfg, height):
     return f"""<div class="tv-box" style="height:{height}px"><div class="tradingview-widget-container" style="height:100%;width:100%"><div class="tradingview-widget-container__widget" style="height:100%;width:100%"></div>
 <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-{name}.js" async>
@@ -413,6 +436,13 @@ def build_market(lang):
     tape = tv_widget("ticker-tape", {"symbols": syms, "showSymbolLogo": False, "isTransparent": True, "displayMode": "adaptive", "colorTheme": "light", "locale": loc}, 78)
     chart = tv_widget("advanced-chart", {"autosize": True, "symbol": "FOREXCOM:SPXUSD", "interval": "D", "timezone": "Asia/Ho_Chi_Minh", "theme": "light", "style": "1", "locale": loc, "allow_symbol_change": True, "hide_side_toolbar": True, "support_host": "https://www.tradingview.com"}, 460)
     heat = tv_widget("stock-heatmap", {"dataSource": "SPX500", "grouping": "sector", "blockSize": "market_cap_basic", "blockColor": "change", "locale": loc, "colorTheme": "light", "hasTopBar": False, "isDataSetEnabled": False, "isZoomEnabled": True, "hasSymbolTooltip": True, "isMonoSize": False, "width": "100%", "height": "100%"}, 460)
+    tabs = [{"title": t[k], "originalTitle": t[k], "symbols": [{"s": s_, "d": d_} for s_, d_ in lst]}
+            for k, lst in (("tab_elec", TECH_ELEC), ("tab_svc", TECH_SVC))]
+    tech = tv_widget("market-overview", {"colorTheme": "light", "dateRange": "12M", "showChart": True, "locale": loc, "width": "100%", "height": "100%", "largeChartUrl": "", "isTransparent": False, "showSymbolLogo": True, "showFloatingTooltip": True, "tabs": tabs}, 1100)
+    tech_sec = f"""<div class="rule"></div>
+<div class="mk-head"><h2 class="h2">{t['tech_title']}</h2></div>
+<p class="note">{t['tech_dek']}</p>
+{tech}"""
     mdir = os.path.join(ROOT, "data", "market")
     files = sorted(f for f in os.listdir(mdir) if f.endswith(".json")) if os.path.isdir(mdir) else []
     tables = ""
@@ -437,6 +467,7 @@ def build_market(lang):
 <div class="narrow-head flush"><span class="kicker">{t['market']}</span><h1 class="page-title">{t['mk_title']}</h1><p class="page-dek">{t['mk_dek']}</p></div>
 {tape}
 <div class="mk-grid">{chart}{heat}</div>
+{tech_sec}
 {tables}
 </div>"""
     return page(lang, "/market/", t["market"], t["mk_dek"], body, active="market")
