@@ -58,6 +58,7 @@ def main():
         ticker = sym.split(":")[1]
         try:
             data["items"][sym] = fetch(ticker)
+            print(sym, data["items"][sym])
             ok += 1
         except Exception as e:  # keep the old value
             print("skip", sym, e)
