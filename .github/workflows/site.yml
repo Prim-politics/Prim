@@ -5,6 +5,7 @@ on:
     branches: [main]
   schedule:
     - cron: "0 6 * * *"   # 13:00 GMT+7 daily: publish the day's drafts, update Noteworthy
+    - cron: "40 14-21 * * 1-5"   # hourly during the US session (21:40-04:40 GMT+7): refresh tech heatmap
   workflow_dispatch:
 
 permissions:
@@ -26,7 +27,7 @@ jobs:
           python-version: "3.12"
       - run: pip install markdown pyyaml
       - name: Update Noteworthy (scheduled or manual runs only)
-        if: github.event_name != 'push'
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 6 * * *'
         env:
           GOATCOUNTER_TOKEN: ${{ secrets.GOATCOUNTER_TOKEN }}
         run: |
@@ -38,6 +39,8 @@ jobs:
             git commit -m "Noteworthy: daily update"
             git push
           fi
+      - name: Refresh tech heatmap data (never blocks the build)
+        run: python scripts/update_tech_heatmap.py || true
       - run: python build.py
       - uses: actions/upload-pages-artifact@v3
         with:

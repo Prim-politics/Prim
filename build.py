@@ -43,6 +43,7 @@ T = {
         "mk_close": "Chốt phiên ngày", "mk_daily": "Cập nhật mỗi ngày lúc 13:00 (GMT+7)",
         "tech_title": "Cổ phiếu công nghệ", "tech_dek": "Khoảng 20 công ty lớn của mỗi ngành, theo cách TradingView phân ngành. Bấm vào tên công ty để xem biểu đồ của công ty đó.",
         "tab_elec": "Công nghệ điện tử", "tab_svc": "Dịch vụ công nghệ",
+        "hm_title": "Bản đồ nhiệt: % thay đổi trong ngày", "hm_note": "Hai ô lớn là hai công ty vốn hóa lớn nhất mỗi nhóm; các ô còn lại bằng nhau. Dữ liệu: Yahoo Finance, tự cập nhật lúc 13:00 và mỗi giờ trong phiên Mỹ. Cập nhật lần cuối:", "hm_wait": "Đang chờ dữ liệu lần đầu.",
         "col_name": "Chỉ số", "col_val": "Mức", "col_chg": "% ngày", "col_note": "Ghi chú",
         "archive": "Lưu trữ", "ar_dek": "Tất cả bài đã đăng, mới nhất trước.",
         "estimate": "ƯỚC TÍNH", "brief": "Tin ngắn",
@@ -70,6 +71,7 @@ T = {
         "mk_close": "Closing levels for", "mk_daily": "Updated daily at 13:00 (GMT+7)",
         "tech_title": "Technology stocks", "tech_dek": "About 20 of the largest companies in each sector, using TradingView's sector classification. Click a company to see its chart.",
         "tab_elec": "Electronic Technology", "tab_svc": "Technology Services",
+        "hm_title": "Heatmap: daily % change", "hm_note": "The two large tiles are the two largest companies by market value in each group; other tiles are equal in size. Data: Yahoo Finance, refreshed at 13:00 (GMT+7) and hourly during the US session. Last update:", "hm_wait": "Waiting for the first data update.",
         "col_name": "Index", "col_val": "Level", "col_chg": "Day %", "col_note": "Note",
         "archive": "Archive", "ar_dek": "Every published story, newest first.",
         "estimate": "ESTIMATE", "brief": "Brief",
@@ -421,6 +423,55 @@ TECH_SVC = [
 ]
 
 
+def hm_color(c):
+    for lim, col in ((3, "#056656"), (2, "#089981"), (1, "#42bd7f"), (0.05, "#7fcfa5")):
+        if c >= lim:
+            return col
+    for lim, col in ((-3, "#991f29"), (-2, "#f23645"), (-1, "#f77c80"), (-0.05, "#f5a3a6")):
+        if c <= lim:
+            return col
+    return "#c1c4cd"
+
+
+def tech_heatmap(lang):
+    t = T[lang]
+    path = os.path.join(ROOT, "data", "tech_heatmap.json")
+    data = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
+    items = data.get("items", {})
+    if not items:
+        return f'<p class="note">{t["hm_wait"]}</p>'
+    groups = []
+    for key, lst in (("tab_elec", TECH_ELEC), ("tab_svc", TECH_SVC)):
+        tiles = []
+        for i, (sym, name) in enumerate(lst):
+            it = items.get(sym)
+            tk = sym.split(":")[1]
+            url = "https://www.tradingview.com/symbols/" + sym.replace(":", "-") + "/"
+            big = " big" if i < 2 else ""
+            if not it:
+                tiles.append(f'<a class="hm-tile{big}" style="background:#c1c4cd" href="{url}" target="_blank" rel="noopener" title="{esc(name)}"><b>{tk}</b><span>—</span></a>')
+                continue
+            c = it["chg"]
+            pct = f"{c:+.2f}%"
+            price = f"{it['price']:,.2f}"
+            if lang == "vi":
+                pct = pct.replace(".", ",").replace("-", "−")
+                price = price.replace(",", "X").replace(".", ",").replace("X", ".")
+            else:
+                pct = pct.replace("-", "−")
+            tiles.append(f'<a class="hm-tile{big}" style="background:{hm_color(c)}" href="{url}" target="_blank" rel="noopener" title="{esc(name)} · {price} USD · {pct}"><b>{tk}</b><span>{pct}</span></a>')
+        groups.append(f'<section class="hm-group"><h3 class="section-label">{t[key]}</h3><div class="hm-grid">{"".join(tiles)}</div></section>')
+    upd = data.get("updated", "")
+    if upd:
+        u = dt.datetime.fromisoformat(upd).astimezone(VN)
+        upd = f"{u:%H:%M} {fmt_date(u.date(), lang, weekday=False)} (GMT+7)"
+    css = """<style>.hm-group{margin:18px 0}.hm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));grid-auto-rows:72px;grid-auto-flow:dense;gap:3px;margin-top:8px}
+.hm-tile{display:flex;flex-direction:column;justify-content:center;align-items:center;color:#fff;font-family:Arial,sans-serif;text-decoration:none;border-radius:2px}
+.hm-tile b{font-size:15px}.hm-tile span{font-size:13px}.hm-tile.big{grid-column:span 2;grid-row:span 2}.hm-tile.big b{font-size:24px}.hm-tile.big span{font-size:18px}
+.hm-tile:hover{outline:2px solid var(--fg)}</style>"""
+    return css + f'<h3 class="h3 hm-title">{t["hm_title"]}</h3>' + "".join(groups) + f'<p class="note">{t["hm_note"]} {upd}</p>'
+
+
 def tv_widget(name, cfg, height):
     return f"""<div class="tv-box" style="height:{height}px"><div class="tradingview-widget-container" style="height:100%;width:100%"><div class="tradingview-widget-container__widget" style="height:100%;width:100%"></div>
 <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-{name}.js" async>
@@ -442,6 +493,7 @@ def build_market(lang):
     tech_sec = f"""<div class="rule"></div>
 <div class="mk-head"><h2 class="h2">{t['tech_title']}</h2></div>
 <p class="note">{t['tech_dek']}</p>
+{tech_heatmap(lang)}
 {tech}"""
     mdir = os.path.join(ROOT, "data", "market")
     files = sorted(f for f in os.listdir(mdir) if f.endswith(".json")) if os.path.isdir(mdir) else []
