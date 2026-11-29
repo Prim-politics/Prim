@@ -43,7 +43,7 @@ T = {
         "mk_close": "Chốt phiên ngày", "mk_daily": "Cập nhật mỗi ngày lúc 13:00 (GMT+7)",
         "tech_title": "Cổ phiếu công nghệ", "tech_dek": "Khoảng 20 công ty lớn của mỗi ngành, theo cách TradingView phân ngành. Bấm vào tên công ty để xem biểu đồ của công ty đó.",
         "tab_elec": "Công nghệ điện tử", "tab_svc": "Dịch vụ công nghệ",
-        "hm_title": "Bản đồ nhiệt: % thay đổi trong ngày", "hm_note": "Hai ô lớn là hai công ty vốn hóa lớn nhất mỗi nhóm; các ô còn lại bằng nhau. Dữ liệu: Yahoo Finance, tự cập nhật lúc 13:00 và mỗi giờ trong phiên Mỹ. Cập nhật lần cuối:", "hm_wait": "Đang chờ dữ liệu lần đầu.",
+        "hm_title": "Bản đồ nhiệt: % thay đổi trong ngày", "hm_note": "Hai ô lớn là hai công ty vốn hóa lớn nhất mỗi nhóm; các ô còn lại bằng nhau. Đang chạy thử với 5 công ty mỗi nhóm. Dữ liệu: Yahoo Finance/Stooq, tự cập nhật lúc 13:00 và mỗi giờ trong phiên Mỹ. Cập nhật lần cuối:", "hm_wait": "Đang chờ dữ liệu lần đầu.",
         "col_name": "Chỉ số", "col_val": "Mức", "col_chg": "% ngày", "col_note": "Ghi chú",
         "archive": "Lưu trữ", "ar_dek": "Tất cả bài đã đăng, mới nhất trước.",
         "estimate": "ƯỚC TÍNH", "brief": "Tin ngắn",
@@ -71,7 +71,7 @@ T = {
         "mk_close": "Closing levels for", "mk_daily": "Updated daily at 13:00 (GMT+7)",
         "tech_title": "Technology stocks", "tech_dek": "About 20 of the largest companies in each sector, using TradingView's sector classification. Click a company to see its chart.",
         "tab_elec": "Electronic Technology", "tab_svc": "Technology Services",
-        "hm_title": "Heatmap: daily % change", "hm_note": "The two large tiles are the two largest companies by market value in each group; other tiles are equal in size. Data: Yahoo Finance, refreshed at 13:00 (GMT+7) and hourly during the US session. Last update:", "hm_wait": "Waiting for the first data update.",
+        "hm_title": "Heatmap: daily % change", "hm_note": "The two large tiles are the two largest companies by market value in each group; other tiles are equal in size. Trial with 5 companies per group. Data: Yahoo Finance/Stooq, refreshed at 13:00 (GMT+7) and hourly during the US session. Last update:", "hm_wait": "Waiting for the first data update.",
         "col_name": "Index", "col_val": "Level", "col_chg": "Day %", "col_note": "Note",
         "archive": "Archive", "ar_dek": "Every published story, newest first.",
         "estimate": "ESTIMATE", "brief": "Brief",
@@ -423,6 +423,13 @@ TECH_SVC = [
 ]
 
 
+HM_COUNT = 5  # companies per group shown in the heatmap (test phase; raise to show more)
+
+
+def hm_symbols():
+    return TECH_ELEC[:HM_COUNT] + TECH_SVC[:HM_COUNT]
+
+
 def hm_color(c):
     for lim, col in ((3, "#056656"), (2, "#089981"), (1, "#42bd7f"), (0.05, "#7fcfa5")):
         if c >= lim:
@@ -443,7 +450,7 @@ def tech_heatmap(lang):
     groups = []
     for key, lst in (("tab_elec", TECH_ELEC), ("tab_svc", TECH_SVC)):
         tiles = []
-        for i, (sym, name) in enumerate(lst):
+        for i, (sym, name) in enumerate(lst[:HM_COUNT]):
             it = items.get(sym)
             tk = sym.split(":")[1]
             url = "https://www.tradingview.com/symbols/" + sym.replace(":", "-") + "/"
