@@ -24,6 +24,24 @@ Iraq disputes a preliminary capacity estimate of about **4.9 million barrels a d
 - **US gasoline:** AAA's national average for regular was **$3.517 a gallon** on 29 November, against $4.25 a month earlier.
 - **Diesel:** about **$5.67 a gallon** on 28 November, against $6.35 a month earlier. GasBuddy's Patrick De Haan expects diesel to fall another 25–55 cents in the coming weeks.
 
-## Analysis
+## Analysis: why the capacity number matters more than the quota
 
-<span class="est">ESTIMATE</span> Deferral is the status-quo outcome. It removes a near-term catalyst: for the next few months, oil will trade mainly on war news from Hormuz and the Red Sea, not on OPEC+. Over the medium term, the fact that Iraq and Kazakhstan reject their capacity numbers points to hard talks before June. If their baselines are raised, 2027 supply could be looser, just as many forecasters already expect a surplus.
+**1. Capacity is a member's "share" of the group.** From 2027, each country's quota will be based on its audited maximum capacity. In other words, the capacity figure fixed now will decide how much oil each member may sell for years. <span class="est">ESTIMATE</span> Every member therefore has an incentive to claim a high number. That is why the group hired independent consultants (DeGolyer and MacNaughton and one other firm), and why Iraq and Kazakhstan are objecting.
+
+**2. Baseline disputes have split OPEC+ before.** In 2021 the UAE publicly clashed with Saudi Arabia over its baseline; it has since left the group. <span class="est">ESTIMATE</span> That history explains why Riyadh chose to defer rather than force Iraq to accept 4.9 million barrels a day: another exit would weaken the group's ability to manage prices.
+
+**3. The war makes quotas partly theoretical.** Iraq's exports (through Basra) and Kuwait's mostly have to pass through the Strait of Hormuz. With the strait almost shut, their real output is capped by shipping routes, not quotas. <span class="est">ESTIMATE</span> So Iraq's push for a higher baseline is not about selling more now; it is about positioning for the post-war period, when Hormuz reopens.
+
+**4. Saudi Arabia keeps the initiative.** Thanks to its East–West pipeline to the Red Sea, Saudi Arabia can still export some crude while Hormuz is closed, and it holds most of the group's spare capacity. <span class="est">ESTIMATE</span> Deferring to June buys Riyadh time to see how the war ends and where prices settle.
+
+## Three scenarios to June 2027
+
+<span class="est">ESTIMATE</span>
+
+| Scenario | Condition | Effect on oil prices |
+|---|---|---|
+| **Compromise** (most likely) | Iraq and Kazakhstan get partly higher baselines in return for compliance pledges | Looser 2027 supply; downward pressure once fighting eases |
+| **Drift** | No agreement; current targets roll on | Little change; prices keep trading on war news |
+| **Split** | Iraq leaves or raises output on its own | Risk of a post-war output race; prices could fall sharply |
+
+**The takeaway:** in the short run, oil depends more on Hormuz and the Red Sea than on OPEC+. But once the war ends, today's capacity fight will shape prices in 2027–28. Existing forecasts already lean towards surplus: MUFG sees Brent averaging $88.75 in 2027, and the EIA about $77 in the fourth quarter of 2027. These are forecasts, not facts.

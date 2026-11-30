@@ -24,6 +24,24 @@ Iraq phản đối con số công suất sơ bộ khoảng **4,9 triệu thùng/
 - **Xăng ở Mỹ:** theo AAA, giá xăng thường trung bình ngày 29/11 là **3,517 USD/gallon**, so với 4,25 USD một tháng trước.
 - **Diesel:** khoảng **5,67 USD/gallon** ngày 28/11, so với 6,35 USD một tháng trước. Chuyên gia Patrick De Haan của GasBuddy dự báo diesel có thể giảm thêm 25–55 cent trong vài tuần tới.
 
-## Phân tích
+## Phân tích: vì sao “con số công suất” quan trọng hơn hạn mức
 
-<span class="est">ƯỚC TÍNH</span> Hoãn quyết định là kịch bản “giữ nguyên trạng”. Nó làm mất một chất xúc tác giá dầu trong ngắn hạn: trong vài tháng tới, giá sẽ chủ yếu chạy theo tin chiến sự ở Hormuz và Biển Đỏ, không theo OPEC+. Về trung hạn, việc Iraq và Kazakhstan chưa chịu con số công suất cho thấy đàm phán đến tháng 6 sẽ khó khăn. Nếu các nước này được nâng mốc, nguồn cung năm 2027 có thể dồi dào hơn, đúng lúc nhiều tổ chức đã dự báo dư cung.
+**1. Công suất là “cổ phần” trong nhóm.** Từ năm 2027, hạn mức của mỗi nước sẽ được tính dựa trên công suất tối đa đã được kiểm toán. Nói cách khác, con số công suất được chốt bây giờ sẽ quyết định mỗi nước được bán bao nhiêu dầu trong nhiều năm tới. <span class="est">ƯỚC TÍNH</span> Vì vậy, nước nào cũng có động cơ khai cao công suất của mình. Đây là lý do nhóm phải thuê tư vấn độc lập (DeGolyer and MacNaughton và một công ty khác), và cũng là lý do Iraq, Kazakhstan phản đối.
+
+**2. Tranh chấp mốc sản lượng từng làm OPEC+ rạn nứt.** Năm 2021, UAE đã công khai bất đồng với Ả Rập Xê Út về mốc sản lượng; nay UAE đã rời nhóm. <span class="est">ƯỚC TÍNH</span> Bài học này giải thích vì sao Riyadh chọn hoãn thay vì ép Iraq chấp nhận con số 4,9 triệu thùng/ngày: một cuộc ra đi nữa sẽ làm suy yếu khả năng điều tiết giá của cả nhóm.
+
+**3. Chiến tranh khiến hạn mức phần nào chỉ còn trên giấy.** Dầu xuất khẩu của Iraq (qua cảng Basra) và Kuwait chủ yếu phải đi qua eo Hormuz. Khi eo gần như đóng, sản lượng thực tế của các nước này bị giới hạn bởi đường vận chuyển, không phải bởi hạn mức. <span class="est">ƯỚC TÍNH</span> Vì vậy, Iraq đòi mốc cao hơn không phải để bán thêm ngay, mà để giành vị thế cho giai đoạn sau chiến tranh, khi Hormuz mở lại.
+
+**4. Ả Rập Xê Út giữ quyền chủ động.** Nhờ đường ống Đông–Tây sang Biển Đỏ, Ả Rập Xê Út vẫn xuất khẩu được một phần dầu khi Hormuz đóng, và đang giữ phần lớn công suất dự phòng của nhóm. <span class="est">ƯỚC TÍNH</span> Hoãn đến tháng 6 cho Riyadh thêm thời gian, cho đến khi biết chiến tranh kết thúc thế nào và giá dầu đi về đâu.
+
+## Ba kịch bản đến tháng 6/2027
+
+<span class="est">ƯỚC TÍNH</span>
+
+| Kịch bản | Điều kiện | Tác động giá dầu |
+|---|---|---|
+| **Thỏa hiệp** (khả năng cao nhất) | Iraq, Kazakhstan được nâng mốc một phần, đổi lại cam kết tuân thủ | Nguồn cung 2027 dồi dào hơn, giá chịu sức ép giảm khi chiến sự hạ nhiệt |
+| **Kéo dài** | Không thống nhất, hạn mức hiện tại tiếp tục áp dụng | Ít thay đổi; giá vẫn chạy theo tin chiến sự |
+| **Rạn nứt** | Iraq rời nhóm hoặc tự tăng sản lượng | Rủi ro cuộc đua sản lượng sau chiến tranh, giá có thể giảm mạnh |
+
+**Điều cần nhớ:** trong ngắn hạn, giá dầu phụ thuộc vào Hormuz và Biển Đỏ nhiều hơn vào OPEC+. Nhưng khi chiến tranh kết thúc, cuộc tranh cãi về công suất hôm nay sẽ quyết định giá dầu năm 2027–2028. Các dự báo hiện có đã nghiêng về dư cung: MUFG dự báo Brent bình quân 88,75 USD năm 2027, EIA dự báo khoảng 77 USD vào quý 4/2027. Đây là dự báo, không phải dữ kiện.

@@ -3,10 +3,10 @@ publish_at: '2026-11-30T06:00:00Z'
 edition: '2026-11-30'
 hold: false
 pick: false
-analysis: false
+analysis: true
 category: geo
 rank: 3
-read_minutes: 4
+read_minutes: 7
 image: graphic-{lang}.svg
 image_alt:
   vi: 'Thẻ số liệu: Iran nói mở lại eo trong 2 ngày nếu Mỹ chấp nhận; IRGC tuyên bố 2 tàu trúng thủy lôi; 17 tàu dầu bị tấn công từ 1/11; 5 mục tiêu Houthi ở Ras Isa bị phá hủy'
@@ -15,8 +15,8 @@ image_credit:
   vi: 'Đồ họa: Prim. Số liệu: Iran International, Xinhua, JMIC, Reuters.'
   en: 'Graphic: Prim. Data: Iran International, Xinhua, JMIC, Reuters.'
 low_reliability:
-  vi: Tin hai tàu dầu trúng thủy lôi chỉ dựa trên tuyên bố của IRGC; tin Houthi tấn công Jeddah chưa được Ả Rập Xê Út xác nhận; danh sách điều kiện của Iran lấy từ một trang tổng hợp; tin tàu cá và tin Starlink chỉ có một nguồn.
-  en: The tanker-mine claim rests only on the IRGC; the Houthi attack on Jeddah is unconfirmed by Saudi Arabia; Iran's list of conditions comes from an aggregator; the fishing-boat and Starlink items are single-sourced.
+  vi: Tin hai tàu dầu trúng thủy lôi chỉ dựa trên tuyên bố của IRGC; tin Houthi tấn công Jeddah chưa được Ả Rập Xê Út xác nhận; danh sách điều kiện của Iran lấy từ một trang tổng hợp; tin tàu cá, tin Starlink và số liệu rial, lạm phát của Iran chỉ có một nguồn.
+  en: The tanker-mine claim rests only on the IRGC; the Houthi attack on Jeddah is unconfirmed by Saudi Arabia; Iran's list of conditions comes from an aggregator; the fishing-boat, Starlink and Iranian rial and inflation figures are single-sourced.
 sources:
 - title: 'Iran International: Strait of Hormuz will remain closed, Iran''s navy chief says'
   url: https://www.iranintl.com/en/202611298145
@@ -34,3 +34,5 @@ sources:
   url: https://gulfnews.com/world/mena/us-iran-tensions-centcom-rejects-iranian-military-commanders-claims-over-naval-operations-1.500763812
 - title: 'Barlekha Today: Hormuz will reopen within two days if conditions are met'
   url: https://barlekhatoday.com/en/news/bn-20261129-15871
+- title: 'EIA: World oil transit chokepoints (số liệu nền trước khủng hoảng)'
+  url: https://www.eia.gov/international/analysis/special-topics/World_Oil_Transit_Chokepoints

@@ -6,7 +6,7 @@ pick: false
 analysis: true
 category: tech
 rank: 4
-read_minutes: 5
+read_minutes: 7
 image: graphic-{lang}.svg
 image_alt:
   vi: 'Dòng thời gian: 1/12 ông Huang trả lời kín 3 ủy ban Hạ viện; 2/12 tổng cố vấn Tim Teter; 3/12 ông Huang điều trần công khai ở Thượng viện; khoảng 10/12 ông Lutnick, chưa chốt'
@@ -15,8 +15,8 @@ image_credit:
   vi: 'Đồ họa: Prim. Số liệu: The Independent, WBTV, frnt.'
   en: 'Graphic: Prim. Data: The Independent, WBTV, frnt.'
 low_reliability:
-  vi: Phát biểu của ông Hassett trên CNN chỉ có qua nguồn thứ cấp; ngày điều trần của ông Lutnick chưa được xác nhận.
-  en: Mr Hassett's CNN remarks are known only through secondary sources; Mr Lutnick's hearing date is unconfirmed.
+  vi: Phát biểu của ông Hassett trên CNN chỉ có qua nguồn thứ cấp; ngày điều trần của ông Lutnick chưa được xác nhận; con số 15 triệu USD là cáo buộc chưa kiểm chứng của TNS Andy Kim.
+  en: Mr Hassett's CNN remarks are known only through secondary sources; Mr Lutnick's hearing date is unconfirmed; the $15m figure is Senator Andy Kim's unverified claim.
 sources:
 - title: 'CBS News: Kevin Hassett on Face the Nation, 29/11/2026'
   url: https://www.cbsnews.com/news/kevin-hassett-national-economic-council-face-the-nation-transcript-11-29-2026/

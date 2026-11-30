@@ -28,10 +28,39 @@ The affair over banned Nvidia chips turning up in China dominated America's Sund
 
 Earlier, according to the NYT and FT, Nvidia paused some advanced-chip shipments to Malaysia, Singapore, Thailand and Indonesia after new Commerce Department licensing rules.
 
-## Analysis
+## Analysis: three layers of risk
 
-<span class="est">ESTIMATE</span> Three things stand out:
+### 1. The export-control gap: chips that take the long way round
 
-1. **This is no longer a Democrats-only issue.** Republicans such as Mr McCaul and Mr Fitzpatrick speaking out suggests chip export controls could be written more tightly into law, whatever the White House wants.
-2. **The timing is bad for Nvidia.** Democrats take both chambers on 3 January 2027, so this week's hearings are only the opening act for next year's investigations.
-3. **South-East Asia is drawn in.** If Washington tightens chip licences for the region, data-centre projects in Malaysia, Singapore and their neighbours could slow.
+The US bans sales of its most advanced AI chips to China but allows conditional sales to many other countries. The gap is that chips can be sold legally to a company in a third country and then passed on to China. According to Representative McCaul, Megaspeed, the alleged shell company, bought about $12bn of chips in 2024 and $7bn in 2025.
+
+<span class="est">ESTIMATE</span> That is why the Commerce Department tightened licensing for Malaysia, Singapore, Thailand and Indonesia, and why Nvidia paused some shipments there. Writing licensing into the defence bill (NDAA) would shift some power from the White House to Congress: a more rigid system, but one harder to bargain over deal by deal.
+
+### 2. Governance risk: when the president picks the CEO
+
+Mr Trump's claim that he persuaded the board to reinstate Mr Huang raises questions about the board's independence. That is why Professor Sonnenfeld called the board weak, and why Ms Haley, a Republican, objected too.
+
+<span class="est">ESTIMATE</span> For investors, two risks have merged into one:
+
+- **Key-person risk:** Nvidia's value is closely tied to Mr Huang.
+- **Political risk:** Mr Huang's fate is now tied to his relationship with the White House.
+
+Once Democrats control Congress from 3 January 2027, that relationship will be a focus of their investigations. The stock's fall of more than 40% from its October high, as cited by Professor Sonnenfeld, suggests the market has started to price in a governance discount.
+
+### 3. Spillover into Washington politics
+
+Senator Andy Kim has suggested Mr Trump may have gained up to $15m from Nvidia's rally after Mr Huang's return. The claim is unverified. Representative Khanna has also had to explain his family trust's sale of Nvidia shares.
+
+<span class="est">ESTIMATE</span> The affair could therefore become a catalyst for a ban on stock trading by members of Congress, an idea with support in both parties.
+
+## The 3 December hearing: what to listen for
+
+<span class="est">ESTIMATE</span>
+
+| If Mr Huang… | What it means |
+|---|---|
+| Admits control gaps and sets out new procedures | Less pressure for legislation; the stock could recover |
+| Blames partners or regulations | Congress is more likely to tighten the rules in law; higher risk of 2027 investigations |
+| Is pressed hard on the White House's role | The story shifts from business to politics, which markets find harder to price |
+
+**For South-East Asia:** the new licensing rules could slow data-centre projects that use Nvidia chips in Malaysia, Singapore and Thailand. Countries in the region will also need to show they can stop chips being passed on if they want to stay destinations for AI investment.
