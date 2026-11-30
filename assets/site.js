@@ -46,3 +46,23 @@
   });
   if (!read('prim-lang')) { /* first visit: nothing stored until the reader chooses */ }
 })();
+
+// Feedback and newsletter forms (Formspree): submit without leaving the page
+(function () {
+  document.querySelectorAll('form.js-form').forEach(function (f) {
+    f.addEventListener('submit', function (e) {
+      if (!window.fetch || !window.FormData) { return; }
+      e.preventDefault();
+      var st = f.querySelector('.form-status');
+      var b = f.querySelector('button[type="submit"]');
+      st.textContent = f.getAttribute('data-sending'); b.disabled = true;
+      fetch(f.action, { method: 'POST', body: new FormData(f), headers: { Accept: 'application/json' } })
+        .then(function (r) {
+          if (!r.ok) { throw new Error('bad'); }
+          st.textContent = f.getAttribute('data-ok'); f.reset();
+        })
+        .catch(function () { st.textContent = f.getAttribute('data-err'); })
+        .then(function () { b.disabled = false; });
+    });
+  });
+})();

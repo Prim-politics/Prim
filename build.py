@@ -34,6 +34,12 @@ T = {
         "about": "Tóm tắt thời sự thế giới, thị trường và công nghệ mỗi ngày. Mọi bài viết đều ghi rõ nguồn ở cuối bài.",
         "sub_title": "Nhận bản tin và góp ý qua email",
         "sub_soon": "Tính năng đăng ký qua email sắp ra mắt.",
+        "sub_dek": "Nhập email để nhận bản tin Prim. Email chỉ dùng để gửi bản tin, bạn có thể hủy bất cứ lúc nào.",
+        "sub_btn": "Đăng ký", "email": "Email", "email_opt": "Email (không bắt buộc, nếu muốn Prim trả lời)",
+        "fb_title": "Góp ý cho bài này", "fb_dek": "Bạn thấy bài viết thế nào? Có số liệu nào sai, hoặc muốn Prim phân tích thêm điều gì?",
+        "fb_msg": "Góp ý của bạn", "fb_btn": "Gửi góp ý",
+        "f_sending": "Đang gửi…", "f_ok_fb": "Cảm ơn bạn! Prim đã nhận được góp ý.", "f_ok_sub": "Cảm ơn bạn đã đăng ký nhận tin Prim.",
+        "f_err": "Chưa gửi được. Bạn vui lòng thử lại sau.",
         "graphic": "Đồ họa", "photo": "Ảnh",
         "nw_title": "Đáng chú ý", "nw_dek": "Mỗi ngày thêm 2 bài được đọc nhiều nhất. Mỗi bài ở lại mục này 7 ngày.",
         "nw_empty": "Chưa có bài nào trong mục này.", "added": "Thêm ngày",
@@ -62,6 +68,12 @@ T = {
         "about": "A daily digest of world affairs, markets and technology. Every story lists its sources at the end.",
         "sub_title": "Newsletter and feedback by email",
         "sub_soon": "Email sign-up is coming soon.",
+        "sub_dek": "Enter your email to get the Prim newsletter. We only use it to send the newsletter; you can unsubscribe at any time.",
+        "sub_btn": "Subscribe", "email": "Email", "email_opt": "Email (optional, if you would like a reply)",
+        "fb_title": "Feedback on this story", "fb_dek": "What did you think? Did we get a figure wrong, or is there something you would like us to analyse further?",
+        "fb_msg": "Your feedback", "fb_btn": "Send feedback",
+        "f_sending": "Sending…", "f_ok_fb": "Thank you! Prim has received your feedback.", "f_ok_sub": "Thank you for subscribing to Prim.",
+        "f_err": "Something went wrong. Please try again later.",
         "graphic": "Graphic", "photo": "Photo",
         "nw_title": "Noteworthy", "nw_dek": "The two most-read stories are added each day. Each one stays here for 7 days.",
         "nw_empty": "Nothing here yet.", "added": "Added",
@@ -90,6 +102,60 @@ CATS = {
 
 
 EDITION = {}
+
+
+def site_config():
+    """data/site.json holds public settings, e.g. {"formspree": "<form id>"}. PRIM_FORMSPREE overrides for previews."""
+    cfg = {}
+    p = os.path.join(ROOT, "data", "site.json")
+    if os.path.exists(p):
+        with open(p, encoding="utf-8") as f:
+            cfg = json.load(f)
+    if os.environ.get("PRIM_FORMSPREE"):
+        cfg["formspree"] = os.environ["PRIM_FORMSPREE"]
+    return cfg
+
+
+FORMSPREE = (site_config().get("formspree") or "").strip()
+
+
+def form_attrs(lang, ok_key):
+    t = T[lang]
+    return (f'action="https://formspree.io/f/{esc(FORMSPREE)}" method="POST" data-ok="{esc(t[ok_key])}" '
+            f'data-err="{esc(t["f_err"])}" data-sending="{esc(t["f_sending"])}"')
+
+
+def subscribe_form(lang):
+    t = T[lang]
+    if not FORMSPREE:
+        return f"<p>{t['sub_soon']}</p>"
+    return f"""<p>{t['sub_dek']}</p>
+<form class="js-form sub-form" {form_attrs(lang, 'f_ok_sub')}>
+<input type="hidden" name="loai" value="dang-ky"><input type="hidden" name="ngon_ngu" value="{lang}">
+<input type="hidden" name="_subject" value="Prim: đăng ký nhận tin">
+<input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="sub-row"><label class="sr" for="sub-email-{lang}">{t['email']}</label><input id="sub-email-{lang}" type="email" name="email" required placeholder="{t['email']}" autocomplete="email">
+<button class="btn-solid" type="submit">{t['sub_btn']}</button></div>
+<p class="form-status" role="status" aria-live="polite"></p>
+</form>"""
+
+
+def feedback_form(p, lang):
+    if not FORMSPREE:
+        return ""
+    t = T[lang]
+    title = p["lang"][lang]["title"]
+    return f"""<section class="feedback"><h2 class="section-label">{t['fb_title']}</h2>
+<p class="note">{t['fb_dek']}</p>
+<form class="js-form fb-form" {form_attrs(lang, 'f_ok_fb')}>
+<input type="hidden" name="loai" value="gop-y"><input type="hidden" name="bai" value="{esc(p['slug'])}"><input type="hidden" name="ngon_ngu" value="{lang}">
+<input type="hidden" name="_subject" value="Prim: góp ý bài {esc(title)}">
+<input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label for="fb-msg">{t['fb_msg']}</label><textarea id="fb-msg" name="gop_y" rows="4" required maxlength="3000"></textarea>
+<label for="fb-email">{t['email_opt']}</label><input id="fb-email" type="email" name="email" autocomplete="email">
+<div><button class="btn-solid" type="submit">{t['fb_btn']}</button></div>
+<p class="form-status" role="status" aria-live="polite"></p>
+</form></section>"""
 
 
 def esc(s):
@@ -252,7 +318,7 @@ def page(lang, path, title, description, body, active="", extra_head="", redirec
     </div>
     <div class="footer-sub">
       <p class="sp-label">{t['sub_title']}</p>
-      <p>{t['sub_soon']}</p>
+      {subscribe_form(lang)}
     </div>
   </div>
   <div class="wrap footer-legal">© {dt.datetime.now(VN).year} {t['rights']}</div>
@@ -553,6 +619,7 @@ def build_post(p, lang):
 <div class="prose">{d['html']}</div>
 <section class="post-sources"><h2 class="section-label">{t['sources']}</h2><ol>{srcs}</ol></section>
 {low_html}
+{feedback_form(p, lang)}
 </article>"""
     og = f"/posts/{p['slug']}/{p['image']}".replace("{lang}", lang) if p.get("image") and not p["image"].startswith("http") else None
     return page(lang, f"/posts/{p['slug']}/", d["title"], d.get("dek", d["title"]), body, og_image=og)
