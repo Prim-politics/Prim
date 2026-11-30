@@ -1,0 +1,259 @@
+{
+ "date": "2026-11-30",
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.344,70",
+      "en": "7,344.70"
+     },
+     "change": {
+      "vi": "+0,65%",
+      "en": "+0.65%"
+     },
+     "note": {
+      "vi": "Tháng 11 khoảng −2,5%",
+      "en": "November about −2.5%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "24.479,21",
+      "en": "24,479.21"
+     },
+     "change": {
+      "vi": "+1,45%",
+      "en": "+1.45%"
+     },
+     "note": {
+      "vi": "Chip nhớ, an ninh mạng dẫn dắt",
+      "en": "Led by memory chips and cybersecurity"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "50.823,73",
+      "en": "50,823.73"
+     },
+     "change": {
+      "vi": "+0,10%",
+      "en": "+0.10%"
+     },
+     "note": {
+      "vi": "Một nguồn (TradingEconomics) ghi +0,33%",
+      "en": "One source (TradingEconomics) has +0.33%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "60.070,75",
+      "en": "60,070.75"
+     },
+     "change": {
+      "vi": "+2,32%",
+      "en": "+2.32%"
+     },
+     "note": {
+      "vi": "+1.360 điểm",
+      "en": "+1,360 points"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "22.902,43",
+      "en": "22,902.43"
+     },
+     "change": {
+      "vi": "+0,92%",
+      "en": "+0.92%"
+     },
+     "note": {
+      "vi": "Một nguồn",
+      "en": "Single source"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.674,49",
+      "en": "3,674.49"
+     },
+     "change": {
+      "vi": "+1,89%",
+      "en": "+1.89%"
+     },
+     "note": {
+      "vi": "Một nguồn; PMI sản xuất 49,4",
+      "en": "Single source; factory PMI 49.4"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "643,92",
+      "en": "643.92"
+     },
+     "change": {
+      "vi": "0,0%",
+      "en": "0.0%"
+     },
+     "note": {
+      "vi": "Tháng 11 −0,4%",
+      "en": "November −0.4%"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, tháng 2)",
+      "en": "Brent crude (ICE, Feb)"
+     },
+     "value": {
+      "vi": "90,44",
+      "en": "90.44"
+     },
+     "change": {
+      "vi": "−0,44%",
+      "en": "−0.44%"
+     },
+     "note": {
+      "vi": "HĐ tháng 1 đáo hạn ở 95,66 (+0,23%); tháng 11 giảm gần 19%",
+      "en": "Jan contract expired at 95.66 (+0.23%); November down almost 19%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX)",
+      "en": "WTI crude (NYMEX)"
+     },
+     "value": {
+      "vi": "82,40",
+      "en": "82.40"
+     },
+     "change": {
+      "vi": "−0,82%",
+      "en": "−0.82%"
+     },
+     "note": {
+      "vi": "Tháng 11 giảm gần 21%",
+      "en": "November down almost 21%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng giao ngay (USD/oz)",
+      "en": "Spot gold (USD/oz)"
+     },
+     "value": {
+      "vi": "≈3.636",
+      "en": "≈3,636"
+     },
+     "change": {
+      "vi": "−0,47%",
+      "en": "−0.47%"
+     },
+     "note": {
+      "vi": "Tháng giảm thứ ba liên tiếp",
+      "en": "Third straight monthly loss"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "159,72",
+      "en": "159.72"
+     },
+     "change": {
+      "vi": "+0,10%",
+      "en": "+0.10%"
+     },
+     "note": {
+      "vi": "Ông Ueda phát tín hiệu tăng lãi suất 18/12",
+      "en": "Ueda signals a hike on 18 Dec"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "1,0884",
+      "en": "1.0884"
+     },
+     "change": {
+      "vi": "−0,46%",
+      "en": "−0.46%"
+     },
+     "note": {
+      "vi": "Có lúc 1,0860, thấp nhất 19 tháng; DXY ≈104,6",
+      "en": "Touched 1.0860, a 19-month low; DXY ≈104.6"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.682",
+      "en": "25,682"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN, giảm 5 đồng",
+      "en": "SBV central rate, down 5 dong"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "vi": "Giá chốt ngày thứ Hai 30/11 (giờ New York). Vàng và tỷ giá là mức cuối phiên New York, xấp xỉ. Lợi suất Mỹ 10 năm khoảng 4,94% (các nguồn lệch từ 4,92% đến 4,97%). Nguồn: Vistap Global, Time Bulletin, Tradingkey, Panthere Group, Reuters (qua Lufkin Daily News, Business Recorder, The Library), FXStreet, Finscans, Vietbao.",
+  "en": "Closing prices for Monday 30 Nov (New York time). Gold and currencies are approximate late New York levels. The US 10-year yield was about 4.94% (sources range from 4.92% to 4.97%). Sources: Vistap Global, Time Bulletin, Tradingkey, Panthere Group, Reuters (via Lufkin Daily News, Business Recorder, The Library), FXStreet, Finscans, Vietbao."
+ }
+}

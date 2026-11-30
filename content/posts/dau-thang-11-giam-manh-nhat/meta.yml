@@ -1,0 +1,37 @@
+type: article
+publish_at: '2026-12-01T06:00:00Z'
+edition: '2026-12-01'
+hold: false
+pick: true
+analysis: false
+category: market
+rank: 3
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: Brent giảm 19% và WTI giảm 21% trong tháng 11; xăng AAA 3,51 USD,
+    diesel 5,63 USD/gallon'
+  en: 'Data cards: Brent down 19% and WTI down 21% in November; AAA gasoline $3.51,
+    diesel $5.63 a gallon'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Reuters, AAA.'
+  en: 'Graphic: Prim. Data: Reuters, AAA.'
+low_reliability:
+  vi: Giá chốt Brent và WTI ngày 30/11 đến từ một bản tin Reuters (được nhiều trang
+    đăng lại); tin Houthi tấn công Ả Rập Xê Út chưa được xác nhận.
+  en: The 30 November Brent and WTI settlements come from one Reuters report (republished
+    by several sites); the Houthi attack claims on Saudi Arabia are unconfirmed.
+sources:
+- title: 'Business Recorder (Reuters): Oil falls and marks first monthly loss since
+    June'
+  url: https://www.brecorder.com/news/40451494/oil-falls-and-marks-first-monthly-loss-since-june-on-middle-east-exports
+- title: 'Cornerstone Futures: Morning highlights, 30/11/2026'
+  url: https://www.cornerstonefuturesllc.com/post/morning-highlights-oil-set-for-first-monthly-loss-since-june-as-opec-defers-2027-quotas-and-iran-a
+- title: 'Anadolu Agency: Oil prices rise as OPEC+ postpones production decision'
+  url: https://www.aa.com.tr/en/energy/oil/oil-prices-rise-as-opec-postpones-production-decision-amid-supply-concerns/61300
+- title: 'AAA: Gas prices'
+  url: https://gasprices.aaa.com/
+- title: 'WNY Papers: AAA travelers see pump prices drop'
+  url: https://www.wnypapers.com/news/article/current/2026/11/30/167639/aaa-travelers-see-pump-prices-drop
+- title: 'CBS4: Gas prices drop to nearly $3.50 per gallon'
+  url: https://cbs4local.com/news/nation-world/gas-prices-drop-to-nearly-350-per-gallon-four-states-under-3-aaa-iran-war-gasbuddy-president-trump-lauren-boebert-midterms-rrt

@@ -1,0 +1,38 @@
+type: article
+publish_at: '2026-12-01T06:00:00Z'
+edition: '2026-12-01'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 1
+read_minutes: 6
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Dòng thời gian: 1/12 bỏ phiếu kín, 3/12 điều trần Nvidia, 9/12 hạn FISA, 11/12
+    hết hạn ngân sách, 3/1 Quốc hội mới'
+  en: 'Timeline: 1 Dec secret ballot, 3 Dec Nvidia hearing, 9 Dec FISA deadline, 11
+    Dec funding lapses, 3 Jan new Congress'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Washington Post, WUNC, Forbes, Fox News.'
+  en: 'Graphic: Prim. Data: Washington Post, WUNC, Forbes, Fox News.'
+low_reliability:
+  vi: Phương án gia hạn ngân sách đến tháng 3 dựa trên Punchbowl qua nguồn dẫn lại;
+    phát biểu của ông Trump về ông Schumer mới thấy ở một số ít nguồn.
+  en: The stopgap-to-March outlook relies on Punchbowl as relayed by others; Mr Trump's
+    remark on Mr Schumer appears in only a few sources.
+sources:
+- title: 'The Daily Record (Washington Post): Senate Democrats vote on Schumer leadership
+    challenge'
+  url: https://thedailyrecord.com/2026/11/30/senate-democrats-vote-schumer-leadership-challenge-van-hollen/
+- title: 'Spectrum News: Democrats'' Senate majority leader vote on Tuesday'
+  url: https://spectrumlocalnews.com/hi/hawaii/politics/2026/11/30/democrats-senate-majority-leader-vote-on-tuesday
+- title: 'HNGN: Van Hollen claims 15-plus votes, Trump attacks Schumer'
+  url: https://www.hngn.com/articles/273920/20261130/van-hollen-claims-15-plus-votes-trump-attacks-schumer.htm
+- title: 'WUNC American Homefront: Some of Trump''s defense priorities are likely
+    to die'
+  url: https://americanhomefront.wunc.org/news/2026-11-30/some-of-trumps-defense-priorities-are-likely-to-die-even-before-the-new-congress-takes-office
+- title: 'Fox News: Trump''s spy chiefs put Republican leaders on the clock'
+  url: https://foxnews.com/politics/trumps-spy-chiefs-put-republican-leaders-clock-huge-priority-power-shift-looms-congress
+- title: 'Forbes: Stock futures rise as AI shares extend recovery'
+  url: https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/

@@ -1,0 +1,37 @@
+type: article
+publish_at: '2026-12-01T06:00:00Z'
+edition: '2026-12-01'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 6
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu Hormuz: IRGC nói 3 tàu trúng thủy lôi, 7 sự cố UKMTO trong tuần,
+    xuất khẩu vùng Vịnh 12,5 triệu thùng/ngày, 0–2 tàu dầu/ngày ngoài hộ tống'
+  en: 'Hormuz data cards: IRGC says 3 ships hit mines, 7 UKMTO incidents in a week,
+    Gulf exports 12.5 million b/d, 0–2 tankers a day outside escorts'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Al Jazeera, Reuters, Cornerstone Futures.'
+  en: 'Graphic: Prim. Data: Al Jazeera, Reuters, Cornerstone Futures.'
+low_reliability:
+  vi: Tin ba tàu trúng thủy lôi chỉ dựa trên tuyên bố của IRGC; vụ tàu kéo, số tàu
+    ngoài hộ tống và phát biểu của ông Trump với Axios mỗi tin chỉ có một nguồn.
+  en: The three mine strikes rest only on an IRGC statement; the tug incident, the
+    escort-transit figure and Mr Trump's Axios remark each have a single source.
+sources:
+- title: 'Al Jazeera: Iran''s two-day proposal to open Strait of Hormuz on table,
+    Araghchi says'
+  url: https://www.aljazeera.com/news/2026/11/30/irans-two-day-proposal-to-open-strait-of-hormuz-on-table-araghchi-says
+- title: 'Tribune India: US CENTCOM says it destroyed Iranian vessel attempting to
+    lay sea mines'
+  url: https://www.tribuneindia.com/news/iranian-sea-drone/us-centcom-says-it-destroyed-iranian-vessel-attempting-to-lay-sea-mines-in-strait-of-hormuz
+- title: 'FinancialMarkets.com: Oil fell then rose in first trading since OPEC deferred
+    2027 decision'
+  url: https://www.financialmarkets.com/article/oil-fell-then-rose-in-the-first-trading-since-opec-deferred-its-2027-decision
+- title: 'Cornerstone Futures: Morning highlights, 30/11/2026'
+  url: https://www.cornerstonefuturesllc.com/post/morning-highlights-oil-set-for-first-monthly-loss-since-june-as-opec-defers-2027-quotas-and-iran-a
+- title: 'Yadval Journal: 30 November 2026 daily newsletter'
+  url: https://yadvaljournal.substack.com/p/november-30-2026-daily-newsletter

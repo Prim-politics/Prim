@@ -1,0 +1,36 @@
+type: article
+publish_at: '2026-12-01T06:00:00Z'
+edition: '2026-12-01'
+hold: false
+pick: false
+analysis: true
+category: tech
+rank: 5
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Dòng thời gian Nvidia: 23/11 ông Huang trở lại, 30/11 cổ phiếu đi ngang, 1/12
+    phiên kín Hạ viện, 3/12 điều trần Thượng viện'
+  en: 'Nvidia timeline: 23 Nov Huang returns, 30 Nov shares flat, 1 Dec closed House
+    session, 3 Dec Senate hearing'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Forbes, Euronews, Newsquawk.'
+  en: 'Graphic: Prim. Data: Forbes, Euronews, Newsquawk.'
+low_reliability:
+  vi: Thông tin Pháp ủng hộ Hà Lan về ASML và chi tiết Gigabyte hiện chỉ có một nguồn
+    tổng hợp.
+  en: The France–Netherlands stance on ASML and the Gigabyte detail come from a single
+    aggregator.
+sources:
+- title: 'Forbes: Stock futures rise as AI shares extend recovery but Nvidia dips
+    ahead of CEO testimony'
+  url: https://www.forbes.com/sites/siladityaray/2026/11/30/stock-futures-rise-as-ai-shares-extend-recovery-but-nvidia-dips-ahead-of-ceo-congressional-testimony/
+- title: 'Euronews: Jensen Huang to face House interviews on Nvidia''s sales to China
+    on 1 December'
+  url: https://www.euronews.com/2026/11/17/jensen-huang-to-face-house-interviews-on-nvidias-sales-to-china-on-december-1
+- title: 'Newsquawk: Daily European equity opening news, 30/11/2026'
+  url: https://www.newsquawk.com/headlines/newsquawk-daily-european-equity-opening-news---30th-november-2026
+- title: 'Everything Briefing: Today''s news (NYT headlines)'
+  url: https://everythingbriefing.substack.com/p/todays-news-history-and-a-hiatus
+- title: 'WUNC American Homefront: NDAA stalled over chip export controls'
+  url: https://americanhomefront.wunc.org/news/2026-11-30/some-of-trumps-defense-priorities-are-likely-to-die-even-before-the-new-congress-takes-office

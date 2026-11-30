@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-01T06:00:00Z'
+edition: '2026-12-01'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 11
+read_minutes: 1
+sources:
+- title: 'Bloomberg: Tesla shares rise on report SpaceX takeover is drawing near'
+  url: https://www.bloomberg.com/news/articles/2026-11-30/tesla-shares-rise-on-report-spacex-takeover-is-drawing-near
+- title: 'Finviz (Dow Jones): Stock futures climb as tech rebound continues'
+  url: https://finviz.com/news/427950/stock-futures-climb-as-tech-rebound-continues

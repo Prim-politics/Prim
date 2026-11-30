@@ -1,0 +1,18 @@
+type: brief
+publish_at: '2026-12-01T06:00:00Z'
+edition: '2026-12-01'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 15
+read_minutes: 1
+sources:
+- title: 'Nhân Dân: VN-Index down 0.08% on November 30'
+  url: https://en.nhandan.vn/infographic-vn-index-down-008-on-november-30-post169826.html
+- title: 'Thương Trường: VN-Index giảm nhẹ, khối ngoại bán ròng'
+  url: https://thuongtruong.com.vn/news/chung-khoan-3011-vn-index-giam-nhe-khoi-ngoai-ban-rong-gan-650-ty-dong-172620.html
+- title: 'Vietbao: Tỷ giá USD hôm nay 1/12'
+  url: https://vietbao.vn/ty-gia-usd-hom-nay-112-gia-ban-usd-o-quanh-muc-25682-dongusd-617643.html
+- title: 'Báo Quốc tế: Giá vàng hôm nay 1/12/2026'
+  url: https://baoquocte.vn/gia-vang-hom-nay-1-12-2026-loi-nguoc-dong-bat-thanh-giam-thang-thu-ba-lien-tiep-vang-trong-nuoc-cao-hon-the-gioi-21-trieu-dong-475621.html

@@ -1,0 +1,38 @@
+type: article
+publish_at: '2026-12-01T06:00:00Z'
+edition: '2026-12-01'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 4
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ thanh: Nasdaq +1,45%, S&P 500 +0,65%, Dow +0,10%, Nikkei +2,32%, Thượng
+    Hải +1,89%, Hang Seng +0,92%, Stoxx 600 đi ngang, KOSPI +6,21%'
+  en: 'Bar chart: Nasdaq +1.45%, S&P 500 +0.65%, Dow +0.10%, Nikkei +2.32%, Shanghai
+    +1.89%, Hang Seng +0.92%, Stoxx 600 flat, KOSPI +6.21%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Vistap Global, Time Bulletin, Tradingkey, Reuters.'
+  en: 'Graphic: Prim. Data: Vistap Global, Time Bulletin, Tradingkey, Reuters.'
+low_reliability:
+  vi: Giá đóng cửa Hang Seng, Thượng Hải và mức biến động của Dow có nguồn lệch nhau
+    hoặc chỉ một nguồn.
+  en: The Hang Seng and Shanghai closes and the size of the Dow's move are single-sourced
+    or conflict between sources.
+sources:
+- title: 'Vistap Global: Stocks rally into month end, 30/11/2026'
+  url: https://vistapglobal.com/stocks-rally-into-month-end-november-30-2026-nasdaq-jumps-1-45-as-ai-trade-rebounds-summit-therapeutics-soars-and-cybersecurity-climbs-on-way-to-jobs-data-ant-eprx-googl-modd-mu-nflx-n/
+- title: 'Time Bulletin: Stocks end final trading session of November higher'
+  url: https://timebulletin.us/stocks-end-final-trading-session-of-november-higher/
+- title: 'Toledo Blade (AP): Tech stocks send Wall Street to first 2-day winning streak'
+  url: https://www.toledoblade.com/business/stock-market/2026/11/30/more-gains-tech-stocks-send-wall-street-first-2-day-winning-streak/stories/20261130091
+- title: 'TradingEconomics: US stocks close November strong'
+  url: https://tradingeconomics.com/united-states/stock-market/news/505970
+- title: 'Tradingkey: Japan and South Korea stocks'
+  url: https://www.tradingkey.com/analysis/stocks/more/262327193-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey
+- title: 'Panthere Group: Wall Street might open broadly higher'
+  url: https://www.pantheregroup.com/2026/11/30/wall-street-might-open-broadly-higher-6/
+- title: 'Lufkin Daily News (Reuters): European shares log modest November loss'
+  url: https://lufkindailynews.com/news_reuters/business/european-shares-log-modest-november-loss-on-ai-concerns-spanish-elections-in-focus/article_e5827120-e14c-5c73-85ad-85d2ed28e1e1.html

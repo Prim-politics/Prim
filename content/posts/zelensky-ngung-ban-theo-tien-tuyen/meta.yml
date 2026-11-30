@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-01T06:00:00Z'
+edition: '2026-12-01'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 14
+read_minutes: 1
+sources:
+- title: 'The Hill via Yahoo: Zelensky rejects US-mediated peace terms'
+  url: https://www.yahoo.com/news/politics/articles/zelensky-rejects-us-mediated-peace-140104468.html
+- title: 'HNGN: Zelensky backs front-line ceasefire'
+  url: https://www.hngn.com/articles/273991/20261130/zelensky-backs-front-line-ceasefire-542-drones-target-moscow.htm

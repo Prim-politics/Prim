@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-01T06:00:00Z'
+edition: '2026-12-01'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 13
+read_minutes: 1
+sources:
+- title: 'Eurasia Business News: Bitcoin ends its worst month since 2022 below $60,000'
+  url: https://eurasiabusinessnews.com/2026/11/30/crypto-market-today-november-30-2026-bitcoin-ends-its-worst-month-since-2022-below-60000/
+- title: 'The Company Chronicle: Crypto prices today, 30/11/2026'
+  url: https://thecompanychronicle.com/story/crypto-prices-today-november-30-2026

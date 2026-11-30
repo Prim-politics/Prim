@@ -1,0 +1,42 @@
+type: article
+publish_at: '2026-12-01T06:00:00Z'
+edition: '2026-12-01'
+hold: false
+pick: true
+analysis: true
+category: market
+rank: 2
+read_minutes: 6
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: xác suất BOJ tăng lãi suất khoảng 87%, Fed từ 92%, USD/JPY 159,72,
+    lợi suất JGB 10 năm 2,64%'
+  en: 'Data cards: BOJ hike odds about 87%, Fed 92% or more, USD/JPY 159.72, 10-year
+    JGB yield 2.64%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: TradingEconomics, Reuters, CME.'
+  en: 'Graphic: Prim. Data: TradingEconomics, Reuters, CME.'
+low_reliability:
+  vi: Phát biểu của bà Lagarde, ông Bailey và tỷ giá USD/JPY chính xác hiện chỉ có
+    một nguồn mỗi tin; xác suất tăng lãi suất của Fed lệch nhau giữa các nguồn.
+  en: The Lagarde and Bailey remarks and the exact USD/JPY level each rest on a single
+    source; Fed hike odds differ between sources.
+sources:
+- title: 'The Edge Malaysia: BOJ''s Ueda signals December rate hike'
+  url: https://theedgemalaysia.com/node/827819
+- title: 'Japan Times: BOJ''s Ueda and a December rate hike'
+  url: https://www.japantimes.co.jp/business/2026/11/30/economy/boj-ueda-december-rate-hike/
+- title: 'TradingEconomics: Japan 10-year yield'
+  url: https://tradingeconomics.com/japan/government-bond-yield/news/605280
+- title: 'TradingNews: Dollar-yen holds 159.67 as Ueda lifts December hike odds'
+  url: https://www.tradingnews.com/news/dollar-yen-holds-159-67-as-ueda-lifts-december-hike-odds-putting-160-90-usd-upside-against-tokyos-160-line
+- title: 'The Motley Fool: Interest rates are likely going up in December'
+  url: https://fool.com/investing/2026/11/30/the-latest-inflation-data-all-but-seals-the-deal-interest-rates-are-likely-going-up-in-december
+- title: 'Tradingpedia: Pound slips as Fed bets undermine GBP/USD recovery'
+  url: https://www.tradingpedia.com/2026/11/30/pound-slips-as-fed-bets-undermine-gbp-usd-recovery/
+- title: 'Edge Consultancy: Lagarde at ECON hearing'
+  url: https://edgeconsultancykw.com/lagarde-ecb-no-rate-path-pre-committed-econ-hearing/
+- title: 'Nation Press: RBI seen hiking repo to 5.75% in December'
+  url: https://www.nationpress.com/business/rbi-seen-hiking-repo-to-575percent-in-december
+- title: 'Finscans: US dollar index hits 104.60 as EUR/USD slides'
+  url: https://finscans.com/news/2026/11/30/us-dollar-index-hits-10460-as-eurusd-slides-to-19-month-lows

@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-01T06:00:00Z'
+edition: '2026-12-01'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 12
+read_minutes: 1
+sources:
+- title: 'CGTN: China''s manufacturing PMI edges up to 49.4 in November'
+  url: https://news.cgtn.com/news/2026-11-30/China-s-manufacturing-PMI-edges-up-to-49-4-in-November-1SulqtjWW6A/p.html
+- title: 'SCIO: November PMI'
+  url: http://english.scio.gov.cn/pressroom/2026-11/30/content_118794606.html
