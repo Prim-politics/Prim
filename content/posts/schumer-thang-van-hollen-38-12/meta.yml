@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-02T06:00:00Z'
+edition: '2026-12-02'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 2
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ cột: Schumer 38 phiếu, Van Hollen 12 phiếu'
+  en: 'Bar chart: Schumer 38 votes, Van Hollen 12'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Washington Examiner, New Republic.'
+  en: 'Graphic: Prim. Data: Washington Examiner, New Republic.'
+low_reliability:
+  vi: Danh sách 12 thượng nghị sĩ không bầu ông Schumer dựa trên Washington Examiner và tuyên bố công
+    khai của từng người; phiếu bầu là phiếu kín.
+  en: The list of 12 senators who did not back Mr Schumer comes from the Washington Examiner and individual
+    statements; the ballot was secret.
+sources:
+- title: 'Washington Examiner: The 12 Senate Democrats who voted against Schumer'
+  url: https://www.washingtonexaminer.com/news/senate/4818966/12-democrats-vote-against-chuck-schumer-senate-majority-leader/
+- title: 'The New Republic: Schumer wins Senate leader'
+  url: https://newrepublic.com/post/218460/chuck-schumer-wins-senate-leader-chris-van-hollen
+- title: 'OPB (AP): Schumer is reelected Democratic leader'
+  url: https://www.opb.org/article/2026/12/01/schumer-reelected-democratic-leader-defeating-challenge-van-hollen/
+- title: 'ABC News: Schumer elected Senate majority leader'
+  url: https://abcnews.com/Politics/senate-majority-leader-election-schumer-van-hollen-test/story?id=138536604
+- title: 'NBC New York: Schumer reelected as Democratic leader'
+  url: https://www.nbcnewyork.com/news/politics/schumer-van-hollen-senate-democrats-vote-majority-leader/6577743/

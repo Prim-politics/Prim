@@ -1,0 +1,36 @@
+type: article
+publish_at: '2026-12-02T06:00:00Z'
+edition: '2026-12-02'
+hold: false
+pick: true
+analysis: false
+category: market
+rank: 1
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: Brent 94,79 USD, WTI 86,41 USD, xăng AAA 3,489 USD/gallon, diesel 5,632 USD/gallon'
+  en: 'Data cards: Brent $94.79, WTI $86.41, AAA gasoline $3.489 a gallon, diesel $5.632 a gallon'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: ICE, NYMEX qua Reuters; AAA.'
+  en: 'Graphic: Prim. Data: ICE, NYMEX via Reuters; AAA.'
+low_reliability:
+  vi: Tin ba tàu chở dầu trúng thủy lôi chỉ dựa trên tuyên bố của IRGC; chưa cơ quan hàng hải nào xác
+    nhận độc lập.
+  en: The report of three tankers hitting mines rests only on an IRGC statement; no maritime authority
+    has independently confirmed it.
+sources:
+- title: 'The Circuitry: Brent settles at $94.79 and WTI at $86.41'
+  url: https://thecircuitry.to/article/brent-settles-at-9479-and-wti-at-8641-as-oil-jumps-nearly-5-mx57s6w6
+- title: 'MLQ.ai: Oil jumps nearly 5% as WTI settles at $86.41'
+  url: https://mlq.ai/news/oil-heads-for-a-20-november-drop-as-iran-claims-new-hormuz-mine-strikes/
+- title: Straits Daily Brief, 1/12/2026
+  url: https://straits.live/briefs/2026-12-01
+- title: 'Khaleej Times: live updates, 1/12/2026'
+  url: https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-1-2026
+- title: 'STL News (AAA via Bloomberg): US gasoline dips below $3.50'
+  url: https://www.stl.news/us-gasoline-prices-december-1-2026/
+- title: 'ConsumerAffairs (GasBuddy): Gas prices fall 13 cents'
+  url: https://www.consumeraffairs.com/news/gas-prices-fall-13-cents-as-299-becomes-the-most-common-price-120126.html
+- title: 'Capital Digest: Gas and diesel prices drop for fifth straight week'
+  url: https://capitaldigest.com/drivers-catch-another-break-as-u-s-gas-and-diesel-prices-keep-sliding/

@@ -1,0 +1,18 @@
+type: brief
+publish_at: '2026-12-02T06:00:00Z'
+edition: '2026-12-02'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 11
+read_minutes: 1
+sources:
+- title: 'Motley Fool: Stock market today, 1/12/2026'
+  url: https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/
+- title: '24/7 Wall St: S&P 500 closes at 7,402'
+  url: https://247wallst.com/cards/money-went-back-into-tech-to-start-december-the-nasdaq-adde-gspc-market-bell-01m8spsa1jb0336mm5955st2tv
+low_reliability:
+  vi: Lý do tăng giá (dự án của SpaceX) hiện chỉ có một nguồn và chưa được hai công ty xác nhận.
+  en: The reason for the jump (the SpaceX project) comes from a single source and is unconfirmed by either
+    company.

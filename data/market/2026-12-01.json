@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-01",
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.404,20",
+      "en": "7,404.20"
+     },
+     "change": {
+      "vi": "+0,81%",
+      "en": "+0.81%"
+     },
+     "note": {
+      "vi": "+59,47 điểm; một nguồn ghi 7.402,42",
+      "en": "+59.47 points; one source has 7,402.42"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "24.800,05",
+      "en": "24,800.05"
+     },
+     "change": {
+      "vi": "+1,31%",
+      "en": "+1.31%"
+     },
+     "note": {
+      "vi": "Công nghệ, chip AI dẫn dắt",
+      "en": "Led by tech and AI chips"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "50.935,33",
+      "en": "50,935.33"
+     },
+     "change": {
+      "vi": "+0,22%",
+      "en": "+0.22%"
+     },
+     "note": {
+      "vi": "Một nguồn ghi 51.019,90",
+      "en": "One source has 51,019.90"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "60.381,74",
+      "en": "60,381.74"
+     },
+     "change": {
+      "vi": "+0,57%",
+      "en": "+0.57%"
+     },
+     "note": {
+      "vi": "Một nguồn khác ghi +0,47%",
+      "en": "Another source has +0.47%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "22.800,89",
+      "en": "22,800.89"
+     },
+     "change": {
+      "vi": "−0,44%",
+      "en": "−0.44%"
+     },
+     "note": {
+      "vi": "Một nguồn; công nghệ bị bán",
+      "en": "Single source; tech sold off"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.653,22",
+      "en": "3,653.22"
+     },
+     "change": {
+      "vi": "−0,58%",
+      "en": "−0.58%"
+     },
+     "note": {
+      "vi": "Một nguồn; ChiNext −2,88%",
+      "en": "Single source; ChiNext −2.88%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "648,76",
+      "en": "648.76"
+     },
+     "change": {
+      "vi": "+0,75%",
+      "en": "+0.75%"
+     },
+     "note": {
+      "vi": "Phiên tăng thứ tư liên tiếp",
+      "en": "Fourth straight gain"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, tháng 2)",
+      "en": "Brent crude (ICE, Feb)"
+     },
+     "value": {
+      "vi": "94,79",
+      "en": "94.79"
+     },
+     "change": {
+      "vi": "+4,81%",
+      "en": "+4.81%"
+     },
+     "note": {
+      "vi": "Iran nói 3 tàu trúng thủy lôi (chưa xác nhận)",
+      "en": "Iran says 3 tankers hit mines (unconfirmed)"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX)",
+      "en": "WTI crude (NYMEX)"
+     },
+     "value": {
+      "vi": "86,41",
+      "en": "86.41"
+     },
+     "change": {
+      "vi": "+4,87%",
+      "en": "+4.87%"
+     },
+     "note": {
+      "vi": "+4,01 USD",
+      "en": "+$4.01"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng giao ngay (USD/oz)",
+      "en": "Spot gold (USD/oz)"
+     },
+     "value": {
+      "vi": "≈3.632",
+      "en": "≈3,632"
+     },
+     "change": {
+      "vi": "≈−0,9%",
+      "en": "≈−0.9%"
+     },
+     "note": {
+      "vi": "Theo 2 nguồn; một nguồn đầu phiên ghi 3.647",
+      "en": "Per 2 sources; one early report had 3,647"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "≈160,85",
+      "en": "≈160.85"
+     },
+     "change": {
+      "vi": "≈+0,7%",
+      "en": "≈+0.7%"
+     },
+     "note": {
+      "vi": "Vượt 160 lần đầu từ cuối tháng 7; Bloomberg ghi 160,47",
+      "en": "Above 160 for first time since late July; Bloomberg had 160.47"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "≈1,0860",
+      "en": "≈1.0860"
+     },
+     "change": {
+      "vi": "≈−0,2%",
+      "en": "≈−0.2%"
+     },
+     "note": {
+      "vi": "Lạm phát euro tháng 11 3,7%; DXY ≈104,8",
+      "en": "Euro-area November inflation 3.7%; DXY ≈104.8"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.685",
+      "en": "25,685"
+     },
+     "change": {
+      "vi": "+3 đồng",
+      "en": "+3 dong"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN; Vietcombank bán 26.170",
+      "en": "SBV central rate; Vietcombank sells at 26,170"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "vi": "Giá chốt ngày thứ Ba 1/12 (giờ New York). Vàng và tỷ giá là mức cuối phiên New York, xấp xỉ; mức thay đổi của USD/JPY và EUR/USD tính so với bảng ngày 30/11. Lợi suất Mỹ 10 năm khoảng 5,05% (một nguồn ghi 4,93%). Nguồn: Motley Fool, Vistap Global, 24/7 Wall St, Reuters (qua MarketScreener, The Circuitry, MLQ), Wisevoter, ad-hoc-news, The Library, FXEmpire, USAGOLD, Thời báo Ngân hàng, Vietbao.",
+  "en": "Closing prices for Tuesday 1 Dec (New York time). Gold and currencies are approximate late New York levels; USD/JPY and EUR/USD changes are computed against the 30 Nov table. The US 10-year yield was about 5.05% (one source has 4.93%). Sources: Motley Fool, Vistap Global, 24/7 Wall St, Reuters (via MarketScreener, The Circuitry, MLQ), Wisevoter, ad-hoc-news, The Library, FXEmpire, USAGOLD, Thoi bao Ngan hang, Vietbao."
+ }
+}

@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-02T06:00:00Z'
+edition: '2026-12-02'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 4
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ: 85 lượt tàu mỗi ngày qua Hormuz trước khủng hoảng, chỉ 3 lượt ngày 29/11'
+  en: 'Chart: 85 daily Hormuz transits before the crisis, only 3 on 29 November'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: IMF PortWatch qua Straits Daily Brief.'
+  en: 'Graphic: Prim. Data: IMF PortWatch via Straits Daily Brief.'
+low_reliability:
+  vi: Chi tiết về danh sách cấm tàu kéo dựa trên phần trích bài WSJ qua Political Wire; tuyên bố của IRGC
+    và phát biểu của ông Trump về Israel chưa được xác nhận độc lập.
+  en: Details of the tugboat ban rely on WSJ excerpts via Political Wire; the IRGC claim and Mr Trump's
+    remark on Israel have not been independently confirmed.
+sources:
+- title: 'Political Wire (WSJ): Iran attacks the fleet of tugboats keeping Hormuz open'
+  url: https://politicalwire.com/2026/12/01/iran-attacks-the-fleet-of-tugboats-keeping-hormuz-open/
+- title: Straits Daily Brief, 1/12/2026
+  url: https://straits.live/briefs/2026-12-01
+- title: 'UPI: Iran claims three oil tankers struck mines near Strait of Hormuz'
+  url: https://www.upi.com/Top_News/World-News/2026/12/01/iran-hormuz-strait-oil-tankers-mines/9231796155567
+- title: 'Khaleej Times: live updates, 1/12/2026'
+  url: https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-1-2026
+- title: 'Al Jazeera: Israel''s president picks Eisenkot to form next government'
+  url: https://www.aljazeera.com/news/2026/11/7/israels-president-picks-eisenkot-over-netanyahu-to-form-next-government

@@ -1,0 +1,19 @@
+type: brief
+publish_at: '2026-12-02T06:00:00Z'
+edition: '2026-12-02'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 12
+read_minutes: 1
+sources:
+- title: 'MarketScreener (Reuters): Japan''s Nikkei rises'
+  url: https://www.marketscreener.com/news/japan-s-nikkei-rises-following-wall-street-tech-gains-ibiden-surges-ce7851dfd888fe23
+- title: 'ad-hoc-news: Hang Seng closes 0.44% lower'
+  url: https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-44-prozent-lower-as-tech-shares-sell-off/70571959
+- title: 'ad-hoc-news: Shanghai Composite closes 0.58% lower'
+  url: https://www.ad-hoc-news.de/boerse/news/marktberichte/shanghai-composite-closes-0-58-prozent-lower-as-tech-stocks-slide/70572011
+low_reliability:
+  vi: Số liệu Hang Seng và Shanghai mỗi chỉ số chỉ có một nguồn.
+  en: The Hang Seng and Shanghai figures each come from a single source.

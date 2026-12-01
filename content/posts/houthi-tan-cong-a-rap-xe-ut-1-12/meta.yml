@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-02T06:00:00Z'
+edition: '2026-12-02'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 13
+read_minutes: 1
+sources:
+- title: 'Khaleej Times: live updates, 1/12/2026'
+  url: https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-december-1-2026
+- title: 'The Circuitry: Brent settles at $94.79'
+  url: https://thecircuitry.to/article/brent-settles-at-9479-and-wti-at-8641-as-oil-jumps-nearly-5-mx57s6w6
+low_reliability:
+  vi: Con số 60 binh sĩ thiệt mạng chỉ thấy ở tiêu đề blog tin trực tiếp dẫn AFP.
+  en: The figure of 60 soldiers killed appears only in a live-blog headline citing AFP.
