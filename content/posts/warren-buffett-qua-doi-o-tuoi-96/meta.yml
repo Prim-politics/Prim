@@ -1,0 +1,25 @@
+type: article
+publish_at: '2026-12-03T06:00:00Z'
+edition: '2026-12-03'
+hold: false
+pick: true
+analysis: false
+category: market
+rank: 2
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: Thẻ số liệu về Warren Buffett và việc chuyển giao ở Berkshire Hathaway
+  en: Data cards on Warren Buffett and the Berkshire Hathaway handover
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Berkshire Hathaway, Fox Business, Washington Post.'
+  en: 'Graphic: Prim. Data: Berkshire Hathaway, Fox Business, Washington Post.'
+sources:
+- title: 'Fox Business: Warren Buffett, investor who built Berkshire Hathaway, dies
+    at 96'
+  url: https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96
+- title: 'Washington Post: Warren Buffett, homespun investor who built a vast fortune,
+    dies at 96'
+  url: https://www.washingtonpost.com/obituaries/2026/12/01/warren-buffett-homespun-investor-who-built-vast-fortune-dies-96/
+- title: 'MarketScreener (Reuters): Press digest, Wall Street Journal, 2 December'
+  url: https://www.marketscreener.com/news/press-digest-wall-street-journal-december-2-ce7851dcdb88f121

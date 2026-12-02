@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-03T06:00:00Z'
+edition: '2026-12-03'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 13
+read_minutes: 1
+sources:
+- title: 'Longbridge (Reuters): European shares end at two-week high on defence boost'
+  url: https://longbridge.com/en/news/307534288
+- title: 'Newsquawk: European market wrap, 2/12/2026'
+  url: https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---2nd-december-2026

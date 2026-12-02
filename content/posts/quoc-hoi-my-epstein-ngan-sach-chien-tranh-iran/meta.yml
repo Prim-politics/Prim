@@ -1,0 +1,29 @@
+type: article
+publish_at: '2026-12-03T06:00:00Z'
+edition: '2026-12-03'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 4
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian các mốc của Quốc hội Mỹ trong tháng 12/2026
+  en: Timeline of US Congress deadlines in December 2026
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: NBC, Al Jazeera, Jewish Insider, Roll Call.'
+  en: 'Graphic: Prim. Data: NBC, Al Jazeera, Jewish Insider, Roll Call.'
+sources:
+- title: 'Al Jazeera: US Congress passes a new Epstein files bill. What would it do?'
+  url: https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do
+- title: 'NBC News: Senate passes bill on Epstein files'
+  url: https://www.nbcnews.com/politics/congress/senate-passes-bill-epstein-files-trump-rcna612390
+- title: 'Jewish Insider: Senate Democrats, defense supplemental and the Iran war'
+  url: https://jewishinsider.com/2026/12/senate-democrats-supplemental-defense-funds-iran-war/
+- title: 'Roll Call: Iran war, divergent funding plans cloud year-end spending deal'
+  url: https://www.rollcall.com/2026/12/01/iran-war-divergent-funding-plans-cloud-year-end-spending-deal
+- title: 'Anadolu: Trump urges Congress to approve $1.5T military budget'
+  url: https://www.aa.com.tr/en/americas/trump-urges-congress-to-approve-15t-military-budget/4145984
+- title: 'Yahoo Finance (AP): Republicans pull vote on partial stock-trading ban'
+  url: https://finance.yahoo.com/markets/article/republicans-abruptly-pull-a-vote-to-partially-ban-lawmakers-stock-trading-democrats-say-they-will-move-a-comprehensive-ban-next-year-205554553.html

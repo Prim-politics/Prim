@@ -1,0 +1,21 @@
+type: brief
+publish_at: '2026-12-03T06:00:00Z'
+edition: '2026-12-03'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 11
+read_minutes: 1
+low_reliability:
+  vi: Tin truyền hình nhà nước Iran về việc nhắm vào cơ sở Abqaiq và Khurais chưa
+    được Ả Rập Xê Út xác nhận.
+  en: Iranian state TV's report of attacks aimed at Abqaiq and Khurais has not been
+    confirmed by Saudi Arabia.
+sources:
+- title: 'Kayhan Life: LNG tanker hit by projectile in Strait of Hormuz, UKMTO says'
+  url: https://kayhanlife.com/news/iran/lng-tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-says/
+- title: 'Al Jazeera: Iran war live, 2/12/2026'
+  url: https://www.aljazeera.com/news/liveblog/2026/12/2/iran-war-live-saudi-arabia-qatar-sign-defence-pact-for-joint-coordination
+- title: 'Newsquawk: NYT on Strait of Hormuz fighting'
+  url: https://www.newsquawk.com/headlines/fighting-between-the-us-and-iran-over-the-strait-of-hormuz-has-reached-its-highest-intensity-since-the-summer-and-american-forces-have-suffered-more-damage-than-the-pentagon-has-made-public-reports-nyt-citing-us-officials

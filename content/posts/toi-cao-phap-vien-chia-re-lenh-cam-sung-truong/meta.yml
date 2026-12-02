@@ -1,0 +1,23 @@
+type: article
+publish_at: '2026-12-03T06:00:00Z'
+edition: '2026-12-03'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 5
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: Thẻ số liệu về hai vụ kiện lệnh cấm súng trường tấn công tại Tòa án Tối cao
+    Mỹ
+  en: Data cards on the two assault-weapons ban cases at the US Supreme Court
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AP, CBS News.'
+  en: 'Graphic: Prim. Data: AP, CBS News.'
+sources:
+- title: 'WCAX (AP): Supreme Court seems split on whether assault weapons bans violate
+    the Second Amendment'
+  url: https://www.wcax.com/2026/12/02/supreme-court-seems-split-whether-assault-weapons-bans-violate-second-amendment/
+- title: 'CBS News: Supreme Court weighs AR-15 bans in Connecticut and Cook County'
+  url: https://cbsnews.com/news/supreme-court-ar-15-semiautomatic-weapons-bans-connecticut-cook-county

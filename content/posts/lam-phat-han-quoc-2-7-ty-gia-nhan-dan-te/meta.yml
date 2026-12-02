@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-03T06:00:00Z'
+edition: '2026-12-03'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 15
+read_minutes: 1
+sources:
+- title: 'Korea JoongAng Daily: Inflation eases to 2.7% in November'
+  url: https://www.koreajoongangdaily.com/business/inflation-eases-to-27-in-november-as-agricultural-prices-fall/13001169
+- title: 'Tradingpedia: PBOC nudges yuan fix weaker at 6.7079'
+  url: https://www.tradingpedia.com/2026/12/02/pboc-nudges-yuan-fix-weaker-at-6-7079-vs-us-dollar/

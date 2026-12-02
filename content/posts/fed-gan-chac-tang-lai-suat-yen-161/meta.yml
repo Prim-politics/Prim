@@ -1,0 +1,34 @@
+type: article
+publish_at: '2026-12-03T06:00:00Z'
+edition: '2026-12-03'
+hold: false
+pick: false
+analysis: true
+category: market
+rank: 7
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Lịch họp các ngân hàng trung ương lớn trong tháng 12/2026
+  en: December 2026 calendar of major central-bank meetings
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Reuters, Kitco, Investing.com.'
+  en: 'Graphic: Prim. Data: Reuters, Kitco, Investing.com.'
+low_reliability:
+  vi: Dự báo RBI tăng lãi suất ngày 4/12 chỉ dựa trên các trang nhận định trước cuộc
+    họp.
+  en: The expectation of an RBI hike on 4 December rests only on preview sites.
+sources:
+- title: 'Kitco (Reuters poll): Fed to raise rates this month and again early next
+    year'
+  url: https://www.kitco.com/news/off-the-wire/2026-12-02/fed-raise-interest-rates-month-and-again-early-next-year-0
+- title: 'Kitco (Reuters): Dollar firm on Fed hike bets, yen at 161'
+  url: https://www.kitco.com/news/off-the-wire/2026-12-02/dollar-firm-fed-hike-bets-yen-161-puts-japan-intervention-focus
+- title: 'Japan Times: Weak yen revives July intervention risk'
+  url: https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/
+- title: 'Investing.com: BOJ''s Ueda signals possible rate hike at December meeting'
+  url: https://in.investing.com/news/stock-market-news/bojs-ueda-signals-possible-rate-hike-at-december-meeting-93CH-5729402
+- title: 'RTÉ: Euro zone flash inflation, November'
+  url: https://www.rte.ie/news/business/2026/1201/1601278-euro-zone-flash-inflation-november-reading/
+- title: 'Trading Economics: US 10-year Treasury yield'
+  url: https://tradingeconomics.com/united-states/government-bond-yield/news/606320

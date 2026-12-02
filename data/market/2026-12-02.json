@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-02",
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.401,26",
+      "en": "7,401.26"
+     },
+     "change": {
+      "vi": "−0,04%",
+      "en": "−0.04%"
+     },
+     "note": {
+      "vi": "−2,94 điểm; tiền rời công nghệ sang y tế",
+      "en": "−2.94 points; money moved from tech to health care"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "24.689,01",
+      "en": "24,689.01"
+     },
+     "change": {
+      "vi": "−0,45%",
+      "en": "−0.45%"
+     },
+     "note": {
+      "vi": "Chip giảm: SOX −2,59%, Nvidia −3%",
+      "en": "Chips fell: SOX −2.59%, Nvidia −3%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "51.257,32",
+      "en": "51,257.32"
+     },
+     "change": {
+      "vi": "+0,63%",
+      "en": "+0.63%"
+     },
+     "note": {
+      "vi": "+321,99 điểm; phiên tăng thứ bảy liên tiếp",
+      "en": "+321.99 points; seventh straight gain"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "60.632,73",
+      "en": "60,632.73"
+     },
+     "change": {
+      "vi": "+0,46%",
+      "en": "+0.46%"
+     },
+     "note": {
+      "vi": "Phiên tăng thứ năm; AP ghi +1,8% (có thể là giữa phiên)",
+      "en": "Fifth straight gain; AP has +1.8% (possibly intraday)"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "≈22.663",
+      "en": "≈22,663"
+     },
+     "change": {
+      "vi": "≈−0,6%",
+      "en": "≈−0.6%"
+     },
+     "note": {
+      "vi": "BYD ≈−6,9%, Geely ≈−5%",
+      "en": "BYD ≈−6.9%, Geely ≈−5%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.667,76",
+      "en": "3,667.76"
+     },
+     "change": {
+      "vi": "+0,40%",
+      "en": "+0.40%"
+     },
+     "note": {
+      "vi": "Quỹ nhà nước mua vào",
+      "en": "State-backed funds bought"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "656,02",
+      "en": "656.02"
+     },
+     "change": {
+      "vi": "+1,1%",
+      "en": "+1.1%"
+     },
+     "note": {
+      "vi": "Cao nhất hai tuần; quốc phòng ≈+3%",
+      "en": "Two-week high; defence ≈+3%"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, tháng 2)",
+      "en": "Brent crude (ICE, Feb)"
+     },
+     "value": {
+      "vi": "95,33",
+      "en": "95.33"
+     },
+     "change": {
+      "vi": "+0,57%",
+      "en": "+0.57%"
+     },
+     "note": {
+      "vi": "Tàu LNG trúng vật thể bay ở Hormuz",
+      "en": "LNG tanker hit by a projectile in Hormuz"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX, tháng 1)",
+      "en": "WTI crude (NYMEX, Jan)"
+     },
+     "value": {
+      "vi": "86,99",
+      "en": "86.99"
+     },
+     "change": {
+      "vi": "+0,67%",
+      "en": "+0.67%"
+     },
+     "note": {
+      "vi": "Tồn kho Mỹ +3,29 triệu thùng (EIA)",
+      "en": "US stocks +3.29m barrels (EIA)"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng Comex (USD/oz)",
+      "en": "Comex gold (USD/oz)"
+     },
+     "value": {
+      "vi": "3.651,90",
+      "en": "3,651.90"
+     },
+     "change": {
+      "vi": "+1,43%",
+      "en": "+1.43%"
+     },
+     "note": {
+      "vi": "Giá chốt Comex; giao ngay có lúc 3.674",
+      "en": "Comex settlement; spot touched 3,674"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "≈161,36",
+      "en": "≈161.36"
+     },
+     "change": {
+      "vi": "≈+0,3%",
+      "en": "≈+0.3%"
+     },
+     "note": {
+      "vi": "Đỉnh 161,48, yên yếu nhất bốn tháng",
+      "en": "Peak 161.48, weakest yen in four months"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "≈1,0867",
+      "en": "≈1.0867"
+     },
+     "change": {
+      "vi": "≈+0,1%",
+      "en": "≈+0.1%"
+     },
+     "note": {
+      "vi": "Có lúc 1,0852, thấp nhất từ tháng 4/2025",
+      "en": "Touched 1.0852, lowest since April 2025"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.700",
+      "en": "25,700"
+     },
+     "change": {
+      "vi": "+15 đồng",
+      "en": "+15 dong"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN, cao kỷ lục; Vietcombank bán 26.210–26.290",
+      "en": "SBV central rate, a record; Vietcombank sells at 26,210–26,290"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "vi": "Giá chốt ngày thứ Tư 2/12 (giờ New York). Hang Seng chưa có số chốt hai chữ số thập phân. USD/JPY và EUR/USD là mức cuối phiên châu Âu–Mỹ, xấp xỉ; mức thay đổi tính so với bảng ngày 1/12. Lợi suất Mỹ 10 năm khoảng 5,08%. Nguồn: Vista Partners, The Company Chronicle, ad-hoc-news, Longbridge, The Library, The Circuitry, GoldSeek, Kitco (Reuters), Thời báo Tài chính, VOV.",
+  "en": "Closing prices for Wednesday 2 Dec (New York time). No two-decimal Hang Seng close was available. USD/JPY and EUR/USD are approximate late European–US levels; changes are computed against the 1 Dec table. The US 10-year yield was about 5.08%. Sources: Vista Partners, The Company Chronicle, ad-hoc-news, Longbridge, The Library, The Circuitry, GoldSeek, Kitco (Reuters), Thoi bao Tai chinh, VOV."
+ }
+}

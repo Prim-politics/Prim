@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-03T06:00:00Z'
+edition: '2026-12-03'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 12
+read_minutes: 1
+sources:
+- title: 'Báo Tin tức (TTXVN): VN-Index giảm hơn 6 điểm, khối ngoại bán ròng 1.500
+    tỷ đồng'
+  url: https://baotintuc.vn/vn-index-giam-hon-6-diem-khoi-ngoai-ban-rong-1500-ty-dong-post1407727.html
+- title: 'Thời báo Ngân hàng: Khối ngoại ồ ạt bán ròng, VN-Index lùi về 1.669 điểm'
+  url: https://thoibaonganhang.vn/khoi-ngoai-o-at-ban-rong-vn-index-lui-ve-1669-diem-191562.html
+- title: 'Thị trường Tài chính Tiền tệ: Ngày 2/12, tỷ giá trung tâm tăng 15 đồng'
+  url: https://thitruongtaichinhtiente.vn/ngay-2-12-ty-gia-trung-tam-tang-15-dong-87453.html

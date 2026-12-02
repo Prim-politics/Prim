@@ -1,0 +1,38 @@
+type: article
+publish_at: '2026-12-03T06:00:00Z'
+edition: '2026-12-03'
+hold: false
+pick: true
+analysis: true
+category: tech
+rank: 1
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian vụ Nvidia trước Quốc hội Mỹ, từ 23/11 đến phiên điều trần công
+    khai 3/12
+  en: Timeline of the Nvidia case before Congress, from 23 Nov to the public hearing
+    on 3 Dec
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Fortune, CBS, Bloomberg, CNBC.'
+  en: 'Graphic: Prim. Data: Fortune, CBS, Bloomberg, CNBC.'
+low_reliability:
+  vi: Cáo buộc về khoản tài trợ 25 triệu USD cho phòng khiêu vũ và mức chia 50%/25%
+    doanh thu H200 chỉ dựa trên lời một nghị sĩ Dân chủ; Nhà Trắng chưa phản hồi.
+    Tin chính phủ cân nhắc mua cổ phần Nvidia chưa có quy mô cụ thể.
+  en: The claims about a $25 million ballroom donation and a 50%/25% cut of H200 sales
+    rest on one Democratic lawmaker's account; the White House has not responded.
+    The report of a possible government stake in Nvidia gives no size.
+sources:
+- title: 'Fortune: Government warns Nvidia as Huang hearings continue'
+  url: https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/
+- title: 'CBS News: Jensen Huang testimony, Megaspeed and China'
+  url: https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/
+- title: 'Bloomberg: Jensen Huang admits Nvidia AI chips were diverted to China'
+  url: https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china
+- title: 'CNBC: Nvidia general counsel Tim Teter before Congress'
+  url: https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html
+- title: 'The New Republic: Huang, the ballroom donation and its timing'
+  url: https://newrepublic.com/post/218508/nvidia-ceo-jensen-huang-ballroom-donation-timing-trump
+- title: 'Seoul Economic Daily: US government moves to take Nvidia stake'
+  url: https://en.sedaily.com/world/2026/12/03/us-government-moves-to-take-nvidia-stake-amid-china-chip

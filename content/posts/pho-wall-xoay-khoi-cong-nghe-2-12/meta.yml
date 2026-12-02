@@ -1,0 +1,31 @@
+type: article
+publish_at: '2026-12-03T06:00:00Z'
+edition: '2026-12-03'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 6
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ thanh mức thay đổi của Dow, S&P 500, Nasdaq, SOX, Nvidia, Salesforce
+    và Snowflake ngày 2/12
+  en: Bar chart of 2 Dec changes for the Dow, S&P 500, Nasdaq, SOX, Nvidia, Salesforce
+    and Snowflake
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Vista Partners, The Company Chronicle, StockAnalysis.'
+  en: 'Graphic: Prim. Data: Vista Partners, The Company Chronicle, StockAnalysis.'
+sources:
+- title: 'Vista Partners: Stock market today, 2/12/2026'
+  url: https://vistapglobal.com/dow-hits-51257-as-healthcare-and-defensives-lead-tech-slips-on-nvidia-scrutiny-and-salesforce-sinks-after-the-bell-wednesday-december-2-2026-ant-crm-eprx-evr-googl-ibb-ko-lly-modd/
+- title: 'The Company Chronicle: Dow up 0.6%, Nasdaq down 0.4%, chips sink 2.6%'
+  url: https://thecompanychronicle.com/story/stocks-close-dow-up-0-6-percent-nasdaq-down-0-4-chips-sink-2-6-10-year-5-08-december-2-2026
+- title: 'StockTitan: Stock market today live, 2/12/2026'
+  url: https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026
+- title: 'StockAnalysis: Salesforce Q3 FY2027 earnings, weak forecast'
+  url: https://stockanalysis.com/news/crm-q3-fy2027-earnings-weak-forecast/
+- title: 'SEC: Salesforce Q3 FY27 results (exhibit 99.1)'
+  url: https://www.sec.gov/Archives/edgar/data/0001108524/000110852426000258/crm-q3fy27xexhibit991.htm
+- title: 'Investing.com: Why is Alphabet stock sliding today'
+  url: https://ng.investing.com/news/stock-market-news/why-is-alphabet-stock-sliding-today-93CH-2838975

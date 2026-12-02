@@ -1,0 +1,36 @@
+type: article
+publish_at: '2026-12-03T06:00:00Z'
+edition: '2026-12-03'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 3
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: Brent 95,33 USD, WTI 86,99 USD, xăng AAA 3,496 USD/gallon, diesel
+    5,596 USD/gallon'
+  en: 'Data cards: Brent $95.33, WTI $86.99, AAA gasoline $3.496 a gallon, diesel
+    $5.596 a gallon'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: ICE, NYMEX qua The Circuitry, The Library; AAA.'
+  en: 'Graphic: Prim. Data: ICE, NYMEX via The Circuitry, The Library; AAA.'
+low_reliability:
+  vi: Tin IRGC nói thêm tàu dầu trúng thủy lôi và tin truyền hình nhà nước Iran về
+    việc nhắm vào cơ sở Abqaiq, Khurais của Aramco chưa được xác nhận độc lập.
+  en: IRGC claims of more tankers hitting mines and Iranian state TV reports of attacks
+    aimed at Aramco's Abqaiq and Khurais sites have not been independently confirmed.
+sources:
+- title: 'The Circuitry: Brent settles at $95.33 and WTI at $86.99'
+  url: https://thecircuitry.to/article/brent-settles-at-9533-and-wti-at-8699-as-oil-extends-its-rally-mx6na76q
+- title: 'The Library: Futures & Options report, 2/12/2026'
+  url: https://thelibraryestate.com/futures-options-market-report-oil-settles-higher-again-as-hormuz-incidents-outweigh-eia-inventory-builds-dec-2-2026/
+- title: 'BOE Report (Reuters): US crude, gasoline and distillate stocks rise'
+  url: https://boereport.com/2026/12/02/us-crude-stocks-gasoline-and-distillate-inventories-rise-eia-4/
+- title: 'Kayhan Life: LNG tanker hit by projectile in Strait of Hormuz, UKMTO says'
+  url: https://kayhanlife.com/news/iran/lng-tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-says/
+- title: 'Transport Topics (Bloomberg): Oil prices'
+  url: https://www.ttnews.com/articles/oil-prices-biggest-gain
+- title: 'AAA: Gas prices'
+  url: https://gasprices.aaa.com/
