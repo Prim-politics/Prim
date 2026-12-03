@@ -1,0 +1,40 @@
+type: article
+publish_at: '2026-12-04T06:00:00Z'
+edition: '2026-12-04'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 4
+read_minutes: 5
+image_alt:
+  vi: 'Dòng thời gian Quốc hội Mỹ tháng 12: luật hồ sơ Epstein, hạn chót ngân sách 11/12 và
+    Quốc hội mới ngày 3/1/2027'
+  en: 'Timeline of the US Congress in December: the Epstein files bill, the 11 Dec funding deadline
+    and the new Congress on 3 Jan 2027'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: ABC, AP, Reuters, Newsweek.'
+  en: 'Graphic: Prim. Data: ABC, AP, Reuters, Newsweek.'
+low_reliability:
+  vi: Nội dung dự thảo của các thượng nghị sĩ Dân chủ về chiến dịch Iran đến từ một trang tổng
+    hợp dẫn nhiều báo. Tin ông Trump hỏi ý kiến về việc thay Bộ trưởng Hegseth chỉ có một nguồn
+    gốc (Washington Post).
+  en: The content of the Democratic senators' draft on Iran operations comes from an aggregator
+    citing several outlets. The report that Trump asked allies about replacing Defense Secretary
+    Hegseth has a single original source (Washington Post).
+sources:
+- title: 'Yahoo News (AP): Congress struggles over Iran war funding ahead of shutdown deadline'
+  url: https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html
+- title: 'Newscord: Senate Democrats seek to restrict US-Iran war funding in CR'
+  url: https://newscord.org/article/senate-democrats-seek-to-restrict-us-iran-war-funding-in-continuing-resolution-t--Story_20261203_SchumerandJeffriesCl55d030fe
+- title: 'ABC News: House votes on second Epstein files transparency bill'
+  url: https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138
+- title: 'Hawaii Tribune-Herald (Reuters): Senate unanimously passes Epstein bill'
+  url: https://www.hawaiitribune-herald.com/2026/12/03/nation-world-news/senate-unanimously-passes-epstein-bill-trump-signing-uncertain/
+- title: 'Newsweek: Trump''s approval rating 4 weeks after the midterms'
+  url: https://newsweek.com/trumps-approval-rating-changed-4-weeks-historic-midterm-loss-12783991
+- title: 'Just Security: Early Edition, 3/12/2026'
+  url: https://justsecurity.org/166729/early-edition-december-3-2026
+- title: 'The Intercept: Schumer, Jeffries and ending the Iran war'
+  url: https://theintercept.com/2026/12/03/schumer-jeffries-iran-war-end/
+image: graphic-{lang}.svg

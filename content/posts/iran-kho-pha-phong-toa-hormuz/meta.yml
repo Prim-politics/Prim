@@ -1,0 +1,22 @@
+type: brief
+publish_at: '2026-12-04T06:00:00Z'
+edition: '2026-12-04'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 12
+read_minutes: 1
+sources:
+- title: 'RealClearWorld (Washington Post): Iran is testing the blockade but struggling to break
+    it'
+  url: https://www.realclearworld.com/2026/12/03/iran_is_testing_the_blockade_but_struggling_to_break_it_1224599.html
+- title: 'Just Security: Early Edition, 3/12/2026'
+  url: https://justsecurity.org/166729/early-edition-december-3-2026
+- title: '10 Things: Global news, 3/12/2026'
+  url: https://www.10things.news/p/10-things-global-news-3rd-december-48b
+low_reliability:
+  vi: Tuyên bố của IRGC về tuyến đi và máy bay hộ tống chưa được xác minh độc lập. Con số 33
+    vụ tấn công đến từ một bản tổng hợp tin.
+  en: The IRGC's claims about the route and the escort are not independently verified. The figure
+    of 33 attacks comes from a news digest.

@@ -1,0 +1,33 @@
+type: article
+publish_at: '2026-12-04T06:00:00Z'
+edition: '2026-12-04'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 3
+read_minutes: 3
+image_alt:
+  vi: 'Thẻ số liệu: Brent 92,94 USD, WTI 84,36 USD, xăng Mỹ 3,50 USD/gallon, diesel 5,57 USD/gallon'
+  en: 'Data cards: Brent $92.94, WTI $84.36, US gasoline $3.50 a gallon, diesel $5.57 a gallon'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: ICE, NYMEX qua The Circuitry và Rigzone; AAA.'
+  en: 'Graphic: Prim. Data: ICE, NYMEX via The Circuitry and Rigzone; AAA.'
+low_reliability:
+  vi: Tin Iran tấn công các cơ sở Abqaiq và Khurais của Ả Rập Xê Út chưa được xác minh độc lập.
+  en: Iranian claims of strikes on Saudi Arabia's Abqaiq and Khurais facilities have not been
+    independently verified.
+sources:
+- title: 'The Circuitry: Oil falls as WTI settles at $84.36 and Brent at $92.94'
+  url: https://thecircuitry.to/article/oil-falls-as-wti-settles-at-8436-and-brent-at-9294-mx82mjz0
+- title: 'Rigzone: Oil falls as traders take profits'
+  url: https://www.rigzone.com/news/oil_falls_as_traders_take_profits-03-dec-2026-185235-article
+- title: 'AAA: National average drops 5 cents since Thanksgiving Day'
+  url: https://newsroom.aaa.com/2026/12/national-average-drops-5-cents-since-thanksgiving-day/
+- title: 'AAA: Gas prices'
+  url: https://gasprices.aaa.com/
+- title: 'Vermont Business Magazine: Gas prices fall, still historic high for season'
+  url: https://vermontbiz.com/news/2026/december/03/gas-prices-fall-still-historic-high-season
+- title: 'Newsweek: US gas prices are falling but these states face a spike'
+  url: https://www.newsweek.com/us-gas-prices-are-falling-but-these-states-face-a-spike-12775780
+image: graphic-{lang}.svg

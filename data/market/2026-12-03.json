@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-03",
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.405,98",
+      "en": "7,405.98"
+     },
+     "change": {
+      "vi": "+0,06%",
+      "en": "+0.06%"
+     },
+     "note": {
+      "vi": "+4,72 điểm; an ninh mạng và chip tăng, tiền số giảm",
+      "en": "+4.72 points; cybersecurity and chips up, crypto down"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "24.773,02",
+      "en": "24,773.02"
+     },
+     "change": {
+      "vi": "+0,34%",
+      "en": "+0.34%"
+     },
+     "note": {
+      "vi": "Nvidia −0,8% trong ngày điều trần",
+      "en": "Nvidia −0.8% on hearing day"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "51.156,87",
+      "en": "51,156.87"
+     },
+     "change": {
+      "vi": "−0,20%",
+      "en": "−0.20%"
+     },
+     "note": {
+      "vi": "−100,45 điểm; dứt chuỗi tăng bảy phiên, Salesforce −4,9%",
+      "en": "−100.45 points; seven-day streak ends, Salesforce −4.9%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "61.609,90",
+      "en": "61,609.90"
+     },
+     "change": {
+      "vi": "+1,61%",
+      "en": "+1.61%"
+     },
+     "note": {
+      "vi": "Phiên tăng thứ sáu; SoftBank ≈+12%",
+      "en": "Sixth straight gain; SoftBank ≈+12%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "22.502,00",
+      "en": "22,502.00"
+     },
+     "change": {
+      "vi": "−0,71%",
+      "en": "−0.71%"
+     },
+     "note": {
+      "vi": "Một nguồn; AP giữa phiên ghi ≈−0,5%",
+      "en": "Single source; AP intraday had ≈−0.5%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.664,02",
+      "en": "3,664.02"
+     },
+     "change": {
+      "vi": "−0,10%",
+      "en": "−0.10%"
+     },
+     "note": {
+      "vi": "Một nguồn",
+      "en": "Single source"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "656,67",
+      "en": "656.67"
+     },
+     "change": {
+      "vi": "≈+0,1%",
+      "en": "≈+0.1%"
+     },
+     "note": {
+      "vi": "Phiên tăng thứ sáu; y tế lập kỷ lục, ngân hàng −1,4%",
+      "en": "Sixth straight gain; health care at a record, banks −1.4%"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, tháng 2)",
+      "en": "Brent crude (ICE, Feb)"
+     },
+     "value": {
+      "vi": "92,94",
+      "en": "92.94"
+     },
+     "change": {
+      "vi": "−2,51%",
+      "en": "−2.51%"
+     },
+     "note": {
+      "vi": "Tồn kho Mỹ tăng tuần thứ tư; chốt lời",
+      "en": "US stocks up a fourth week; profit-taking"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX, tháng 1)",
+      "en": "WTI crude (NYMEX, Jan)"
+     },
+     "value": {
+      "vi": "84,36",
+      "en": "84.36"
+     },
+     "change": {
+      "vi": "−3,02%",
+      "en": "−3.02%"
+     },
+     "note": {
+      "vi": "Dứt chuỗi tăng hai phiên",
+      "en": "Ends two-day rally"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng Comex (USD/oz)",
+      "en": "Comex gold (USD/oz)"
+     },
+     "value": {
+      "vi": "≈3.768",
+      "en": "≈3,768"
+     },
+     "change": {
+      "vi": "≈+2,4%",
+      "en": "≈+2.4%"
+     },
+     "note": {
+      "vi": "Chưa có giá chốt chính thức; tiền rời Bitcoin",
+      "en": "No official settlement found; money left Bitcoin"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "≈160,8",
+      "en": "≈160.8"
+     },
+     "change": {
+      "vi": "≈−0,2%",
+      "en": "≈−0.2%"
+     },
+     "note": {
+      "vi": "Hội đàm Katayama–Bessent; có lúc 160,20",
+      "en": "Katayama–Bessent talks; touched 160.20"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "≈1,0814",
+      "en": "≈1.0814"
+     },
+     "change": {
+      "vi": "≈−0,24%",
+      "en": "≈−0.24%"
+     },
+     "note": {
+      "vi": "Có lúc 1,0805, thấp nhất từ tháng 4/2025",
+      "en": "Touched 1.0805, lowest since April 2025"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.700",
+      "en": "25,700"
+     },
+     "change": {
+      "vi": "0",
+      "en": "0"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN giữ nguyên; Vietcombank bán 26.400–26.510",
+      "en": "SBV central rate unchanged; Vietcombank sells at 26,400–26,510"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "vi": "Giá chốt ngày thứ Năm 3/12 (giờ New York). Vàng, USD/JPY và EUR/USD là mức xấp xỉ cuối phiên; mức thay đổi của vàng và tỷ giá lấy theo nguồn, có thể không khớp hoàn toàn với bảng ngày 2/12. Lợi suất Mỹ 10 năm khoảng 5,07–5,10%; DXY khoảng 105,05. Nguồn: Vista Partners, Reuters, investingLive, Longbridge, The Circuitry, Rigzone, GuruFocus, Euronext (Reuters), Thời báo Tài chính, Thanh Niên.",
+  "en": "Closing prices for Thursday 3 Dec (New York time). Gold, USD/JPY and EUR/USD are approximate late levels; their changes are as reported by sources and may not match the 2 Dec table exactly. The US 10-year yield was about 5.07–5.10%; DXY about 105.05. Sources: Vista Partners, Reuters, investingLive, Longbridge, The Circuitry, Rigzone, GuruFocus, Euronext (Reuters), Thoi bao Tai chinh, Thanh Nien."
+ }
+}

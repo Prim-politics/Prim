@@ -1,0 +1,35 @@
+type: article
+publish_at: '2026-12-04T06:00:00Z'
+edition: '2026-12-04'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 6
+read_minutes: 3
+image_alt:
+  vi: Biểu đồ thanh biến động cổ phiếu phần mềm ngày 3/12 và sau giờ giao dịch
+  en: Bar chart of software stock moves on 3 Dec and after hours
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Investing.com, Reuters, GuruFocus, StockTitan.'
+  en: 'Graphic: Prim. Data: Investing.com, Reuters, GuruFocus, StockTitan.'
+low_reliability:
+  vi: Biến động sau giờ của DocuSign, UiPath, Veeva, Guidewire, Samsara và Ulta chỉ dựa trên
+    một nguồn (Investing.com, lúc 16:36 giờ New York). Giá đóng cửa chính xác của Snowflake
+    chưa có.
+  en: After-hours moves for DocuSign, UiPath, Veeva, Guidewire, Samsara and Ulta come from a
+    single source (Investing.com, 4:36 pm New York time). Snowflake's exact close is not available.
+sources:
+- title: 'Investing.com: US stocks mixed at close of trade'
+  url: https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-down-020-5065530
+- title: 'Spokesman-Review (Reuters): Salesforce tumbles on gloomy outlook'
+  url: https://www.spokesman.com/stories/2026/dec/03/salesforce-tumbles-on-gloomy-outlook-drags-down-so/
+- title: 'GuruFocus: Snowflake stock falls 5% despite strong results'
+  url: https://www.gurufocus.com/news/9237970/snowflake-snow-stock-falls-5-despite-strong-results-and-upbeat-guidance
+- title: 'Investing.com: After-hours movers, 3/12/2026'
+  url: https://www.investing.com/news/stock-market-news/afterhours-movers-s-docu-path-veev-gwre-iot-ulta-432SI-5065558
+- title: 'StockTitan: Stock market today live, 3/12/2026'
+  url: https://stocktitan.net/articles/stock-market-today-live-december-3-2026
+- title: 'Finviz: Broadcom to announce Q4 FY2026 results on 9 December'
+  url: https://finviz.com/news/418980/broadcom-inc-to-announce-fourth-quarter-and-fiscal-year-2026-financial-results-on-wednesday-december-9-2026
+image: graphic-{lang}.svg

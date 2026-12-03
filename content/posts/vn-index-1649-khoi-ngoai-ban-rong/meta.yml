@@ -1,0 +1,18 @@
+type: brief
+publish_at: '2026-12-04T06:00:00Z'
+edition: '2026-12-04'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 14
+read_minutes: 1
+sources:
+- title: 'Nhân Dân: Chứng khoán ngày 3/12, VN-Index mất 20 điểm'
+  url: https://nhandan.vn/infographic-chung-khoan-ngay-312-vn-index-mat-20-diem-khoi-ngoai-ban-rong-hon-970-ty-dong-post1007342.html
+- title: 'Công Luận: Chứng khoán hôm nay 3/12/2026'
+  url: https://congluan.vn/chung-khoan-hom-nay-3122026-vn-index-giam-20-diem-mat-moc-1650-diem-post369812.html
+- title: 'VietnamPlus: Reference exchange rate kept unchanged on 3 December'
+  url: https://en.vietnamplus.vn/reference-exchange-rate-kept-unchanged-on-december-3-post356466.vnp
+- title: 'VietnamPlus: Consumer price index falls 1.41% in November'
+  url: https://en.vietnamplus.vn/consumer-price-index-falls-141-in-november-post356480.vnp

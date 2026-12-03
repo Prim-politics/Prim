@@ -1,0 +1,39 @@
+type: article
+publish_at: '2026-12-04T06:00:00Z'
+edition: '2026-12-04'
+hold: false
+pick: true
+analysis: true
+category: tech
+rank: 1
+read_minutes: 5
+image_alt:
+  vi: Dòng thời gian vụ Nvidia, từ khi Jensen Huang bị phế truất ngày 12/11 đến phiên điều trần
+    của Bộ trưởng Lutnick ngày 17/12
+  en: Timeline of the Nvidia case, from Jensen Huang's ouster on 12 Nov to Commerce Secretary
+    Lutnick's hearing on 17 Dec
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: NYT, CBS, Fox News, Yahoo Finance, Politico.'
+  en: 'Graphic: Prim. Data: NYT, CBS, Fox News, Yahoo Finance, Politico.'
+low_reliability:
+  vi: Chi tiết khoản tài trợ 25 triệu USD cho phòng khiêu vũ Nhà Trắng và bữa tối ở Mar-a-Lago
+    hiện chỉ có một nguồn (Fox News). Lịch hẹn tháng 7/2025 chỉ do NYT đưa tin.
+  en: The details on the $25 million White House ballroom donation and the Mar-a-Lago dinner
+    come from a single source (Fox News). The July 2025 calendar entry is reported only by the
+    NYT.
+sources:
+- title: 'GV Wire (NYT): Senators rebuke Nvidia''s Huang in combative 3-hour hearing'
+  url: https://gvwire.com/2026/12/03/senators-rebuke-nvidias-huang-in-combative-3-hour-hearing/
+- title: 'Fox News: Jensen Huang hearing live updates, 3/12/2026'
+  url: https://www.foxnews.com/live-news/jensen-huang-cryptography-ai-hearing-december-3
+- title: 'TRT World: Five takeaways from the Huang hearing'
+  url: https://www.trtworld.com/article/2532272380f6
+- title: 'CBS News: Senate panel approves subpoena for Howard Lutnick'
+  url: https://www.cbsnews.com/news/howard-lutnick-subpoena-senate-banking-committee-nvidia/
+- title: 'Boston Globe: Jensen Huang Senate hearing live updates'
+  url: https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/
+- title: 'TechCrunch: Trump backs congressional investigation into Jensen Huang'
+  url: https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/
+- title: 'investingLive: Nasdaq leads mixed US stock close as Nvidia slips'
+  url: https://investinglive.com/stocks/nasdaq-leads-mixed-us-stock-close-as-nvidia-slips/
+image: graphic-{lang}.svg

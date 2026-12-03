@@ -1,0 +1,18 @@
+type: brief
+publish_at: '2026-12-04T06:00:00Z'
+edition: '2026-12-04'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 15
+read_minutes: 1
+sources:
+- title: 'Angel One: RBI MPC outcome to be announced on 4 December'
+  url: https://www.angelone.in/news/economy/rbi-mpc-meeting-outcome-to-be-announced-tomorrow-december-4-2026
+- title: 'Xinhua: Australia''s Q3 GDP'
+  url: https://english.news.cn/20261202/3a660efe8281488bb9de4b6c7e18ca6c/c.html
+- title: 'Tradingpedia: PBOC sets 6.7052 yuan fix'
+  url: https://www.tradingpedia.com/2026/12/03/pboc-sets-6-7052-yuan-fix-as-spot-trades-near-6-6612/
+- title: 'Urgent News: China RatingDog services PMI rises'
+  url: https://urgent.news/2026/12/03/china-ratingdog-services-pmi-rises-as-official-gauge-slips-into

@@ -1,0 +1,35 @@
+type: article
+publish_at: '2026-12-04T06:00:00Z'
+edition: '2026-12-04'
+hold: false
+pick: false
+analysis: true
+category: market
+rank: 5
+read_minutes: 4
+image_alt:
+  vi: 'Thẻ số liệu: đơn trợ cấp thất nghiệp 181.000, ISM dịch vụ 55,8, xác suất Fed tăng lãi
+    suất khoảng 93%, USD/JPY khoảng 160,8'
+  en: 'Data cards: jobless claims 181,000, ISM services 55.8, about 93% odds of a Fed hike,
+    USD/JPY about 160.8'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Reuters, ISM, CME FedWatch qua FatTail, Vista Partners.'
+  en: 'Graphic: Prim. Data: Reuters, ISM, CME FedWatch via FatTail, Vista Partners.'
+sources:
+- title: 'Regional Media News (Reuters): Weekly jobless claims drop to 57-1/2-year low'
+  url: https://www.regionalmedianews.com/news/national/us-labor-market-resilient-as-weekly-jobless-claims-drop-to-57-1-2-year-low/
+- title: 'FatTail: ISM services PMI November 2026: 55.8, claims at 181K'
+  url: https://fattail.ai/ism-services-pmi-november-2026-jobless-claims-dec-9-hike/
+- title: 'TickerSpark: Services demand surges as hiring softens'
+  url: https://tickerspark.ai/market/services-demand-surges-as-hiring-softens-and-prices-stay-high-1796337439214
+- title: 'News4Jax (AP): Trump says Fed chair Warsh reached out to praise growth'
+  url: https://www.news4jax.com/news/politics/2026/12/03/trump-says-federal-reserve-chair-warsh-reached-out-to-praise-economic-growth/
+- title: 'ROIC News: Bessent reaffirms US-Japan alliance in call with Katayama'
+  url: https://www.roic.ai/news/bessent-reaffirms-us-japan-alliance-in-call-with-katayama-as-yen-slides-past-160-12-03-2026
+- title: 'FinScans: Japan finance minister Katayama signals bold FX action'
+  url: https://finscans.com/news/2026/12/03/japan-finance-minister-katayama-signals-bold-fx-action
+- title: 'Euronext (Reuters): Dollar rallies on Fed rate hike expectations'
+  url: https://live.euronext.com/en/financial-news/dollar-rallies-fed-rate-hike-expectations-safe-haven-appeal
+- title: 'Business Recorder (Reuters): BOJ chief signals strong chance of December hike'
+  url: https://www.brecorder.com/news/40451283/boj-chief-signals-strong-chance-of-december-rate-hike
+image: graphic-{lang}.svg

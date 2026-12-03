@@ -1,0 +1,15 @@
+type: brief
+publish_at: '2026-12-04T06:00:00Z'
+edition: '2026-12-04'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 13
+read_minutes: 1
+sources:
+- title: '10 Things: Global news, 3/12/2026'
+  url: https://www.10things.news/p/10-things-global-news-3rd-december-48b
+low_reliability:
+  vi: Tin này chỉ có một nguồn thứ cấp (bản tổng hợp tin), độ tin cậy chưa cao.
+  en: This story relies on a single secondary source (a news digest) and is not yet verified.

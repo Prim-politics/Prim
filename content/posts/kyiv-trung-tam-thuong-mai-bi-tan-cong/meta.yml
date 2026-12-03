@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-04T06:00:00Z'
+edition: '2026-12-04'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 11
+read_minutes: 1
+sources:
+- title: 'Euronews: Latest news bulletin, 3/12/2026 evening'
+  url: https://www.euronews.com/video/2026/12/03/latest-news-bulletin-december-3rd-2026-evening
+- title: Ukraine Desk Note, 3/12/2026
+  url: https://oskarhallgrimsson.substack.com/p/ukraine-desk-note-3-december-2026
+- title: 'Just Security: Early Edition, 3/12/2026'
+  url: https://justsecurity.org/166729/early-edition-december-3-2026

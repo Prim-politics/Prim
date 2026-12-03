@@ -1,0 +1,36 @@
+type: article
+publish_at: '2026-12-04T06:00:00Z'
+edition: '2026-12-04'
+hold: false
+pick: true
+analysis: false
+category: market
+rank: 2
+read_minutes: 4
+image_alt:
+  vi: 'Biểu đồ thanh: cổ phiếu an ninh mạng tăng 13–18%, Bitcoin và cổ phiếu tiền số giảm 10–17%'
+  en: 'Bar chart: cybersecurity stocks up 13–18%, Bitcoin and crypto stocks down 10–17%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Investing.com, Motley Fool, StockTitan, Vista Partners.'
+  en: 'Graphic: Prim. Data: Investing.com, Motley Fool, StockTitan, Vista Partners.'
+low_reliability:
+  vi: Mức tăng 3,9% của chỉ số chip SOX chỉ có một nguồn và số liệu chưa khớp nhau. Mức giảm
+    của Strategy và Coinbase là số giữa phiên.
+  en: The 3.9% gain in the SOX chip index comes from one source with inconsistent figures. The
+    Strategy and Coinbase moves are midday figures.
+sources:
+- title: 'Investing.com: US stocks mixed at close of trade'
+  url: https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-down-020-5065530
+- title: 'Motley Fool: Stock market today, 3/12/2026'
+  url: https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/
+- title: 'StockTitan: Stock market today live, 3/12/2026'
+  url: https://stocktitan.net/articles/stock-market-today-live-december-3-2026
+- title: 'Vista Partners: Daily market summary, 3/12/2026'
+  url: https://vistapglobal.com/stocks-traded-choppy-finish-mixed-as-encryption-fears-rattled-crypto-and-lifted-cybersecurity-daily-market-summary-for-thursday-december-3-2026-amd-amzn-ant-biib-crm-eprx-googl/
+- title: 'Chip Dispatch: Chip stocks rally as post-quantum encryption warnings sink banks'
+  url: https://chipdispatch.com/articles/chip-stocks-rally-as-post-quantum-encryption-warnings-sink-banks
+- title: 'GuruFocus: Gold jumps near $3,800 as Bitcoin falls on quantum security fears'
+  url: https://www.gurufocus.com/news/9238230/gold-jumps-near-3800-as-bitcoin-falls-on-quantum-security-fears
+- title: 'Motley Fool: Why Anthropic stock is soaring again'
+  url: https://www.fool.com/investing/2026/12/03/why-anthropic-stock-is-soaring-again/
+image: graphic-{lang}.svg
