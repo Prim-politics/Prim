@@ -1,0 +1,31 @@
+type: article
+publish_at: '2026-12-05T06:00:00Z'
+edition: '2026-12-05'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 6
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Lịch ngân hàng trung ương tháng 12: Ấn Độ 4/12, Úc 8/12, Fed 9/12, ECB và BoE 17/12, BOJ 18/12'
+  en: 'December central bank calendar: India 4 Dec, Australia 8 Dec, Fed 9 Dec, ECB and BoE 17 Dec, BOJ
+    18 Dec'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Asia Daily, The Statesman, Barchart, Reuters.'
+  en: 'Graphic: Prim. Data: Asia Daily, The Statesman, Barchart, Reuters.'
+low_reliability:
+  vi: Chi tiết biểu quyết và số liệu lạm phát của RBI hiện chỉ đọc được từ một nguồn (Asia Daily); nguồn
+    thứ hai chỉ xác nhận mức tăng 0,5 điểm lên 6%.
+  en: RBI vote details and inflation figures come from one readable source (Asia Daily); a second source
+    confirms only the half-point rise to 6%.
+sources:
+- title: 'Asia Daily: RBI raises repo rate 50 bps to 6%'
+  url: https://asiadaily.org/news/22116/
+- title: 'The Statesman: RBI monetary policy December 2026, repo rate raised by 50 bps to 6%'
+  url: https://www.thestatesman.com/business/rbi-monetary-policy-december-2026-repo-rate-raised-by-50-bps-to-6-gdp-forecast-upgraded-1503670520.html
+- title: 'The Library: Forex day close report, 4/12/2026'
+  url: https://thelibraryestate.com/forex-day-close-report-dollars-sixth-weekly-gain-survives-a-payrolls-shock-as-yen-closes-past-160-dec-4-2026/
+- title: '247 Wall St.: S&P 500 closes down 1.4% as Nasdaq leads a broad tech retreat'
+  url: https://247wallst.com/cards/the-nasdaq-s-2-3-slide-was-three-times-the-dow-s-loss-a-si-gspc-market-bell-01m91dxq765yq9qd5tt8jjfpty

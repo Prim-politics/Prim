@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-05T06:00:00Z'
+edition: '2026-12-05'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 11
+read_minutes: 1
+sources:
+- title: '247 Wall St.: S&P 500 closes down 1.4% as Nasdaq leads a broad tech retreat'
+  url: https://247wallst.com/cards/the-nasdaq-s-2-3-slide-was-three-times-the-dow-s-loss-a-si-gspc-market-bell-01m91dxq765yq9qd5tt8jjfpty
+- title: 'The Standard (Reuters): Wall Street records sharp drop as Nvidia sparks fresh AI worries'
+  url: https://www.thestandard.com.hk/finance/article/350520/Wall-Street-records-sharp-drop-as-Nvidia-sparks-fresh-AI-worries

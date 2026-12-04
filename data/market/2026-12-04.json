@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-04",
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.297,07",
+      "en": "7,297.07"
+     },
+     "change": {
+      "vi": "−1,47%",
+      "en": "−1.47%"
+     },
+     "note": {
+      "vi": "≈−109 điểm; công nghệ −3,8%, y tế +1,6%",
+      "en": "≈−109 points; tech −3.8%, health care +1.6%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "24.186,78",
+      "en": "24,186.78"
+     },
+     "change": {
+      "vi": "−2,37%",
+      "en": "−2.37%"
+     },
+     "note": {
+      "vi": "≈−586 điểm; Nvidia −7,8%, Oracle −9,5%",
+      "en": "≈−586 points; Nvidia −7.8%, Oracle −9.5%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "50.760,79",
+      "en": "50,760.79"
+     },
+     "change": {
+      "vi": "−0,77%",
+      "en": "−0.77%"
+     },
+     "note": {
+      "vi": "≈−396 điểm",
+      "en": "≈−396 points"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "59.944,73",
+      "en": "59,944.73"
+     },
+     "change": {
+      "vi": "−2,70%",
+      "en": "−2.70%"
+     },
+     "note": {
+      "vi": "Lần đầu dưới 60.000 trong một tuần; nhóm chip giảm mạnh",
+      "en": "First close below 60,000 in a week; chipmakers slump"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "22.272,52",
+      "en": "22,272.52"
+     },
+     "change": {
+      "vi": "−1,17%",
+      "en": "−1.17%"
+     },
+     "note": {
+      "vi": "−264,10 điểm; cổ phiếu quang học, AI dẫn đầu mức giảm",
+      "en": "−264.10 points; optical and AI names lead losses"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.618,69",
+      "en": "3,618.69"
+     },
+     "change": {
+      "vi": "−1,24%",
+      "en": "−1.24%"
+     },
+     "note": {
+      "vi": "Một nguồn; nguồn khác ghi −1,35%",
+      "en": "Single source; another source shows −1.35%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "656,50",
+      "en": "656.50"
+     },
+     "change": {
+      "vi": "≈0,0%",
+      "en": "≈0.0%"
+     },
+     "note": {
+      "vi": "Tuần tăng thứ hai; y tế, tiêu dùng tăng, chip giảm",
+      "en": "Second weekly gain; health care and staples up, chips down"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, tháng 2)",
+      "en": "Brent crude (ICE, Feb)"
+     },
+     "value": {
+      "vi": "91,63",
+      "en": "91.63"
+     },
+     "change": {
+      "vi": "−1,41%",
+      "en": "−1.41%"
+     },
+     "note": {
+      "vi": "Tuần +1,56%; tồn kho Mỹ tăng, việc làm yếu",
+      "en": "Week +1.56%; US stocks build, weak jobs"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX, tháng 1)",
+      "en": "WTI crude (NYMEX, Jan)"
+     },
+     "value": {
+      "vi": "83,15",
+      "en": "83.15"
+     },
+     "change": {
+      "vi": "−1,43%",
+      "en": "−1.43%"
+     },
+     "note": {
+      "vi": "Tuần +0,08%, dứt chuỗi bốn tuần giảm",
+      "en": "Week +0.08%, ends four-week losing streak"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng Comex (USD/oz)",
+      "en": "Comex gold (USD/oz)"
+     },
+     "value": {
+      "vi": "—",
+      "en": "—"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Chưa có giá chốt; các nguồn vênh nhau (khoảng 3.650–3.790)",
+      "en": "No settlement found; sources conflict (about 3,650–3,790)"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "160,64",
+      "en": "160.64"
+     },
+     "change": {
+      "vi": "−0,14%",
+      "en": "−0.14%"
+     },
+     "note": {
+      "vi": "Có lúc 161,13; sát vùng có thể can thiệp",
+      "en": "Touched 161.13; near possible intervention zone"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "1,0834",
+      "en": "1.0834"
+     },
+     "change": {
+      "vi": "+0,16%",
+      "en": "+0.16%"
+     },
+     "note": {
+      "vi": "Tuần −0,8%; DXY 104,86",
+      "en": "Week −0.8%; DXY 104.86"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.700",
+      "en": "25,700"
+     },
+     "change": {
+      "vi": "0",
+      "en": "0"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN giữ nguyên; Vietcombank bán 26.400–26.470",
+      "en": "SBV central rate unchanged; Vietcombank sells at 26,400–26,470"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "vi": "Giá chốt ngày thứ Sáu 4/12 (giờ New York). Tỷ giá là mức đóng cửa New York theo Reuters. Lợi suất Mỹ 10 năm khoảng 5,00–5,03% (−4 đến −7 điểm cơ bản). Bitcoin có lúc dưới 46.000 USD. Nguồn: Motley Fool, The Standard (Reuters), 247 Wall St., The Library (AP, Reuters, DTN), IUX, Finwire, Thị trường Tài chính Tiền tệ, Index.vn.",
+  "en": "Closing prices for Friday 4 Dec (New York time). Currencies are Reuters New York closes. The US 10-year yield was about 5.00–5.03% (down 4–7 basis points). Bitcoin briefly fell below $46,000. Sources: Motley Fool, The Standard (Reuters), 247 Wall St., The Library (AP, Reuters, DTN), IUX, Finwire, Thi truong Tai chinh Tien te, Index.vn."
+ }
+}

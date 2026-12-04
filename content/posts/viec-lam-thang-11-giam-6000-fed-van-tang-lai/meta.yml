@@ -1,0 +1,27 @@
+type: article
+publish_at: '2026-12-05T06:00:00Z'
+edition: '2026-12-05'
+hold: false
+pick: true
+analysis: true
+category: market
+rank: 2
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ cột việc làm Mỹ: tháng 9 +3 nghìn, tháng 10 +144 nghìn, tháng 11 −6 nghìn'
+  en: 'Bar chart of US payrolls: September +3k, October +144k, November −6k'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: BLS qua Wichita Liberty, Beinsure.'
+  en: 'Graphic: Prim. Data: BLS via Wichita Liberty, Beinsure.'
+sources:
+- title: 'Wichita Liberty: November 2026 jobs report, payrolls fall 6,000'
+  url: https://www.wichitaliberty.org/economics/november-2026-jobs-report-employment-situation/
+- title: 'The Florida Press: US lost 6,000 jobs in November as unemployment dipped to 4%'
+  url: https://www.thefloridapress.com/news/us-lost-6000-jobs-in-november-as-unemployment-dipped-to-4-a-surprise-days-before
+- title: 'Beinsure: Nasdaq falls 2% as Nvidia filing delay and OpenAI revenue fears hit AI stocks'
+  url: https://beinsure.com/news/nasdaq-composite-falls-2-as-nvidia-filing-delay-and-openai-revenue-fears-hit-ai-stocks/
+- title: 'The Library: Forex day close report, 4/12/2026'
+  url: https://thelibraryestate.com/forex-day-close-report-dollars-sixth-weekly-gain-survives-a-payrolls-shock-as-yen-closes-past-160-dec-4-2026/
+- title: 'Seeking Alpha: Weak November jobs report locks in a 25bps Fed rate hike'
+  url: https://seekingalpha.com/article/4974864-weak-november-jobs-report-locks-in-a-25bps-fed-rate-hike

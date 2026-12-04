@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-05T06:00:00Z'
+edition: '2026-12-05'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 3
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: Brent 91,63 USD, WTI 83,15 USD, xăng AAA 3,50 USD/gallon, diesel 5,54 USD/gallon'
+  en: 'Stat cards: Brent $91.63, WTI $83.15, AAA gasoline $3.50 a gallon, diesel $5.54'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: DTN qua The Library, AAA.'
+  en: 'Graphic: Prim. Data: DTN via The Library, AAA.'
+low_reliability:
+  vi: Giá chốt Brent và WTI hiện chỉ đối chiếu được với một nguồn (DTN qua The Library); các nguồn khác
+    chỉ có giá trong phiên. Mức thay đổi theo tuần giữa các nguồn chưa khớp nhau.
+  en: Brent and WTI settlements could be checked against only one source (DTN via The Library); others
+    carried intraday prices. Weekly changes differ between sources.
+sources:
+- title: 'The Library: Futures & options report, oil settles lower for a second day (4/12/2026)'
+  url: https://thelibraryestate.com/futures-options-market-report-oil-settles-lower-for-a-second-day-as-swelling-u-s-supply-and-a-payrolls-miss-weigh-dec-4-2026/
+- title: 'FinScans: Oil prices slide toward $5 weekly loss'
+  url: https://finscans.com/news/2026/12/04/oil-prices-slide-toward-5-weekly-loss-as-demand-fears
+- title: 'JournalArta: Oil prices tumble as demand fears overshadow Hormuz risks'
+  url: https://journalarta.com/en/2026/12/05/brent-near-90-as-demand-fears-put-oil-on-course-for-a-5-weekly-loss/
+- title: 'AAA: Gas prices'
+  url: https://gasprices.aaa.com/

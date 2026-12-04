@@ -1,0 +1,40 @@
+type: article
+publish_at: '2026-12-05T06:00:00Z'
+edition: '2026-12-05'
+hold: false
+pick: true
+analysis: true
+category: tech
+rank: 1
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ mức giảm ngày 4/12: Oracle 9,5%, AMD 8%, Nvidia 7,8%, Broadcom 7,8%, SOX 6,4%, Nasdaq 2,37%,
+    S&P 500 1,47%'
+  en: 'Bar chart of 4 Dec declines: Oracle 9.5%, AMD 8%, Nvidia 7.8%, Broadcom 7.8%, SOX 6.4%, Nasdaq
+    2.37%, S&P 500 1.47%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Motley Fool, Reuters, 247 Wall St.'
+  en: 'Graphic: Prim. Data: Motley Fool, Reuters, 247 Wall St.'
+low_reliability:
+  vi: Mức giảm của Kospi (khoảng 5%) chỉ thấy ở tiêu đề tin tổng hợp, Prim chưa đối chiếu được số chốt.
+    Mức giảm sau giờ của Nvidia khác nhau giữa các nguồn.
+  en: Kospi's drop of about 5% comes only from digest headlines; Prim could not verify the close. Nvidia's
+    after-hours decline differs between sources.
+sources:
+- title: 'Motley Fool: Stock Market Today, Dec. 4: Nvidia stock sinks 8%'
+  url: https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-nvidia-stock-sinks-8-as-sec-filing-fears-spark-a-semiconductor-sell-off/
+- title: 'The Standard (Reuters): Wall Street records sharp drop as Nvidia sparks fresh AI worries'
+  url: https://www.thestandard.com.hk/finance/article/350520/Wall-Street-records-sharp-drop-as-Nvidia-sparks-fresh-AI-worries
+- title: 'Stock Analysis: Nvidia delays its 10-Q and reports material weaknesses'
+  url: https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/
+- title: 'Unbiased Headlines: Nvidia confirms late 10-Q, discloses board probe of Huang'
+  url: https://unbiasedheadlines.com/article/nvidia-confirms-late-10-q-in-filing-discloses-board-probe-of-huang-since-nov-8
+- title: 'Investing.com (WSJ): OpenAI falls short of Q4 revenue targets'
+  url: https://www.investing.com/news/stock-market-news/openai-falls-short-of-q4-revenue-targets-amid-gpt62-slowdown-wsj-5065995
+- title: 'Beinsure: Nasdaq falls 2% as Nvidia filing delay and OpenAI revenue fears hit AI stocks'
+  url: https://beinsure.com/news/nasdaq-composite-falls-2-as-nvidia-filing-delay-and-openai-revenue-fears-hit-ai-stocks/
+- title: 'The Library: Hong Kong closing report, 4/12/2026'
+  url: https://thelibraryestate.com/hong-kong-markets-closing-report-hang-seng-falls-as-optical-names-lead-ai-sell-off-dec-4-2026/
+- title: 'IUX: European stocks notch second weekly gain'
+  url: https://www.iux24.com/news/european-stocks-notch-second-consecutive-weekly-gain-as-investors-rotate-away-from-us-technology-shares-20261204/

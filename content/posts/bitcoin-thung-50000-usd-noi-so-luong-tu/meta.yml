@@ -1,0 +1,31 @@
+type: article
+publish_at: '2026-12-05T06:00:00Z'
+edition: '2026-12-05'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 5
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu Bitcoin: khoảng 45.900 USD, giảm khoảng 13% trong 24 giờ, chỉ số sợ hãi 4/100, DVOL
+    95,6'
+  en: 'Bitcoin stat cards: about $45,900, down about 13% in 24 hours, fear index 4/100, DVOL 95.6'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: CoinDesk, CoinMarketCap, Deribit.'
+  en: 'Graphic: Prim. Data: CoinDesk, CoinMarketCap, Deribit.'
+low_reliability:
+  vi: Giá Bitcoin cuối ngày khác nhau giữa các nguồn (khoảng 45.900–48.300 USD) do thời điểm ghi nhận
+    khác nhau.
+  en: End-of-day Bitcoin prices differ between sources (about $45,900–48,300) because they were taken
+    at different times.
+sources:
+- title: 'CoinDesk: Bitcoin falls under $50,000 for first time since 2024'
+  url: https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years
+- title: 'Motley Fool: Crypto market today, Dec. 4'
+  url: https://www.fool.com/coverage/stock-market-today/2026/12/04/crypto-market-today-dec-4-bitcoin-crashes-below-usd50-000-for-the-first-time-since-2024-as-quantum-fears-deepen-crypto-winter/
+- title: 'CNBC: Bitcoin drops below $50,000 for the first time in 2 years'
+  url: https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html
+- title: '247 Wall St.: S&P 500 closes down 1.4% as Nasdaq leads a broad tech retreat'
+  url: https://247wallst.com/cards/the-nasdaq-s-2-3-slide-was-three-times-the-dow-s-loss-a-si-gspc-market-bell-01m91dxq765yq9qd5tt8jjfpty

@@ -1,0 +1,31 @@
+type: article
+publish_at: '2026-12-05T06:00:00Z'
+edition: '2026-12-05'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 4
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Dòng thời gian ngân sách Mỹ: 2/9 luật tạm cấp, 11/12 hạn chót, 12/12 có thể đóng cửa, 4/1/2027
+    Quốc hội mới'
+  en: 'US funding timeline: 2 Sep stopgap, 11 Dec deadline, 12 Dec possible shutdown, 4 Jan 2027 new Congress'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: The Hill, NewsLantern, IBTimes.'
+  en: 'Graphic: Prim. Data: The Hill, NewsLantern, IBTimes.'
+low_reliability:
+  vi: Chi tiết ghế Minnesota và con số 260 ghế dựa trên bản tổng hợp tin của Just Security dẫn AP; Prim
+    chưa đọc được bài gốc.
+  en: The Minnesota seat and the 260-seat figure come from a Just Security digest citing AP; Prim has
+    not read the original.
+sources:
+- title: 'The Hill: Congress faces December 11 deadline to avert government shutdown'
+  url: https://thehill.com/newsletters/this-week-on-the-hill/6244314-congress-returns-government-funding-deadline/
+- title: 'NewsLantern: Congress has one week left to avert a fourth government shutdown'
+  url: https://newslantern.com/news/26647/2026-12-04/congress-has-one-week-left-to-avert-a-fourth-government-shutdown-with
+- title: 'IBTimes: Congress faces Dec 11 shutdown deadline with Iran war funding limits in dispute'
+  url: https://www.ibtimes.co.uk/congress-shutdown-deadline-iran-war-funding-dispute-1836057
+- title: 'Just Security: Early Edition, 4/12/2026'
+  url: https://www.justsecurity.org/166927/early-edition-december-4-2026/

@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-05T06:00:00Z'
+edition: '2026-12-05'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 14
+read_minutes: 1
+low_reliability:
+  vi: Tin này dựa trên một bản tổng hợp tin (Just Security) dẫn lại báo khác; Prim chưa đọc được bài gốc.
+  en: This item relies on a news digest (Just Security) citing another outlet; Prim has not read the original
+    report.
+sources:
+- title: 'Just Security: Early Edition, 4/12/2026'
+  url: https://www.justsecurity.org/166927/early-edition-december-4-2026/
