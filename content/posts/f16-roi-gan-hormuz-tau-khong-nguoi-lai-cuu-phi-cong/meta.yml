@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-06T06:00:00Z'
+edition: '2026-12-06'
+hold: false
+pick: true
+analysis: true
+category: geo
+rank: 1
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian các máy bay Mỹ gặp nạn quanh Iran năm 2026
+  en: Timeline of US aircraft lost around Iran in 2026
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Al Jazeera, Iran International, CNN.'
+  en: 'Graphic: Prim. Data: Al Jazeera, Iran International, CNN.'
+low_reliability:
+  vi: Nguyên nhân F-16 rơi chưa được xác nhận chính thức. Các tuyên bố của Iran (một F-16 Mỹ khác bắn nhầm, bắt tàu không người lái Mỹ, ba tàu dầu trúng thủy lôi) chưa được kiểm chứng độc lập.
+  en: The cause of the F-16 loss is not officially confirmed. Iranian claims (friendly fire by another US F-16, the seizure of a US drone vessel, three tankers hitting mines) have not been independently verified.
+sources:
+- title: 'Al Jazeera: Trump says pilot of F-16 downed near Hormuz ‘in good shape’'
+  url: https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape
+- title: 'Al Jazeera: US F-16 aircraft downed near Hormuz: what happened and how?'
+  url: https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how
+- title: 'The Aviationist: US F-16 goes down near Strait of Hormuz, pilot rescued by drone boat'
+  url: https://theaviationist.com/2026/12/05/us-f-16-goes-down-strait-of-hormuz-pilot-rescued/
+- title: 'Iran International: Trump on Iran: we can finish them off whenever we want'
+  url: https://iranintl.com/en/202612053034
+- title: 'Iran International: Live blog, 5/12/2026'
+  url: https://www.iranintl.com/en/liveblog/202612052272
+- title: 'Euronews: War has made Iran ‘stronger’, foreign minister claims at Doha Forum'
+  url: https://www.euronews.com/2026/12/05/war-has-made-iran-stronger-foreign-minister-claims-in-defiant-speech-at-doha-forum

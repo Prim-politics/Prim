@@ -1,0 +1,28 @@
+type: article
+publish_at: '2026-12-06T06:00:00Z'
+edition: '2026-12-06'
+hold: false
+pick: true
+analysis: false
+category: tech
+rank: 2
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ cột Bitcoin giảm từ 59.316 xuống khoảng 41.494 USD
+  en: Bar chart of Bitcoin falling from 59,316 to about 41,494 dollars
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: The Company Chronicle, The Crypto Desk, Futurism.'
+  en: 'Graphic: Prim. Data: The Company Chronicle, The Crypto Desk, Futurism.'
+low_reliability:
+  vi: Tin đồn về OpenAI bắt nguồn từ một bài đăng mạng xã hội không có nguồn; OpenAI đã phủ nhận. Giá Bitcoin cuối tuần khác nhau giữa các sàn và các nguồn.
+  en: The OpenAI rumour came from an unsourced social-media post and OpenAI has denied it. Weekend Bitcoin prices differ across exchanges and sources.
+sources:
+- title: 'Yahoo Finance: Bitcoin keeps crashing after OpenAI denies Martin Shkreli''s quantum rumor'
+  url: https://finance.yahoo.com/technology/article/bitcoin-crashes-below-42000-as-quantum-stocks-big-week-runs-into-an-openai-rumor-014623435.html
+- title: 'The Company Chronicle: Bitcoin crashes to $41,494, crypto prices 5/12/2026'
+  url: https://thecompanychronicle.com/story/crypto-prices-today-december-5-2026
+- title: 'The Crypto Desk: Saturday, 5 December 2026'
+  url: https://thecryptodesk.substack.com/p/the-crypto-desk-saturday-5-december
+- title: 'Futurism: Bitcoin crashes as NSA sparks fears'
+  url: https://futurism.com/future-society/bitcoin-crashes-nsa-sparks-fears-crypto

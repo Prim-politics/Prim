@@ -1,0 +1,27 @@
+type: article
+publish_at: '2026-12-06T06:00:00Z'
+edition: '2026-12-06'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 4
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Bốn thẻ số liệu: 11 giờ điều trần, 253 trang, 138 lần không nhớ, 122 lần không biết'
+  en: 'Four figure cards: 11 hours, 253 pages, 138 ''do not recall'', 122 ''don''t know'''
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: TNW, Yahoo News, CNBC.'
+  en: 'Graphic: Prim. Data: TNW, Yahoo News, CNBC.'
+sources:
+- title: 'TNW: Jensen Huang transcript shows ‘a willful blindness’, House chairs say'
+  url: https://thenextweb.com/news/jensen-huang-transcript-house-138-times-do-not-recall
+- title: 'Yahoo News: Read Jensen Huang''s full 11-hour closed-door testimony'
+  url: https://www.yahoo.com/news/politics/articles/read-jensen-huangs-full-11-024301742.html
+- title: 'CNBC: Huang transcript shows Nvidia CEO unaware of key company details'
+  url: https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html
+- title: 'Daring Fireball: Top five takeaways from Jensen Huang''s transcribed interview'
+  url: https://daringfireball.net/linked/2026/12/02/huang-testimony-foreign-affairs-committee
+- title: 'TNW: Nvidia misses 10-Q deadline after finding ‘material weaknesses’'
+  url: https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation
