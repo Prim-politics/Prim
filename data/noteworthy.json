@@ -1,13 +1,5 @@
 [
   {
-    "slug": "my-de-xuat-thue-301-voi-14-nen-kinh-te",
-    "added": "2026-11-28"
-  },
-  {
-    "slug": "pho-wall-tuan-tot-nhat-tu-thang-4-2025",
-    "added": "2026-11-28"
-  },
-  {
     "slug": "han-11-12-tien-chien-tranh-iran",
     "added": "2026-11-29"
   },
@@ -54,5 +46,13 @@
   {
     "slug": "huang-dieu-tran-thuong-vien-buon-lau-chip",
     "added": "2026-12-04"
+  },
+  {
+    "slug": "nvidia-tre-10q-openai-hut-doanh-thu",
+    "added": "2026-12-05"
+  },
+  {
+    "slug": "viec-lam-thang-11-giam-6000-fed-van-tang-lai",
+    "added": "2026-12-05"
   }
 ]
