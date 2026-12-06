@@ -1,0 +1,23 @@
+type: article
+publish_at: '2026-12-07T06:00:00Z'
+edition: '2026-12-07'
+hold: false
+pick: true
+analysis: false
+category: geo
+rank: 1
+read_minutes: 4
+image_alt:
+  vi: Dòng thời gian vụ F-16 rơi gần Hormuz, từ 4/12 đến kết luận bắn nhầm ngày 6/12
+  en: Timeline of the F-16 loss near Hormuz, from 4 Dec to the friendly-fire finding on 6 Dec
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: CENTCOM, CBS News, Bloomberg.'
+  en: 'Graphic: Prim. Data: CENTCOM, CBS News, Bloomberg.'
+sources:
+- title: 'CBS News: F-16 downing confirmed as friendly fire, CENTCOM says'
+  url: https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/
+- title: 'gCaptain (Bloomberg): US says F-16 downed near Hormuz due to friendly fire'
+  url: https://gcaptain.com/us-says-f-16-fighter-downed-near-strait-of-hormuz-due-to-friendly-fire/
+- title: 'Gulf News: 10 key developments, 6/12/2026'
+  url: https://gulfnews.com/world/gulf/middle-east-conflict-10-key-developments-for-uae-residents-this-evening-december-6-2026-1.500773271
+image: graphic-{lang}.svg

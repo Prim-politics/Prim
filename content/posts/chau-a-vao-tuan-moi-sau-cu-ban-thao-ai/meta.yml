@@ -1,0 +1,26 @@
+type: article
+publish_at: '2026-12-07T06:00:00Z'
+edition: '2026-12-07'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 6
+read_minutes: 4
+image_alt:
+  vi: 'Biểu đồ thanh: biến động các chỉ số châu Á ngày 4/12, Kospi giảm 5%'
+  en: Bar chart of Asian index moves on 4 Dec, with the Kospi down 5%
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Peter''s Asian Business & Finance Briefing, bảng thị trường Prim.'
+  en: 'Graphic: Prim. Data: Peter''s Asian Business & Finance Briefing, Prim market table.'
+low_reliability:
+  vi: Số liệu Kospi, ChiNext, MSCI châu Á – Thái Bình Dương, SoftBank và dự báo mở cửa chỉ có một nguồn (một bản tin tổng hợp), Prim chưa đối chiếu được.
+  en: Figures for the Kospi, ChiNext, MSCI Asia Pacific, SoftBank and the projected opens come from a single newsletter and have not been cross-checked.
+sources:
+- title: Peter's Asian Business & Finance Briefing, 7/12/2026
+  url: https://peterlewismoneytalk.substack.com/p/peters-asian-business-and-finance-130
+- title: 'Seoul Economic Daily: China pressures institutions to curb stock selling'
+  url: https://en.sedaily.com/world/2026/12/02/china-pressures-institutions-to-curb-stock-selling-as
+- title: 'Time News: Nasdaq and NYSE Arca launch 23-hour trading targeting Asian demand'
+  url: https://time.news/nasdaq-and-nyse-arca-launch-23-hour-trading-targeting-asian-demand/
+image: graphic-{lang}.svg

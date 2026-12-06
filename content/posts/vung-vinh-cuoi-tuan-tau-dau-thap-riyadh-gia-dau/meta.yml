@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-07T06:00:00Z'
+edition: '2026-12-07'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 5
+read_minutes: 4
+image_alt:
+  vi: 'Thẻ số liệu: Brent 91,63 USD, WTI 83,15 USD, xăng Mỹ khoảng 3,50 USD/gallon, lưu lượng qua Hormuz 53%'
+  en: 'Key figures: Brent $91.63, WTI $83.15, US gasoline about $3.50 a gallon, Hormuz flows at 53%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: DTN qua The Library, AAA qua Wisevoter, Kpler.'
+  en: 'Graphic: Prim. Data: DTN via The Library, AAA via Wisevoter, Kpler.'
+low_reliability:
+  vi: Tuyên bố của IRGC về 5–6 tàu dầu bốc cháy và tin của IRNA về tàu trúng thủy lôi chưa được xác minh độc lập. Tin Aramco giảm giá bán cho châu Á và giá xăng AAA ngày 6/12 chỉ có một nguồn thứ cấp.
+  en: IRGC claims of 5–6 burning tankers and IRNA's report of a mine strike are not independently verified. The Aramco price cut and AAA's 6 Dec gasoline figure each rest on one secondary source.
+sources:
+- title: 'Gulf News: 10 key developments, 6/12/2026'
+  url: https://gulfnews.com/world/gulf/middle-east-conflict-10-key-developments-for-uae-residents-this-evening-december-6-2026-1.500773271
+- title: 'Al Jazeera: Iran war live, 6/12/2026'
+  url: https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut
+- title: 'ISW/CTP via News Beep: Iran Update, December 6, 2026'
+  url: https://www.newsbeep.com/837661/
+- title: 'The Library: Oil holds Friday''s settlement into tonight''s reopen (6/12/2026)'
+  url: https://thelibraryestate.com/futures-options-market-report-oil-holds-fridays-settlement-into-tonights-reopen-as-the-fed-week-begins-dec-6-2026/
+- title: 'Wisevoter: National gas price falls to $3.50 per gallon'
+  url: https://wisevoter.com/world/us/2026/12/06/national-gas-price-falls-3-50-gallon
+image: graphic-{lang}.svg

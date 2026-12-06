@@ -1,0 +1,23 @@
+type: article
+publish_at: '2026-12-07T06:00:00Z'
+edition: '2026-12-07'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 4
+read_minutes: 4
+image_alt:
+  vi: Dòng thời gian vụ Nvidia và Jensen Huang từ 23/11 đến hạn nộp báo cáo 9/12
+  en: Timeline of the Nvidia and Jensen Huang affair from 23 Nov to the 9 Dec filing deadline
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: ABC News, FinanceFeeds.'
+  en: 'Graphic: Prim. Data: ABC News, FinanceFeeds.'
+sources:
+- title: 'ABC News: Blanche says DOJ has ''absolutely'' no evidence Huang, Nvidia committed crime'
+  url: https://abcnews.com/Politics/blanche-justice-department-absolutely-evidence-huang-nvidia-committed/story?id=138701442
+- title: 'Let''s Data Science: Blanche says Nvidia is not target of DOJ chip probes'
+  url: https://letsdatascience.com/news/blanche-says-nvidia-is-not-target-of-doj-chip-probes-fd864ffd
+- title: 'FinanceFeeds: Dow Jones 50,760, futures reopen into Fed hike week'
+  url: https://financefeeds.com/dow-jones-50760-sunday-futures-reopen-into-fed-hike-week-bull-51257-bear-50183/
+image: graphic-{lang}.svg

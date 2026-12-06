@@ -1,0 +1,15 @@
+type: brief
+publish_at: '2026-12-07T06:00:00Z'
+edition: '2026-12-07'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 15
+read_minutes: 1
+sources:
+- title: Peter's Asian Business & Finance Briefing, 7/12/2026
+  url: https://peterlewismoneytalk.substack.com/p/peters-asian-business-and-finance-130
+low_reliability:
+  vi: Tin này chỉ có một nguồn tổng hợp; Prim chưa đối chiếu được với thông cáo của Kioxia.
+  en: This story relies on a single newsletter; Prim has not checked it against a Kioxia statement.

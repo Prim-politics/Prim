@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-07T06:00:00Z'
+edition: '2026-12-07'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 13
+read_minutes: 1
+sources:
+- title: 'Gulf News: 10 key developments, 6/12/2026'
+  url: https://gulfnews.com/world/gulf/middle-east-conflict-10-key-developments-for-uae-residents-this-evening-december-6-2026-1.500773271
+- title: 'Al Jazeera: Iran war live, 6/12/2026'
+  url: https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut

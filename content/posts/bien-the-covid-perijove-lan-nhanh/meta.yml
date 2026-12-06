@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-07T06:00:00Z'
+edition: '2026-12-07'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 11
+read_minutes: 1
+sources:
+- title: 'Axios: What to know about the Perijove COVID variant'
+  url: https://axios.com/2026/12/02/covid-variant-symptoms-perijove-pj21
+- title: 'WJLA: A new COVID-19 variant is gaining ground in the US'
+  url: https://wjla.com/news/nation-world/what-to-know-about-perijove-a-new-covid-19-variant-is-gaining-ground-in-the-us-who-world-health-organization-variant-illness-disease-sick-symptoms-fever-cough-sore-throat-congestion-fatigue-clincal-spread-mutations-infections-health-risk-vaccine-pj21

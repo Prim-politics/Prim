@@ -1,0 +1,25 @@
+type: article
+publish_at: '2026-12-07T06:00:00Z'
+edition: '2026-12-07'
+hold: false
+pick: true
+analysis: true
+category: market
+rank: 3
+read_minutes: 4
+image_alt:
+  vi: Dải 24 giờ theo giờ Việt Nam cho thấy các phiên giao dịch cổ phiếu Mỹ mới
+  en: A 24-hour strip in Vietnam time showing the new US stock trading sessions
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Nasdaq, NYSE Arca qua Morgan Lewis.'
+  en: 'Graphic: Prim. Data: Nasdaq, NYSE Arca via Morgan Lewis.'
+sources:
+- title: 'Morgan Lewis: NYSE Arca and Nasdaq to launch 23-hour trading sessions'
+  url: https://www.morganlewis.com/pubs/2026/12/nyse-arca-and-nasdaq-to-launch-23-hour-trading-sessions
+- title: 'Yahoo Finance: Nasdaq and NYSE Arca set to launch 23-hour stock trading on Dec. 6'
+  url: https://finance.yahoo.com/markets/stocks/articles/nasdaq-nyse-arca-set-launch-180219276.html
+- title: 'Sidley: 23/5 trading begins December 6'
+  url: https://www.sidley.com/en/insights/newsupdates/2026/12/235-trading-begins-december-6-a-reminder-for-nasdaq-and-new-york-stock-exchangelisted-companies
+- title: 'TradingView (U.Today): Wall Street to go 23-hour from December 6'
+  url: https://www.tradingview.com/news/u_today:39c053449094b:0-wall-street-to-go-23-hour-from-december-6-what-this-could-mean-for-crypto/
+image: graphic-{lang}.svg

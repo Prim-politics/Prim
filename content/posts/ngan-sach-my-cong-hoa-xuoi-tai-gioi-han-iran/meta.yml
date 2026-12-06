@@ -1,0 +1,23 @@
+type: article
+publish_at: '2026-12-07T06:00:00Z'
+edition: '2026-12-07'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 2
+read_minutes: 5
+image_alt:
+  vi: Thẻ số liệu về đề xuất giới hạn chiến dịch Iran và hạn chót ngân sách
+  en: Key figures on the Iran limits proposal and the funding deadline
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AP, Political.org.'
+  en: 'Graphic: Prim. Data: AP, Political.org.'
+sources:
+- title: 'AP via 1News: Democrats eye leverage on Iran war as shutdown looms'
+  url: https://www.1news.co.nz/2026/12/06/democrats-eye-leverage-on-iran-war-possible-government-shutdown-looms/
+- title: 'Political.org: Congress has days to avert shutdown as fight grows over defense bill'
+  url: https://political.org/2026/12/06/congress-has-days-to-avert-shutdown-as-fight-grows-over-whether-to-add-defense-bill-to-stopgap/
+- title: 'NewsLantern: Congress has one week left to avert a fourth shutdown'
+  url: https://newslantern.com/news/26647/2026-12-04/congress-has-one-week-left-to-avert-a-fourth-government-shutdown-with
+image: graphic-{lang}.svg
