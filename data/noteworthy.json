@@ -1,13 +1,5 @@
 [
   {
-    "slug": "han-11-12-tien-chien-tranh-iran",
-    "added": "2026-11-29"
-  },
-  {
-    "slug": "opec-hop-giu-han-muc-quy-1-2027",
-    "added": "2026-11-29"
-  },
-  {
     "slug": "opec-hoan-quyet-dinh-san-luong-2027",
     "added": "2026-11-30"
   },
@@ -54,5 +46,13 @@
   {
     "slug": "viec-lam-thang-11-giam-6000-fed-van-tang-lai",
     "added": "2026-12-05"
+  },
+  {
+    "slug": "bitcoin-mat-them-20-phan-tram-tin-don-luong-tu",
+    "added": "2026-12-06"
+  },
+  {
+    "slug": "f16-roi-gan-hormuz-tau-khong-nguoi-lai-cuu-phi-cong",
+    "added": "2026-12-06"
   }
 ]
