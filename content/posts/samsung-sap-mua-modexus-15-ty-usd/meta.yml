@@ -1,0 +1,19 @@
+type: brief
+publish_at: '2026-12-08T06:00:00Z'
+edition: '2026-12-08'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 12
+read_minutes: 1
+low_reliability:
+  vi: Thương vụ chỉ dựa trên một nguồn gốc (Bloomberg, nguồn tin giấu tên) và chưa được hai công ty xác nhận.
+  en: The deal rests on one original report (Bloomberg, unnamed sources) and has not been confirmed by either company.
+sources:
+- title: 'Value Add Pulse: Samsung nears $15B cash deal for Modexus'
+  url: https://valueaddvc.com/pulse/samsung-modexus-15b-acquisition-talks-data-center-cooling-2026
+- title: 'Newsquawk: Samsung reportedly nearing USD 15bln Modexus deal'
+  url: https://www.newsquawk.com/headlines/samsung-005930-ks-is-reportedly-nearing-a-usd-15bln-modexus-deal-in-data-centre-push
+- title: 'Yahoo Finance: Stock Market Today, Dec. 7'
+  url: https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-174419730.html

@@ -1,0 +1,25 @@
+type: article
+publish_at: '2026-12-08T06:00:00Z'
+edition: '2026-12-08'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 5
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ ghế Quốc hội Israel: khối Eisenkot khoảng 46–47, khối Netanyahu tối đa 53, đa số 61'
+  en: 'Knesset seat chart: Eisenkot bloc about 46–47, Netanyahu bloc at most 53, majority 61'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Reuters qua Irish Times, Al Jazeera.'
+  en: 'Graphic: Prim. Data: Reuters via Irish Times, Al Jazeera.'
+sources:
+- title: 'Irish Times (Reuters): Israel''s parliament to vote within days on government to replace Netanyahu'
+  url: https://www.irishtimes.com/world/middle-east/2026/12/07/israels-parliament-to-vote-within-days-on-government-to-replace-netanyahu/
+- title: 'Al Jazeera: Ex-general Eisenkot forms Israeli government. What''s next?'
+  url: https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next
+- title: 'Washington Post: Israel''s Gadi Eisenkot announces new government'
+  url: https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/
+- title: 'FDD: Overnight Brief, 7/12/2026'
+  url: https://fdd.org/overnight-brief/december-7-2026

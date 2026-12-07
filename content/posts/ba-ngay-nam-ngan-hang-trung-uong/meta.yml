@@ -1,0 +1,29 @@
+type: article
+publish_at: '2026-12-08T06:00:00Z'
+edition: '2026-12-08'
+hold: false
+pick: true
+analysis: true
+category: market
+rank: 2
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian các quyết định lãi suất từ 8 đến 17/12
+  en: Timeline of rate decisions from 8 to 17 December
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Saxo, CME FedWatch qua CNBC.'
+  en: 'Graphic: Prim. Data: Saxo, CME FedWatch via CNBC.'
+sources:
+- title: 'Saxo: Market Quick Take, 7/12/2026'
+  url: https://home.saxo/en-sg/content/articles/macro/market-quick-take--markets-begin-week-on-the-defensive--7-december-2026-07122026
+- title: 'USAGold: Daily precious metals report, 7/12/2026'
+  url: https://www.usagold.com/daily-precious-metals-market-report-december-7-2026/
+- title: 'Vista Partners: Daily market summary, 7/12/2026'
+  url: https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/
+- title: 'The Library: Forex day close report, 7/12/2026'
+  url: https://thelibraryestate.com/forex-day-close-report-dollar-gives-back-gains-ahead-of-fed-decision-as-consumer-borrowing-slows-sharply-dec-7-2026/
+- title: 'The Library: Forex London morning update, 7/12/2026'
+  url: https://thelibraryestate.com/forex-london-morning-update-ecb-hawks-add-pressure-as-yen-intervention-watch-keeps-dollar-in-check-dec-7-2026/
+- title: 'Longbridge: European stocks close down 0.25%'
+  url: https://longbridge.com/en/news/307980083

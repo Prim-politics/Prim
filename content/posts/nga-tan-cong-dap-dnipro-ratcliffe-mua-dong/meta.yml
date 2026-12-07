@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-08T06:00:00Z'
+edition: '2026-12-08'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 15
+read_minutes: 1
+low_reliability:
+  vi: Các chi tiết được dẫn qua hai bản tổng hợp tin; Prim chưa đọc được bài gốc của Reuters, NYT và AP.
+  en: Details are relayed by two news digests; Prim has not read the original Reuters, NYT and AP reports.
+sources:
+- title: 'Just Security: Early Edition, 7/12/2026'
+  url: https://www.justsecurity.org/167115/early-edition-december-7-2026/
+- title: 'FDD: Overnight Brief, 7/12/2026'
+  url: https://fdd.org/overnight-brief/december-7-2026

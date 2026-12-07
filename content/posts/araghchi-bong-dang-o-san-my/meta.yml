@@ -1,0 +1,19 @@
+type: brief
+publish_at: '2026-12-08T06:00:00Z'
+edition: '2026-12-08'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 11
+read_minutes: 1
+low_reliability:
+  vi: Chi tiết về các yêu cầu và thời hạn hai ngày chỉ có từ truyền thông Iran.
+  en: Details of the demands and the two-day window come only from Iranian media.
+sources:
+- title: 'ABC News: Iran live updates, ball in America''s court'
+  url: https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944
+- title: 'Tehran Times: Hormuz can reopen swiftly if US meets Iran''s demands'
+  url: https://www.tehrantimes.com/news/532942/Hormuz-can-reopen-swiftly-if-US-meets-Iran-s-demands-Araghchi
+- title: 'FDD: Overnight Brief, 7/12/2026'
+  url: https://fdd.org/overnight-brief/december-7-2026

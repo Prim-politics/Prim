@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-07",
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.222,54",
+      "en": "7,222.54"
+     },
+     "change": {
+      "vi": "−1,02%",
+      "en": "−1.02%"
+     },
+     "note": {
+      "vi": "−74,53 điểm; công nghệ −2,24%, dịch vụ truyền thông +1,70%",
+      "en": "−74.53 points; tech −2.24%, communication services +1.70%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "23.826,04",
+      "en": "23,826.04"
+     },
+     "change": {
+      "vi": "−1,49%",
+      "en": "−1.49%"
+     },
+     "note": {
+      "vi": "−360,74 điểm; Tesla −10,4%, Nvidia −5,8%",
+      "en": "−360.74 points; Tesla −10.4%, Nvidia −5.8%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "50.420,61",
+      "en": "50,420.61"
+     },
+     "change": {
+      "vi": "−0,67%",
+      "en": "−0.67%"
+     },
+     "note": {
+      "vi": "−340,18 điểm",
+      "en": "−340.18 points"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "59.623,36",
+      "en": "59,623.36"
+     },
+     "change": {
+      "vi": "−0,54%",
+      "en": "−0.54%"
+     },
+     "note": {
+      "vi": "Chip, AI giảm; Kioxia +4,1%, SoftBank −1,3%",
+      "en": "Chip and AI names fall; Kioxia +4.1%, SoftBank −1.3%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "22.351,86",
+      "en": "22,351.86"
+     },
+     "change": {
+      "vi": "+0,36%",
+      "en": "+0.36%"
+     },
+     "note": {
+      "vi": "+79,34 điểm; Hang Seng Tech +0,95% sau họp Bộ Chính trị",
+      "en": "+79.34 points; Hang Seng Tech +0.95% after Politburo meeting"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.600,62",
+      "en": "3,600.62"
+     },
+     "change": {
+      "vi": "−0,50%",
+      "en": "−0.50%"
+     },
+     "note": {
+      "vi": "Cổ phiếu công nghệ yếu",
+      "en": "Weak tech shares"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "≈654",
+      "en": "≈654"
+     },
+     "change": {
+      "vi": "−0,25%",
+      "en": "−0.25%"
+     },
+     "note": {
+      "vi": "Mức điểm làm tròn theo nguồn; DAX −0,45%",
+      "en": "Level rounded by source; DAX −0.45%"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, tháng 2)",
+      "en": "Brent crude (ICE, Feb)"
+     },
+     "value": {
+      "vi": "89,89",
+      "en": "89.89"
+     },
+     "change": {
+      "vi": "−1,90%",
+      "en": "−1.90%"
+     },
+     "note": {
+      "vi": "−1,74 USD; giảm phiên thứ ba",
+      "en": "−$1.74; third straight decline"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX, tháng 1)",
+      "en": "WTI crude (NYMEX, Jan)"
+     },
+     "value": {
+      "vi": "81,59",
+      "en": "81.59"
+     },
+     "change": {
+      "vi": "−1,88%",
+      "en": "−1.88%"
+     },
+     "note": {
+      "vi": "−1,56 USD; một nguồn ghi 81,33",
+      "en": "−$1.56; one source shows 81.33"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng Comex (USD/oz)",
+      "en": "Comex gold (USD/oz)"
+     },
+     "value": {
+      "vi": "3.758,40",
+      "en": "3,758.40"
+     },
+     "change": {
+      "vi": "+0,05%",
+      "en": "+0.05%"
+     },
+     "note": {
+      "vi": "Hợp đồng tháng 12; vàng giao ngay 3.770–3.803 tùy nguồn",
+      "en": "December contract; spot 3,770–3,803 depending on source"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "160,38",
+      "en": "160.38"
+     },
+     "change": {
+      "vi": "≈−0,2%",
+      "en": "≈−0.2%"
+     },
+     "note": {
+      "vi": "Tokyo cảnh báo bằng lời, chưa can thiệp",
+      "en": "Verbal warning from Tokyo, no intervention"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "1,0872",
+      "en": "1.0872"
+     },
+     "change": {
+      "vi": "≈+0,4%",
+      "en": "≈+0.4%"
+     },
+     "note": {
+      "vi": "DXY 104,68 (−0,21%)",
+      "en": "DXY 104.68 (−0.21%)"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.695",
+      "en": "25,695"
+     },
+     "change": {
+      "vi": "−5 đồng",
+      "en": "−5 dong"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN; giá Vietcombank khác nhau giữa các nguồn",
+      "en": "SBV central rate; Vietcombank quotes differ across sources"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "vi": "Giá đóng cửa thứ Hai 7/12 (giờ New York). Lợi suất Mỹ 10 năm 5,00%; VIX khoảng 23,3; Bitcoin khoảng 47.600 USD. Đây là ngày đầu giao dịch cổ phiếu 23 giờ ở Nasdaq và NYSE Arca. Nguồn: AP, The Company Chronicle, Rigzone, The Library, TradingKey, Orient Ink, ad-hoc-news, Longbridge, Doanh nghiệp và Tiếp thị.",
+  "en": "Monday 7 Dec closes (New York time). US 10-year yield 5.00%; VIX about 23.3; bitcoin about $47,600. First day of 23-hour stock trading at Nasdaq and NYSE Arca. Sources: AP, The Company Chronicle, Rigzone, The Library, TradingKey, Orient Ink, ad-hoc-news, Longbridge, Doanh nghiep va Tiep thi."
+ }
+}

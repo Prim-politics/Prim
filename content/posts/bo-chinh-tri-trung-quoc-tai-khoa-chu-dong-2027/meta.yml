@@ -1,0 +1,19 @@
+type: brief
+publish_at: '2026-12-08T06:00:00Z'
+edition: '2026-12-08'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 13
+read_minutes: 1
+low_reliability:
+  vi: Nội dung cuộc họp Bộ Chính trị mới dựa trên một bản tin thứ cấp; Prim chưa đọc được thông cáo của Tân Hoa xã.
+  en: The Politburo readout rests on one secondary newsletter; Prim has not read the Xinhua statement.
+sources:
+- title: 'Orient Ink: Politburo easing tone lifts Hang Seng 0.36%'
+  url: https://orientink.substack.com/p/politburo-easing-tone-lifts-hang
+- title: 'ad-hoc-news: Shanghai Composite closes 0.50% lower at 3,600.62'
+  url: https://www.ad-hoc-news.de/boerse/news/marktberichte/shanghai-composite-closes-0-50-prozent-lower-at-3-600-62-on-monday/70654546
+- title: 'ad-hoc-news: Hang Seng closes 0.36% higher'
+  url: https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-36-prozent-higher-as-tech-stocks-lead-gains/70655636

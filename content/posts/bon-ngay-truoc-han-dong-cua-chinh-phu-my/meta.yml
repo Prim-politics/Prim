@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-08T06:00:00Z'
+edition: '2026-12-08'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 3
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian hạn ngân sách Mỹ từ 7/12 đến tháng 3/2027
+  en: Timeline of US funding deadlines from 7 December to March 2027
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: USA Today, GSM Global News, Al Jazeera.'
+  en: 'Graphic: Prim. Data: USA Today, GSM Global News, Al Jazeera.'
+low_reliability:
+  vi: Tin phe Cộng hòa cân nhắc hủy cuộc bỏ phiếu chỉ có một nguồn tổng hợp; kết quả cuộc bỏ phiếu tối 7/12 chưa được xác nhận.
+  en: The report that Republicans weighed cancelling the vote has a single aggregator source; the result of the 7 December vote is unconfirmed.
+sources:
+- title: 'Yahoo News (USA Today): Where does Congress stand on avoiding a government shutdown?'
+  url: https://www.yahoo.com/news/politics/articles/where-does-congress-stand-avoiding-211231379.html
+- title: 'Al Jazeera: Trump threatens Ukraine aid, military shift over budget row'
+  url: https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats
+- title: 'GSM Global News: Senate to vote tonight on funding-bill vehicle'
+  url: https://gsmglobalnews.com/article/d20261207-sub10766-senatefund1.html
+- title: 'Wisevoter: Senate GOP weighs canceling Monday funding vote'
+  url: https://wisevoter.com/world/us/2026/12/07/senate-gop-weighs-canceling-funding-vote
+- title: 'This Newsroom: Four days, two chambers, two plans'
+  url: https://thisnewsroom.com/government-shutdown-deadline-dec-11/
+- title: 'Political Wire (NYT): Trump calls Iran war''s political toll a ''small price to pay'''
+  url: https://politicalwire.com/2026/12/05/trump-calls-iran-wars-political-toll-a-small-price-to-pay/

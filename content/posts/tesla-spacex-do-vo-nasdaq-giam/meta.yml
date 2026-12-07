@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-08T06:00:00Z'
+edition: '2026-12-08'
+hold: false
+pick: true
+analysis: false
+category: market
+rank: 1
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ thanh: Tesla −10,37%, Nvidia −5,76%, Nasdaq −1,49%, S&P 500 −1,02%, Dow −0,67%, Meta +4,01%'
+  en: 'Bar chart: Tesla −10.37%, Nvidia −5.76%, Nasdaq −1.49%, S&P 500 −1.02%, Dow −0.67%, Meta +4.01%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AP, The Company Chronicle.'
+  en: 'Graphic: Prim. Data: AP, The Company Chronicle.'
+low_reliability:
+  vi: Mức giảm của Micron, AMD, Intel chỉ dựa trên một bản tổng hợp thị trường; lý do Meta tăng chưa được xác nhận.
+  en: The Micron, AMD and Intel moves rest on a single market wrap; the reason for Meta's gain is unconfirmed.
+sources:
+- title: 'Tesla: Form 8-K, 7/12/2026'
+  url: https://www.sec.gov/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm
+- title: 'KRMG (AP): How major US stock indexes fared Monday 12/7/2026'
+  url: https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/
+- title: 'The Company Chronicle: Stocks close, Tesla sinks 10%, Nvidia 5.8%'
+  url: https://thecompanychronicle.com/story/stocks-close-sp500-down-1-percent-tesla-10-percent-nvidia-5-8-percent-december-7-2026
+- title: 'Yahoo Finance: Stock Market Today, Dec. 7'
+  url: https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-7-174419730.html
+- title: 'Vista Partners: Daily market summary, 7/12/2026'
+  url: https://vistapglobal.com/wall-street-falls-fear-rises-as-23-hour-five-day-trading-on-nasdaq-nyse-begins-ahead-of-fed-rate-decision-daily-market-summary-for-monday-december-7-2026-avgo-eprx-googl-lly-meta-mo/
+- title: 'AJC (AP): Nvidia misses an SEC deadline for a quarterly report'
+  url: https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/

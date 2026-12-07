@@ -1,0 +1,23 @@
+type: article
+publish_at: '2026-12-08T06:00:00Z'
+edition: '2026-12-08'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 6
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ cột so sánh retatrutide và Zepbound: giảm cân 25,7% so với 20,3%'
+  en: 'Column chart comparing retatrutide and Zepbound: 25.7% vs 20.3% weight loss'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Eli Lilly.'
+  en: 'Graphic: Prim. Data: Eli Lilly.'
+sources:
+- title: 'Eli Lilly: Retatrutide delivers superior weight loss vs. Zepbound in head-to-head phase 3 trial'
+  url: https://investor.lilly.com/news-releases/news-release-details/lillys-retatrutide-first-therapy-deliver-superior-weight-loss-vs
+- title: 'Drug Discovery & Development: Retatrutide beats Zepbound in TRIUMPH-5'
+  url: https://www.drugdiscoverytrends.com/lillys-retatrutide-beats-zepbound-for-the-obesity-efficacy-crown/
+- title: 'AJMC: Retatrutide beats tirzepatide on weight loss in head-to-head trial'
+  url: https://www.ajmc.com/view/retatrutide-beats-tirzepatide-on-weight-loss-in-head-to-head-trial

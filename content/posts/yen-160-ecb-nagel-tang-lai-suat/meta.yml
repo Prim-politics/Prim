@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-08T06:00:00Z'
+edition: '2026-12-08'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 14
+read_minutes: 1
+sources:
+- title: 'The Library: Forex day close report, 7/12/2026'
+  url: https://thelibraryestate.com/forex-day-close-report-dollar-gives-back-gains-ahead-of-fed-decision-as-consumer-borrowing-slows-sharply-dec-7-2026/
+- title: 'The Library: Forex London morning update, 7/12/2026'
+  url: https://thelibraryestate.com/forex-london-morning-update-ecb-hawks-add-pressure-as-yen-intervention-watch-keeps-dollar-in-check-dec-7-2026/
+- title: 'Longbridge: European stocks close down 0.25%'
+  url: https://longbridge.com/en/news/307980083
