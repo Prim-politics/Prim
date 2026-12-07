@@ -1,13 +1,5 @@
 [
   {
-    "slug": "opec-hoan-quyet-dinh-san-luong-2027",
-    "added": "2026-11-30"
-  },
-  {
-    "slug": "tay-ban-nha-phe-huu-gianh-da-so",
-    "added": "2026-11-30"
-  },
-  {
     "slug": "dau-thang-11-giam-manh-nhat",
     "added": "2026-12-01"
   },
@@ -54,5 +46,13 @@
   {
     "slug": "f16-roi-gan-hormuz-tau-khong-nguoi-lai-cuu-phi-cong",
     "added": "2026-12-06"
+  },
+  {
+    "slug": "co-phieu-my-giao-dich-23-gio",
+    "added": "2026-12-07"
+  },
+  {
+    "slug": "f16-hormuz-do-ban-nham-centcom",
+    "added": "2026-12-07"
   }
 ]
