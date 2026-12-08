@@ -1,13 +1,5 @@
 [
   {
-    "slug": "dau-thang-11-giam-manh-nhat",
-    "added": "2026-12-01"
-  },
-  {
-    "slug": "ueda-bat-tin-hieu-tang-lai-suat",
-    "added": "2026-12-01"
-  },
-  {
     "slug": "dau-bat-tang-gan-5-phan-tram",
     "added": "2026-12-02"
   },
@@ -54,5 +46,13 @@
   {
     "slug": "f16-hormuz-do-ban-nham-centcom",
     "added": "2026-12-07"
+  },
+  {
+    "slug": "ba-ngay-nam-ngan-hang-trung-uong",
+    "added": "2026-12-08"
+  },
+  {
+    "slug": "tesla-spacex-do-vo-nasdaq-giam",
+    "added": "2026-12-08"
   }
 ]
