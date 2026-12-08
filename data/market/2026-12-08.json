@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-08",
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.257,08",
+      "en": "7,257.08"
+     },
+     "change": {
+      "vi": "+0,48%",
+      "en": "+0.48%"
+     },
+     "note": {
+      "vi": "+34,54 điểm; Microsoft +3,99%, IBM +6,8%",
+      "en": "+34.54 points; Microsoft +3.99%, IBM +6.8%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "24.026,10",
+      "en": "24,026.10"
+     },
+     "change": {
+      "vi": "+0,84%",
+      "en": "+0.84%"
+     },
+     "note": {
+      "vi": "+200,07 điểm; Nvidia giảm nhẹ, phiên thứ năm",
+      "en": "+200.07 points; Nvidia slightly lower, fifth day"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "50.738,80",
+      "en": "50,738.80"
+     },
+     "change": {
+      "vi": "+0,63%",
+      "en": "+0.63%"
+     },
+     "note": {
+      "vi": "+318,19 điểm; Russell 2000 −0,32%",
+      "en": "+318.19 points; Russell 2000 −0.32%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "60.012,33",
+      "en": "60,012.33"
+     },
+     "change": {
+      "vi": "+0,65%",
+      "en": "+0.65%"
+     },
+     "note": {
+      "vi": "SoftBank +7,5%, Tokyo Electron +5,4%; mức điểm theo AP",
+      "en": "SoftBank +7.5%, Tokyo Electron +5.4%; level per AP"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "22.581,94",
+      "en": "22,581.94"
+     },
+     "change": {
+      "vi": "+1,03%",
+      "en": "+1.03%"
+     },
+     "note": {
+      "vi": "Nguồn khác ghi +0,9%",
+      "en": "Another source shows +0.9%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.640,36",
+      "en": "3,640.36"
+     },
+     "change": {
+      "vi": "+1,10%",
+      "en": "+1.10%"
+     },
+     "note": {
+      "vi": "Sau số liệu thương mại tháng 11",
+      "en": "After November trade data"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "653,23",
+      "en": "653.23"
+     },
+     "change": {
+      "vi": "−0,27%",
+      "en": "−0.27%"
+     },
+     "note": {
+      "vi": "Giảm phiên thứ ba; Thyssenkrupp ≈ −11%",
+      "en": "Third daily loss; Thyssenkrupp ≈ −11%"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, tháng 2)",
+      "en": "Brent crude (ICE, Feb)"
+     },
+     "value": {
+      "vi": "90,75",
+      "en": "90.75"
+     },
+     "change": {
+      "vi": "+0,96%",
+      "en": "+0.96%"
+     },
+     "note": {
+      "vi": "+0,86 USD; dứt chuỗi ba phiên giảm",
+      "en": "+$0.86; ends three-day slide"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX, tháng 1)",
+      "en": "WTI crude (NYMEX, Jan)"
+     },
+     "value": {
+      "vi": "82,29",
+      "en": "82.29"
+     },
+     "change": {
+      "vi": "+0,86%",
+      "en": "+0.86%"
+     },
+     "note": {
+      "vi": "+0,70 USD",
+      "en": "+$0.70"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng giao ngay (USD/oz)",
+      "en": "Spot gold (USD/oz)"
+     },
+     "value": {
+      "vi": "3.778,53",
+      "en": "3,778.53"
+     },
+     "change": {
+      "vi": "−0,25%",
+      "en": "−0.25%"
+     },
+     "note": {
+      "vi": "Giá chốt Comex: —",
+      "en": "Comex settlement: —"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "≈160,6",
+      "en": "≈160.6"
+     },
+     "change": {
+      "vi": "≈+0,2%",
+      "en": "≈+0.2%"
+     },
+     "note": {
+      "vi": "Dải 160,5–160,7 chiều New York",
+      "en": "160.5–160.7 range, NY afternoon"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "≈1,0857",
+      "en": "≈1.0857"
+     },
+     "change": {
+      "vi": "≈−0,2%",
+      "en": "≈−0.2%"
+     },
+     "note": {
+      "vi": "DXY ≈104,8–104,9, gần đỉnh 21 tháng",
+      "en": "DXY ≈104.8–104.9, near 21-month high"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.695",
+      "en": "25,695"
+     },
+     "change": {
+      "vi": "−5 đồng",
+      "en": "−5 dong"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN 8/12; ngày 9/12: 25.689 (một nguồn)",
+      "en": "SBV central rate 8 Dec; 9 Dec: 25,689 (single source)"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "vi": "Giá đóng cửa thứ Ba 8/12 (giờ New York). Lợi suất Mỹ 10 năm khoảng 5,00%; VIX khoảng 21,8 (một nguồn); Bitcoin khoảng 47.400 USD (một nguồn). VN-Index 1.642,96 (−0,90%), khối ngoại bán ròng khoảng 1.990 tỷ đồng. Nguồn: AP, Motley Fool, Yahoo Finance, Reuters qua MarketScreener, The Circuitry, USAGOLD, FinScans, Hà Nội Mới, Nhân Dân.",
+  "en": "Tuesday 8 Dec closes (New York time). US 10-year yield about 5.00%; VIX about 21.8 (single source); bitcoin about $47,400 (single source). VN-Index 1,642.96 (−0.90%), foreign net selling about VND 1,990 billion. Sources: AP, Motley Fool, Yahoo Finance, Reuters via MarketScreener, The Circuitry, USAGOLD, FinScans, Hanoi Moi, Nhan Dan."
+ }
+}

@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-09T06:00:00Z'
+edition: '2026-12-09'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 3
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ cột: IBM +6,8%, Microsoft +3,99%, Nasdaq +0,84%, Dow +0,63%, S&P 500 +0,48%, Russell 2000 −0,32%'
+  en: 'Bar chart: IBM +6.8%, Microsoft +3.99%, Nasdaq +0.84%, Dow +0.63%, S&P 500 +0.48%, Russell 2000 −0.32%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AP, Motley Fool, Yahoo Finance.'
+  en: 'Graphic: Prim. Data: AP, Motley Fool, Yahoo Finance.'
+low_reliability:
+  vi: Mức tăng của SpaceX, Micron và chỉ số VIX chỉ dựa trên một nguồn (Yahoo Finance); giá đóng cửa của Nvidia và Tesla chưa có số chính xác.
+  en: The SpaceX, Micron and VIX figures rest on a single source (Yahoo Finance); exact Nvidia and Tesla closes are not available.
+sources:
+- title: 'AP (Mother Lode): How major US stock indexes fared Tuesday 12/8/2026'
+  url: https://mymotherlode.com/news/national/11374894/how-major-us-stock-indexes-fared-tuesday-12-8-2026.html
+- title: 'Motley Fool: Stock market today, Dec. 8, Nasdaq rebounds as Microsoft surges 4%'
+  url: https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/
+- title: 'Yahoo Finance: Stock market today, Tuesday Dec. 8'
+  url: https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html
+- title: 'KuCoin News: Microsoft stock rises after AI safety proposal by Brad Smith'
+  url: https://www.kucoin.com/news/flash/microsoft-stock-rises-3-55-after-ai-safety-proposal-by-brad-smith
+- title: 'BNN Bloomberg (AP): World stocks advance after AI stocks drag Wall Street lower'
+  url: https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/08/world-stocks-advance-after-nvidia-and-other-ai-stocks-drag-wall-street-lower/
+- title: 'MarketScreener (Reuters): European shares end lower as caution sets in ahead of Fed'
+  url: https://www.marketscreener.com/news/european-shares-end-lower-as-caution-sets-in-ahead-of-fed-decision-thyssenkrupp-falls-ce7850dadd8ff120

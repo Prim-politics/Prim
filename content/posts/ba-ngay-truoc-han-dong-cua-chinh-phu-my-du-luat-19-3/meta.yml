@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-09T06:00:00Z'
+edition: '2026-12-09'
+hold: false
+pick: true
+analysis: true
+category: geo
+rank: 1
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Dòng thời gian: 7/12 Thượng viện hủy bỏ phiếu, 8/12 Hạ viện công bố dự luật tạm thời, 11/12 hạn chót, 19/3/2027 hạn mới'
+  en: 'Timeline: 7 Dec Senate vote cancelled, 8 Dec House stopgap released, 11 Dec deadline, 19 Mar 2027 new deadline'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Bloomberg, Washington Times, Political.org.'
+  en: 'Graphic: Prim. Data: Bloomberg, Washington Times, Political.org.'
+low_reliability:
+  vi: Tin về dự thảo bản ghi nhớ của Lầu Năm Góc ngừng hỗ trợ Ukraine khi chính phủ đóng cửa chỉ dựa trên một nguồn (CNN, qua bản đăng lại).
+  en: The report of a draft Pentagon memo halting Ukraine support during a shutdown rests on a single source (CNN, via a repost).
+sources:
+- title: 'Bloomberg: House GOP Offers Stopgap to Avert Shutdown, Omits Iran War Limit'
+  url: https://www.bloomberg.com/news/articles/2026-12-08/house-gop-offers-stopgap-to-avert-shutdown-omits-iran-war-limit
+- title: 'Washington Times: House tees up stopgap spending bill'
+  url: https://www.washingtontimes.com/news/2026/dec/8/house-tees-stopgap-spending-bill-avert-government-shutdown-weekend/
+- title: 'Political.org: House GOP unveils stopgap funding bill through March 19'
+  url: https://political.org/2026/12/08/house-gop-unveils-stopgap-funding-bill-through-march-19-as-senate-pursues-a-bigger-deal-with-friday-deadline-looming/
+- title: 'Political.org: Senators unveil stopgap agreements as Friday deadline nears'
+  url: https://political.org/2026/12/08/senators-unveil-stopgap-agreements-as-friday-shutdown-deadline-nears-but-house-conservatives-push-back/
+- title: 'Yahoo News: Duckworth says Senate ''very close'' to deal on Iran war language'
+  url: https://www.yahoo.com/news/politics/articles/duckworth-says-senate-very-close-185201526.html
+- title: 'Westfair (CNN): U.S. and world news for Dec. 8'
+  url: https://westfaironline.com/world-news/u-s-and-world-news-for-dec-8-4/

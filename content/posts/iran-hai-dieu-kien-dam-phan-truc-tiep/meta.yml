@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-09T06:00:00Z'
+edition: '2026-12-09'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 13
+read_minutes: 1
+sources:
+- title: 'IBTimes: Iran has two demands from the U.S. to return to direct negotiations'
+  url: https://www.ibtimes.com/iran-us-proposal-reopen-strait-hormuz-3810613
+- title: 'CNBC: U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall'
+  url: https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html
+low_reliability:
+  vi: Hai điều kiện đàm phán đến từ một nguồn giấu tên, qua một bản tin thứ cấp; chưa được Tehran xác nhận chính thức.
+  en: The two conditions come from an anonymous source via a secondary report and have not been officially confirmed by Tehran.

@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-09T06:00:00Z'
+edition: '2026-12-09'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 12
+read_minutes: 1
+sources:
+- title: 'PBS NewsHour (AP): Zelenskyy urges U.S. to pressure Russia after Trump threatens to cut aid'
+  url: https://www.pbs.org/newshour/world/zelenskyy-urges-u-s-to-pressure-russia-after-trump-threatens-to-cut-aid-to-ukraine
+- title: 'Boston Globe: Russia, Ukraine, Trump and Zelensky, 8/12/2026'
+  url: https://www.bostonglobe.com/2026/12/08/business/russia-ukraine-trump-zelensky/

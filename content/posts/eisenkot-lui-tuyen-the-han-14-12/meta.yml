@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-09T06:00:00Z'
+edition: '2026-12-09'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 11
+read_minutes: 1
+sources:
+- title: 'Ynet: Eisenkot delays swearing-in, faces Monday deadline'
+  url: https://www.ynetnews.com/article/hjmkmk4lqg
+- title: 'Times of Israel: Knesset speaker says vote on Eisenkot government within a week'
+  url: https://www.timesofisrael.com/liveblog_entry/knesset-speaker-says-vote-on-eisenkot-government-to-take-place-within-week/
+- title: 'Haaretz: Eisenkot government not expected to be sworn in before Thursday'
+  url: https://www.haaretz.com/israel-news/israel-politics/2026-12-07/ty-article/.premium/eisenkot-government-not-expected-to-be-sworn-in-before-thursday/000001a2-4fd7-dd6d-adb6-6fffbb700000

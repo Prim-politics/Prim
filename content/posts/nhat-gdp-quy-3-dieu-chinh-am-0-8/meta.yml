@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-09T06:00:00Z'
+edition: '2026-12-09'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 15
+read_minutes: 1
+sources:
+- title: 'Jiji Press: Japan Q3 GDP revised'
+  url: https://jen.jiji.com/flash/2026120800215/
+- title: 'Xinhua: Japan real wages, household spending'
+  url: https://english.news.cn/20261208/d09b3e08d2624d96bba2953a5305e403/c.html
+- title: 'investingLive: Japan real wage growth slows to 9-month low'
+  url: https://investinglive.com/news/japan-real-wage-growth-slows-to-9-month-low-of-0-9-as-inflation-picks-up-before-boj/

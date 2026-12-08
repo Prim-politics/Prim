@@ -1,0 +1,19 @@
+type: brief
+publish_at: '2026-12-09T06:00:00Z'
+edition: '2026-12-09'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 14
+read_minutes: 1
+sources:
+- title: 'RBA Rate Watch: December 2026 meeting'
+  url: https://rbaratewatch.com/rba-meeting/december-2026/
+- title: 'Newsbeep: RBA holds cash rate at 4.85%'
+  url: https://www.newsbeep.com/au/991619/
+- title: 'SBS News: RBA December 2026 interest rate decision live'
+  url: https://www.sbs.com.au/news/live-blog/rba-december-2026-interest-rates-decision-live/68mnpoxct
+low_reliability:
+  vi: Chi tiết biểu quyết và phát biểu của Thống đốc chỉ dựa trên một nguồn; mức lãi suất 4,85% có hai nguồn.
+  en: The vote details and the governor's remarks rest on a single source; the 4.85% rate has two sources.

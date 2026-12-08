@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-09T06:00:00Z'
+edition: '2026-12-09'
+hold: false
+pick: true
+analysis: true
+category: market
+rank: 2
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: lãi suất Fed dự kiến 4,00–4,25%, xác suất khoảng 95%, CPI tháng 11 dự báo 3,7%, chỉ số NFIB 95,2'
+  en: 'Data cards: expected Fed rate 4.00–4.25%, probability about 95%, November CPI forecast 3.7%, NFIB index 95.2'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: CBS News, CoinDesk, NFIB qua ABA Banking Journal.'
+  en: 'Graphic: Prim. Data: CBS News, CoinDesk, NFIB via ABA Banking Journal.'
+low_reliability:
+  vi: Tỷ lệ 95/5 giữa tăng 0,25 và 0,5 điểm lấy từ một trang tin tiền mã hóa; chưa đối chiếu được trực tiếp với CME.
+  en: The 95/5 split between a 25bp and 50bp hike comes from a crypto news site and was not checked directly against CME.
+sources:
+- title: 'CBS News: Fed rate hike in December 2026, what economists expect for 2027'
+  url: https://cbsnews.com/news/fed-rate-hike-december-2026-economists-2027
+- title: 'CoinDesk: Fed''s December rate hike is priced in; 2027 projections are the real test'
+  url: https://www.coindesk.com/markets/2026/12/08/fed-s-december-rate-hike-is-priced-in-projections-for-2027-are-the-real-test
+- title: 'The Cryptonomist: Federal Reserve interest rate, 8/12/2026'
+  url: https://en.cryptonomist.ch/2026/12/08/federal-reserve-interest-rate/
+- title: 'ABA Banking Journal: NFIB small business optimism fell to 95.2 in November'
+  url: http://bankingjournal.aba.com/2026/12/nfib-small-business-optimism-fell-to-95-2-in-november/
+- title: 'RBA Rate Watch: December 2026 meeting'
+  url: https://rbaratewatch.com/rba-meeting/december-2026/
+- title: 'interest.co.nz: Bank economists urge RBNZ to hike to 3%'
+  url: https://www.interest.co.nz/economy/141321/hawkish-tidings-bank-economists-urge-rbnz-get-it-done-pre-christmas-ocr-hike-3

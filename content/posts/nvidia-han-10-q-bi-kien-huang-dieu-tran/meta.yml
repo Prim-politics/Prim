@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-09T06:00:00Z'
+edition: '2026-12-09'
+hold: false
+pick: false
+analysis: true
+category: tech
+rank: 6
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Dòng thời gian Nvidia: 23/11 phục chức Huang, 7/12 cổ phiếu −5,8%, 8/12 bị kiện, 9/12 hạn nộp 10-Q, 10/12 điều trần'
+  en: 'Nvidia timeline: 23 Nov Huang reinstated, 7 Dec shares −5.8%, 8 Dec lawsuit, 9 Dec 10-Q deadline, 10 Dec testimony'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Decrypt, CNBC, AP.'
+  en: 'Graphic: Prim. Data: Decrypt, CNBC, AP.'
+low_reliability:
+  vi: Tin về thỏa thuận mật năm 2020 với Trung Quốc (CBS) và câu hỏi của TNS Blumenthal về khoản tài trợ 25 triệu USD chỉ có một nguồn thứ cấp.
+  en: The report of a confidential 2020 agreement with China (CBS) and Senator Blumenthal's questions over a $25 million donation each rest on a single secondary source.
+sources:
+- title: 'Decrypt: Nvidia shares plunge on secret China deal, board sued over Jensen Huang'
+  url: https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang
+- title: 'CNBC: Nvidia investor sues board over rehiring Huang'
+  url: https://www.cnbc.com/2026/12/08/nvidia-investor-sues-board-rehiring-huang.html
+- title: 'AJC (AP): Nvidia misses an SEC deadline for a quarterly report'
+  url: https://www.ajc.com/news/2026/12/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs/
+- title: 'Yahoo Finance: Stock market today, Tuesday Dec. 8'
+  url: https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html
+- title: 'Havana Times: International news briefs, 8/12/2026'
+  url: https://havanatimes.org/news/international-news-briefs-for-tuesday-december-8-2026/

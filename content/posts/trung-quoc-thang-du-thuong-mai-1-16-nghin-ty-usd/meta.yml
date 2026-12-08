@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-09T06:00:00Z'
+edition: '2026-12-09'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 5
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: thặng dư 11 tháng 1.160 tỷ USD, xuất khẩu tháng 11 +30,2%, nhập khẩu +41,8%, xuất sang Mỹ +40,2%'
+  en: 'Data cards: 11-month surplus $1.16 trillion, November exports +30.2%, imports +41.8%, exports to US +40.2%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Hải quan Trung Quốc qua AP, Reuters.'
+  en: 'Graphic: Prim. Data: China Customs via AP, Reuters.'
+low_reliability:
+  vi: Thặng dư riêng tháng 11 (khoảng 117,5 tỷ USD) và kim ngạch xuất sang Mỹ chỉ dựa trên một nguồn thứ cấp.
+  en: The November surplus alone (about $117.5 billion) and the exports-to-US figure rest on a single secondary source.
+sources:
+- title: 'WHBL: China''s November exports grow 30.2% y/y, trade surplus hits $1.16 trillion'
+  url: https://whbl.com/2026/12/07/chinas-november-exports-grow-30-2-y-y-trade-surplus-hits-1-16-trillion/
+- title: 'The Company Chronicle: China November exports 30%, US shipments 40%'
+  url: https://thecompanychronicle.com/story/china-november-exports-30-percent-us-shipments-40-percent-surplus-1-16-trillion-december-8-2026
+- title: 'piQ: China November exports rise 30.2% on year'
+  url: https://piqmarkets.com/story/china-november-exports-rise-30-2-on-year-trade-surplus-hits-1-16-trillion
+- title: 'AOL (AP): Chinese premier cites damage from US tariffs as surplus passes $1 trillion'
+  url: https://www.aol.com/articles/chinese-premier-cites-damage-us-090121324.html
+- title: 'Nhân Dân: Tháng 11 xuất siêu 4,24 tỷ USD'
+  url: https://nhandan.vn/thang-11-xuat-sieu-424-ty-usd-thang-thu-ba-lien-tiep-ghi-nhan-xuat-sieu-trong-nam-2026-post1007733.html
