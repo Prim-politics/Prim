@@ -1,0 +1,29 @@
+type: article
+publish_at: '2026-12-10T06:00:00Z'
+edition: '2026-12-10'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 5
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: Brent 89,70 USD, WTI 82,01 USD, xăng Mỹ 3,46 USD/gallon, tồn kho diesel tăng 5,9 triệu thùng'
+  en: 'Data cards: Brent $89.70, WTI $82.01, US gasoline $3.46 a gallon, diesel stocks up 5.9 million barrels'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Rigzone, AP, AAA, EIA.'
+  en: 'Graphic: Prim. Data: Rigzone, AP, AAA, EIA.'
+sources:
+- title: 'Rigzone (Bloomberg): Oil steadies in light trading, 9/12/2026'
+  url: https://www.rigzone.com/news/oil_steadies_in_light_trading-09-dec-2026-185277-article
+- title: 'AP via InsuranceNewsNet: Wall Street ends nearly where it began'
+  url: https://insurancenewsnet.com/oarticle/us-stocks-drift-as-the-countdown-ticks-toward-the-federal-reserves-announcement-on-interest-rates
+- title: 'HDFC Sky: Oil prices today, 9/12/2026'
+  url: https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment
+- title: 'Insurance Journal (Bloomberg): Rising attacks outside Strait of Hormuz pressure Gulf oil and gas'
+  url: https://www.insurancejournal.com/news/international/2026/12/09/895103.htm
+- title: 'Yahoo News: Gas prices for 12/09/26'
+  url: https://www.yahoo.com/news/us/articles/gas-prices-12-09-26-182450205.html
+- title: 'AAA: Gas prices'
+  url: https://gasprices.aaa.com/

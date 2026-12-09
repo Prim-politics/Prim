@@ -1,0 +1,19 @@
+type: brief
+publish_at: '2026-12-10T06:00:00Z'
+edition: '2026-12-10'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 14
+read_minutes: 1
+low_reliability:
+  vi: Mức tăng của từng cổ phiếu tiền mã hóa chỉ có từ một nguồn tổng hợp.
+  en: Individual crypto-stock moves come from a single aggregator.
+sources:
+- title: 'Yahoo Finance: Stock market today, 9/12/2026'
+  url: https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html
+- title: 'Vistap Global: Market close 9/12/2026'
+  url: https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/
+- title: 'AP via InsuranceNewsNet: Wall Street ends nearly where it began'
+  url: https://insurancenewsnet.com/oarticle/us-stocks-drift-as-the-countdown-ticks-toward-the-federal-reserves-announcement-on-interest-rates

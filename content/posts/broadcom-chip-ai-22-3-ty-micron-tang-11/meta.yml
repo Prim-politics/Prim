@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-10T06:00:00Z'
+edition: '2026-12-10'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 3
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ cột: doanh thu Broadcom quý 4 là 35,4 tỷ USD, dự báo quý 1 là 38,7 tỷ; chip AI 22,3 tỷ và dự báo 26 tỷ'
+  en: 'Bar chart: Broadcom Q4 revenue $35.4bn, Q1 guidance $38.7bn; AI chips $22.3bn and $26bn guidance'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Broadcom qua Yahoo Finance, FX Leaders.'
+  en: 'Graphic: Prim. Data: Broadcom via Yahoo Finance, FX Leaders.'
+low_reliability:
+  vi: Số liệu doanh thu chip AI (22,3 và 26 tỷ USD) và mức tăng 2,9% sau giờ chỉ thấy ở một nguồn (Yahoo Finance).
+  en: The AI chip revenue figures ($22.3bn and $26bn) and the 2.9% after-hours gain come from a single source (Yahoo Finance).
+sources:
+- title: 'Yahoo Finance: Broadcom surges as AI chip growth drives stronger-than-expected outlook'
+  url: https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html
+- title: 'FX Leaders: Broadcom reports fourth-quarter revenue of $35.4 billion'
+  url: https://www.fxleaders.com/news/2026/12/09/broadcom-reports-fourth-quarter-revenue-of-35-4-billion-avgo-stock-jumps-after-earnings/
+- title: 'MarketBeat: Broadcom beats estimates by $0.08 EPS'
+  url: https://www.marketbeat.com/instant-alerts/earnings-broadcom-nasdaq-avgo-posts-quarterly-earnings-results-beats-estimates-by-008-eps-2026-12-09/
+- title: 'Vistap Global: S&P 500, Dow and Nasdaq close little changed, 9/12/2026'
+  url: https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/
+- title: 'AP via InsuranceNewsNet: Wall Street ends nearly where it began'
+  url: https://insurancenewsnet.com/oarticle/us-stocks-drift-as-the-countdown-ticks-toward-the-federal-reserves-announcement-on-interest-rates
+- title: 'Yahoo Finance: Stock market today, 9/12/2026'
+  url: https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html

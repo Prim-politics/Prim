@@ -1,0 +1,18 @@
+type: brief
+publish_at: '2026-12-10T06:00:00Z'
+edition: '2026-12-10'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 15
+read_minutes: 1
+sources:
+- title: 'Index.vn: VN-Index 9/12 đảo chiều tăng gần 30 điểm'
+  url: https://index.vn/tin-tuc/vn-index-9-12-dao-chieu-tang-gan-30-diem-co-phieu-chung-khoan-dong-loat-but-pha
+- title: 'Dân Việt: VN-Index lấy lại gần 30 điểm, khối ngoại mua ròng'
+  url: https://danviet.vn/vn-index-lay-lai-gan-30-diem-khoi-ngoai-mua-rong-d1481308.html
+- title: 'Vietbao: Tỷ giá USD hôm nay 9/12'
+  url: https://vietbao.vn/ty-gia-usd-hom-nay-912-gia-ban-usd-cao-nhat-la-26220-dongusd-618442.html
+- title: 'Vietbao: Tỷ giá USD hôm nay 10/12'
+  url: https://vietbao.vn/ty-gia-usd-hom-nay-1012-ty-gia-trung-tam-o-muc-25694-dongusd-618558.html

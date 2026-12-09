@@ -1,0 +1,15 @@
+type: brief
+publish_at: '2026-12-10T06:00:00Z'
+edition: '2026-12-10'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 13
+read_minutes: 1
+low_reliability:
+  vi: Tin này dựa trên bản tổng hợp của Just Security (dẫn AP và Politico); Prim chưa có số liệu thương vong của đợt tập kích.
+  en: This brief relies on a Just Security digest (citing AP and Politico); Prim has no casualty figures for the attack.
+sources:
+- title: 'Just Security: Early Edition, 9/12/2026'
+  url: https://www.justsecurity.org/177705/early-edition-december-9-2026/

@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-10T06:00:00Z'
+edition: '2026-12-10'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 6
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: rial 2,93 triệu/USD, 11/31 tỉnh có thể thiếu khí sưởi, tiêu thụ khí 557 triệu m³/ngày, xuất khẩu khí sang Iraq 2 triệu m³/ngày'
+  en: 'Data cards: rial at 2.93 million per dollar, 11 of 31 provinces short of heating gas, gas use 557 million m³ a day, exports to Iraq 2 million m³ a day'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: The National.'
+  en: 'Graphic: Prim. Data: The National.'
+low_reliability:
+  vi: Số tỉnh có thể thiếu khí sưởi và số liệu tiêu thụ khí chỉ có từ một nguồn (The National, dẫn quan chức Iran).
+  en: The number of provinces short of gas and the consumption figures come from a single source (The National, citing Iranian officials).
+sources:
+- title: 'The National: Iran declares nationwide holiday to save energy as winter heating is at risk'
+  url: https://thenationalnews.com/news/gulf/2026/12/09/iran-declares-nationwide-holiday-to-save-energy-as-winter-heating-is-at-risk
+- title: 'Axios: Bessent says “powerful sequencing” has Iran on the run'
+  url: https://www.axios.com/2026/12/09/bessent-iran-oil-blockade
+- title: 'PBS NewsHour: Bessent and Clayton announce new sanctions against illicit shipping facilitators'
+  url: https://www.pbs.org/newshour/economy/watch-bessent-and-clayton-announce-new-sanctions-against-illicit-shipping-facilitators-helping-iran
+- title: 'Just Security: Early Edition, 9/12/2026'
+  url: https://www.justsecurity.org/177705/early-edition-december-9-2026/
+- title: 'Insurance Journal (Bloomberg): Rising attacks outside Strait of Hormuz'
+  url: https://www.insurancejournal.com/news/international/2026/12/09/895103.htm

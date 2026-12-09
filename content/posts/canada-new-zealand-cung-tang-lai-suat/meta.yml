@@ -1,0 +1,18 @@
+type: brief
+publish_at: '2026-12-10T06:00:00Z'
+edition: '2026-12-10'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 12
+read_minutes: 1
+sources:
+- title: 'Bank of Canada: policy rate raised to 2¾%'
+  url: https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/
+- title: 'BNN Bloomberg: Bank of Canada raises key interest rate for second time in a row'
+  url: https://www.bnnbloomberg.ca/business/economics/2026/12/09/bank-of-canada-raises-key-interest-rate-for-second-time-in-a-row/
+- title: 'RBNZ: OCR increased by 25 basis points to 3%'
+  url: https://www.rbnz.govt.nz/news-and-events/news/2026/12/ocr-increased-by-25-basis-points-to-3-percent
+- title: 'interest.co.nz: Reserve Bank hikes OCR to 3.0% from 2.75%'
+  url: https://www.interest.co.nz/economy/141457/rbnz-delivers-pre-christmas-25-basis-point-hike-lifting-official-cash-rate-30

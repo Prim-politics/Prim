@@ -1,0 +1,33 @@
+type: article
+publish_at: '2026-12-10T06:00:00Z'
+edition: '2026-12-10'
+hold: false
+pick: true
+analysis: true
+category: market
+rank: 1
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: lãi suất Fed 4,00–4,25%, trung vị 4,6% cuối 2027, lạm phát lõi PCE 2027 dự báo 2,7%, lợi suất 10 năm 4,96%'
+  en: 'Data cards: Fed rate 4.00–4.25%, end-2027 median 4.6%, 2027 core PCE forecast 2.7%, 10-year yield 4.96%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Fed qua Yahoo Finance, Fortune, AP, Finwire.'
+  en: 'Graphic: Prim. Data: Fed via Yahoo Finance, Fortune, AP, Finwire.'
+sources:
+- title: 'Fox Business: December FOMC, Fed hikes interest rates amid stubborn inflation'
+  url: https://www.foxbusiness.com/economy/federal-reserve-interest-rate-decision-december-9-2026
+- title: 'Yahoo Finance: Fed raises rates by 25 basis points, live updates'
+  url: https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html
+- title: 'Fortune: Kevin Warsh didn''t get Trump''s email but the governors who did voted to hike'
+  url: https://fortune.com/2026/12/09/kevin-warsh-fed-reserve-chair-rate-hike-trump-email-natalie-harp
+- title: 'AP via InsuranceNewsNet: Wall Street swings sharply but ends nearly where it began'
+  url: https://insurancenewsnet.com/oarticle/us-stocks-drift-as-the-countdown-ticks-toward-the-federal-reserves-announcement-on-interest-rates
+- title: 'Finwire: Financial & Forex Market Recap, 9/12/2026'
+  url: https://finwire.io/news/forex-news/financial-forex-market-recap-dec-9-2026
+- title: 'Bank of Canada: policy rate raised to 2¾%'
+  url: https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/
+- title: 'interest.co.nz: Reserve Bank hikes OCR to 3.0%'
+  url: https://www.interest.co.nz/economy/141457/rbnz-delivers-pre-christmas-25-basis-point-hike-lifting-official-cash-rate-30
+- title: 'Morningstar (Dow Jones): Data week ahead, CPI forecasts'
+  url: https://www.morningstar.com/news/dow-jones/202612046105/consumer-price-index-seen-down-01-over-month-data-week-ahead

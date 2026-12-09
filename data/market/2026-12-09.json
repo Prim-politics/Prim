@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-09",
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.258,07",
+      "en": "7,258.07"
+     },
+     "change": {
+      "vi": "+0,01%",
+      "en": "+0.01%"
+     },
+     "note": {
+      "vi": "+0,99 điểm; có lúc −1,4% sau quyết định của Fed",
+      "en": "+0.99 points; down as much as 1.4% after the Fed"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "24.063,38",
+      "en": "24,063.38"
+     },
+     "change": {
+      "vi": "+0,16%",
+      "en": "+0.16%"
+     },
+     "note": {
+      "vi": "+37,28 điểm; Micron +11,1%, Nvidia +2,3%",
+      "en": "+37.28 points; Micron +11.1%, Nvidia +2.3%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "50.735,17",
+      "en": "50,735.17"
+     },
+     "change": {
+      "vi": "−0,01%",
+      "en": "−0.01%"
+     },
+     "note": {
+      "vi": "−3,63 điểm; Russell 2000 +0,68%",
+      "en": "−3.63 points; Russell 2000 +0.68%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "59.354,99",
+      "en": "59,354.99"
+     },
+     "change": {
+      "vi": "−1,10%",
+      "en": "−1.10%"
+     },
+     "note": {
+      "vi": "Cổ phiếu công nghệ kéo giảm; Topix −0,57%",
+      "en": "Tech stocks led losses; Topix −0.57%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "22.443,29",
+      "en": "22,443.29"
+     },
+     "change": {
+      "vi": "−0,49%",
+      "en": "−0.49%"
+     },
+     "note": {
+      "vi": "Theo The Edge; lệch nhẹ với mức 8/12 trong bảng trước",
+      "en": "Per The Edge; slightly inconsistent with the 8 Dec level in the previous table"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.635,07",
+      "en": "3,635.07"
+     },
+     "change": {
+      "vi": "−0,12%",
+      "en": "−0.12%"
+     },
+     "note": {
+      "vi": "Shenzhen −0,94%; một nguồn",
+      "en": "Shenzhen −0.94%; single source"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "≈656,02",
+      "en": "≈656.02"
+     },
+     "change": {
+      "vi": "≈+0,4%",
+      "en": "≈+0.4%"
+     },
+     "note": {
+      "vi": "Quốc phòng, ngân hàng tăng; Melrose +23%; mức điểm theo một nguồn",
+      "en": "Defence and banks up; Melrose +23%; level from a single source"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, tháng 2)",
+      "en": "Brent crude (ICE, Feb)"
+     },
+     "value": {
+      "vi": "89,70",
+      "en": "89.70"
+     },
+     "change": {
+      "vi": "−1,2%",
+      "en": "−1.2%"
+     },
+     "note": {
+      "vi": "−1,05 USD; tồn kho diesel Mỹ tăng mạnh",
+      "en": "−$1.05; big US diesel build"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX, tháng 1)",
+      "en": "WTI crude (NYMEX, Jan)"
+     },
+     "value": {
+      "vi": "82,01",
+      "en": "82.01"
+     },
+     "change": {
+      "vi": "−0,3%",
+      "en": "−0.3%"
+     },
+     "note": {
+      "vi": "SPR Mỹ thấp nhất từ 1982",
+      "en": "US SPR at lowest since 1982"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng (USD/oz)",
+      "en": "Gold (USD/oz)"
+     },
+     "value": {
+      "vi": "≈3.843–3.865",
+      "en": "≈3,843–3,865"
+     },
+     "change": {
+      "vi": "≈+1,8–2,3%",
+      "en": "≈+1.8–2.3%"
+     },
+     "note": {
+      "vi": "Các nguồn lệch nhau; tăng mạnh cuối phiên",
+      "en": "Sources differ; late-session surge"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "≈161,1",
+      "en": "≈161.1"
+     },
+     "change": {
+      "vi": "≈+0,2%",
+      "en": "≈+0.2%"
+     },
+     "note": {
+      "vi": "Nhật nói đang theo dõi sát tỷ giá cùng Mỹ",
+      "en": "Japan says it is watching FX closely with the US"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "≈1,0893",
+      "en": "≈1.0893"
+     },
+     "change": {
+      "vi": "≈+0,3%",
+      "en": "≈+0.3%"
+     },
+     "note": {
+      "vi": "DXY ≈104,6 (−0,14%), trả hết mức tăng sau Fed",
+      "en": "DXY ≈104.6 (−0.14%), gave back post-Fed spike"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.689",
+      "en": "25,689"
+     },
+     "change": {
+      "vi": "−6 đồng",
+      "en": "−6 dong"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN 9/12; ngày 10/12: 25.694 (một nguồn)",
+      "en": "SBV central rate 9 Dec; 10 Dec: 25,694 (single source)"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "vi": "Giá đóng cửa thứ Tư 9/12 (giờ New York). Lợi suất Mỹ 10 năm khoảng 4,96%; VIX khoảng 20,6 (một nguồn); Bitcoin khoảng 50.000 USD. VN-Index 1.671,98 (+1,77%), khối ngoại mua ròng khoảng 407 tỷ đồng trên HOSE. Nguồn: AP, Vistap Global, Rigzone, The Edge, Finwire, Yahoo Finance, Index.vn, Vietbao.",
+  "en": "Wednesday 9 Dec closes (New York time). US 10-year yield about 4.96%; VIX about 20.6 (single source); bitcoin about $50,000. VN-Index 1,671.98 (+1.77%), foreign net buying about VND 407 billion on HOSE. Sources: AP, Vistap Global, Rigzone, The Edge, Finwire, Yahoo Finance, Index.vn, Vietbao."
+ }
+}

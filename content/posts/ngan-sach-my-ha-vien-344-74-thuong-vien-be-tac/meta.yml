@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-10T06:00:00Z'
+edition: '2026-12-10'
+hold: false
+pick: true
+analysis: true
+category: geo
+rank: 2
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Dòng thời gian: Hạ viện thông qua 344–74 ngày 9/12, hạn chót 11/12, dự luật tạm thời đến 19/3/2027'
+  en: 'Timeline: House passes 344–74 on 9 Dec, deadline 11 Dec, stopgap to 19 Mar 2027'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Yahoo News, The Hill, Al Jazeera.'
+  en: 'Graphic: Prim. Data: Yahoo News, The Hill, Al Jazeera.'
+low_reliability:
+  vi: Một trang tin (Political.org) viết phe Dân chủ đã bác cuộc bỏ phiếu thủ tục ở Thượng viện, trong khi The Hill và Yahoo News nói cuộc bỏ phiếu bị hoãn. Prim dùng thông tin “bị hoãn”.
+  en: One site (Political.org) reported that Democrats defeated the Senate procedural vote, while The Hill and Yahoo News said it was delayed. Prim uses “delayed”.
+sources:
+- title: 'Yahoo News: House passes stopgap to prevent shutdown, fund government through March 19'
+  url: https://www.yahoo.com/news/politics/articles/house-passes-stopgap-prevent-shutdown-184012082.html
+- title: 'Yahoo News: Government shutdown live updates'
+  url: https://www.yahoo.com/news/politics/live/government-shutdown-live-updates-congress-struggles-to-reach-a-deal-with-2-days-left-before-funding-lapses-170327490.html
+- title: 'The Hill (via Yahoo): Thune delays vote on shutdown motion after Democrats object'
+  url: https://www.yahoo.com/news/politics/articles/thune-delays-vote-shutdown-motion-180442521.html
+- title: 'Al Jazeera: US House passes stopgap funding bill as government shutdown looms'
+  url: https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms
+- title: 'Washington Times: Senate to test appetite for year-end megabill'
+  url: https://www.washingtontimes.com/news/2026/dec/9/senate-test-appetite-year-end-megabill-shutdown-deadline-looms/
+- title: 'Political.org: Senate Democrats block shell bill'
+  url: https://political.org/2026/12/09/senate-democrats-block-shell-bill-meant-to-carry-year-end-funding-deal-as-shutdown-deadline-nears/

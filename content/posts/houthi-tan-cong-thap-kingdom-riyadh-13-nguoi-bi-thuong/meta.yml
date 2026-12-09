@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-10T06:00:00Z'
+edition: '2026-12-10'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 11
+read_minutes: 1
+sources:
+- title: 'Al Jazeera: Houthi missile attack on Riyadh''s Kingdom Tower injures 13'
+  url: https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site
+- title: 'CBC: Iran-backed Houthi rebels strike landmark skyscraper in Saudi capital'
+  url: https://www.cbc.ca/news/world/houthi-attack-kingdom-tower-saudi-ariabia-9.7453773
+- title: 'NBC News: Houthis strike iconic skyscraper in Saudi capital, injuring 13'
+  url: https://www.nbcnews.com/world/saudi-arabia/missile-hits-central-riyadh-houthis-threaten-attack-tower-reuters-witn-rcna613613
