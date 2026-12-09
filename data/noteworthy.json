@@ -1,13 +1,5 @@
 [
   {
-    "slug": "dau-bat-tang-gan-5-phan-tram",
-    "added": "2026-12-02"
-  },
-  {
-    "slug": "jensen-huang-phien-kin-ha-vien",
-    "added": "2026-12-02"
-  },
-  {
     "slug": "huang-thua-nhan-chip-bi-chuyen-sang-trung-quoc",
     "added": "2026-12-03"
   },
@@ -54,5 +46,13 @@
   {
     "slug": "tesla-spacex-do-vo-nasdaq-giam",
     "added": "2026-12-08"
+  },
+  {
+    "slug": "ba-ngay-truoc-han-dong-cua-chinh-phu-my-du-luat-19-3",
+    "added": "2026-12-09"
+  },
+  {
+    "slug": "fed-hom-nay-tang-lai-suat-dot-plot-2027",
+    "added": "2026-12-09"
   }
 ]
