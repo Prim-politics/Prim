@@ -1,0 +1,29 @@
+type: article
+publish_at: '2026-12-11T06:00:00Z'
+edition: '2026-12-11'
+hold: false
+pick: true
+analysis: true
+category: tech
+rank: 2
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: Anthropic cam kết 45 tỷ USD, cần ít nhất 30 tỷ USD để hoàn thành, nợ 5,5 tỷ USD, dự kiến chốt vốn quý 1/2027'
+  en: 'Data cards: Anthropic committed $45bn, at least $30bn needed to finish, $5.5bn of debt, financing targeted for Q1 2027'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: TechCrunch, The Next Web (Bloomberg).'
+  en: 'Graphic: Prim. Data: TechCrunch, The Next Web (Bloomberg).'
+sources:
+- title: 'TechCrunch: Nscale''s Anthropic data center on hold'
+  url: https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/
+- title: 'The Next Web: Nscale pauses work on Anthropic''s data centre and drops its Anyscale deal'
+  url: https://thenextweb.com/news/nscale-monarch-campus-pause-anthropic-anyscale-deal-ends
+- title: 'Yahoo Finance: Nscale to temporarily pause construction of Anthropic data centre'
+  url: https://finance.yahoo.com/technology/ai/articles/nscale-temporarily-pause-construction-anthropic-030017825.html
+- title: 'Bloomberg via Swissinfo: Asian stocks to slide on AI jitters, dollar jumps'
+  url: https://www.swissinfo.ch/eng/asian-stocks-to-slide-on-ai-jitters,-dollar-jumps:-markets-wrap/92524393
+- title: 'Vistap Global: Stock market today, 10/12/2026'
+  url: https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/
+- title: 'Motley Fool: Nvidia slides on possible fines and export-control risks in late 10-Q'
+  url: https://fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-nvidia-slides-on-possible-fines-and-export-control-risks-in-late-10-q

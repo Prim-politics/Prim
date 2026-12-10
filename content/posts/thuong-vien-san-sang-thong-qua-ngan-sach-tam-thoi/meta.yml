@@ -1,0 +1,26 @@
+type: article
+publish_at: '2026-12-11T06:00:00Z'
+edition: '2026-12-11'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 5
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Dòng thời gian: 9/12 Hạ viện thông qua 344–74; Thượng viện 45–50 bác gói lớn; 11/12 hạn chót nửa đêm; 3/1/2027 Quốc hội mới; 19/3/2027 hết hạn ngân sách tạm thời'
+  en: 'Timeline: 9 Dec House passes 344–74; Senate 45–50 blocks big package; 11 Dec midnight deadline; 3 Jan 2027 new Congress; 19 Mar 2027 stopgap expires'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AP, Roll Call, Washington Post.'
+  en: 'Graphic: Prim. Data: AP, Roll Call, Washington Post.'
+low_reliability:
+  vi: 'Thời điểm bỏ phiếu cuối ở Thượng viện chưa chắc chắn: AP nói thứ Sáu, Roll Call nói có thể lùi sang cuối tuần nếu không có đồng thuận nhất trí.'
+  en: 'Timing of the final Senate vote is uncertain: AP says Friday, Roll Call says it could slip into the weekend without unanimous consent.'
+sources:
+- title: 'AP via WSLS: Senate poised to pass bill to avoid shutdown before midnight Friday'
+  url: https://www.wsls.com/news/politics/2026/12/10/senate-poised-to-pass-bill-to-avoid-shutdown-before-midnight-friday-deadline/
+- title: 'Roll Call: Shutdown risk ebbs as Senate turns to House-passed funding bill'
+  url: https://www.rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill
+- title: 'Washington Post: Senate will take up House bill to fund government'
+  url: https://www.washingtonpost.com/business/2026/12/10/senate-moves-avoid-government-shutdown/

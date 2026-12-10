@@ -1,0 +1,29 @@
+type: article
+publish_at: '2026-12-11T06:00:00Z'
+edition: '2026-12-11'
+hold: false
+pick: false
+analysis: true
+category: market
+rank: 3
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: CPI tháng 11 −0,1% so với tháng trước, 3,7% so với cùng kỳ, lõi 2,9%, xăng −8,6%'
+  en: 'Data cards: November CPI −0.1% on the month, 3.7% on the year, core 2.9%, gasoline −8.6%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: BLS qua Axios, Newsquawk, Stock Titan.'
+  en: 'Graphic: Prim. Data: BLS via Axios, Newsquawk, Stock Titan.'
+sources:
+- title: 'Axios: US inflation cools as gasoline prices drop'
+  url: https://www.axios.com/2026/12/10/cpi-inflation-november-fed
+- title: 'CNBC: US consumer prices dip in November, but annual rate still 3.7%'
+  url: https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html
+- title: 'StockNow (Newsquawk): European market wrap, 10/12/2026'
+  url: https://stocknow.ai/en/breaking-news/sh6sb8bgoyrpc6fmf670rphu/newsquawk-european-market-wrap-10th-december-2026
+- title: 'Stock Titan: Stock market today live, 10/12/2026'
+  url: https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026
+- title: 'Vistap Global: Stock market today, 10/12/2026'
+  url: https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/
+- title: 'Bloomberg via Swissinfo: Asian stocks to slide on AI jitters, dollar jumps'
+  url: https://www.swissinfo.ch/eng/asian-stocks-to-slide-on-ai-jitters,-dollar-jumps:-markets-wrap/92524393

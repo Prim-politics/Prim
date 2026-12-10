@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-11T06:00:00Z'
+edition: '2026-12-11'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 6
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: Brent khoảng 90,2 USD, WTI 81,40 USD, xăng Mỹ 3,46 USD/gallon, diesel 5,41 USD/gallon'
+  en: 'Data cards: Brent about $90.2, WTI $81.40, US gasoline $3.46 a gallon, diesel $5.41 a gallon'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Vistap Global, ABC News, AAA.'
+  en: 'Graphic: Prim. Data: Vistap Global, ABC News, AAA.'
+low_reliability:
+  vi: Prim chưa tìm được giá chốt chính thức của Brent ngày 10/12; mức ≈90,2 USD là giá giao dịch sau phiên do ABC News (Úc) đưa. Giá WTI 81,40 USD chỉ có từ một nguồn.
+  en: Prim could not find an official Brent settlement for 10 December; ≈$90.2 is a post-session trading price reported by ABC News (Australia). The WTI price of $81.40 comes from a single source.
+sources:
+- title: 'Vistap Global: Stock market today, 10/12/2026'
+  url: https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/
+- title: 'ABC News (Australia): Markets live, 11/12/2026'
+  url: https://abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372
+- title: 'StockNow (Newsquawk): European market wrap, 10/12/2026'
+  url: https://stocknow.ai/en/breaking-news/sh6sb8bgoyrpc6fmf670rphu/newsquawk-european-market-wrap-10th-december-2026
+- title: 'BOE Report (Reuters): Oil little changed, growth in supply exerts downward pressure'
+  url: https://boereport.com/2026/12/10/oil-little-changed-growth-in-supply-exerts-downward-pressure/
+- title: 'AAA: Gas prices'
+  url: https://gasprices.aaa.com/
+- title: 'Axios: US inflation cools as gasoline prices drop'
+  url: https://www.axios.com/2026/12/10/cpi-inflation-november-fed

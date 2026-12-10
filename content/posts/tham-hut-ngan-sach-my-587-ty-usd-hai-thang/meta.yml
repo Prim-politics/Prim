@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-11T06:00:00Z'
+edition: '2026-12-11'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 13
+read_minutes: 1
+low_reliability:
+  vi: Số liệu Bộ Tài chính (587 tỷ USD) và các cấu phần lấy từ một nguồn thứ cấp (Vistap Global); CBO ước tính trước đó là 588 tỷ USD.
+  en: The Treasury figure ($587bn) and its components come from a secondary source (Vistap Global); CBO's earlier estimate was $588bn.
+sources:
+- title: 'Vistap Global: Stock market today, 10/12/2026'
+  url: https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/
+- title: 'CRFB: CBO estimates $588 billion deficit for first two months of FY2027'
+  url: https://www.crfb.org/press-releases/cbo-estimates-588-billion-deficit-first-two-months-fy-2027

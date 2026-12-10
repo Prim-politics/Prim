@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-11T06:00:00Z'
+edition: '2026-12-11'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 15
+read_minutes: 1
+sources:
+- title: 'Báo Tin tức: VN-Index đảo chiều cuối phiên 10/12'
+  url: https://baotintuc.vn/vn-index-dao-chieu-cuoi-phien-co-phieu-cong-nghe-va-thep-khoi-sac-post1410004.html
+- title: 'MoneyF: VN-Index đảo chiều phút chót, VIC và FPT góp sức'
+  url: https://moneyf.vn/vn-index-dao-chieu-phut-chot-vic-va-fpt-gop-suc-gi-m1ez8hu0
+- title: 'Thanh Niên: Giá USD hôm nay 10/12/2026'
+  url: https://thanhnien.vn/gia-usd-hom-nay-10122026-ngan-hang-tang-nhe-sau-chuoi-giam-manh-185261210083603666.htm

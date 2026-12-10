@@ -1,0 +1,18 @@
+type: brief
+publish_at: '2026-12-11T06:00:00Z'
+edition: '2026-12-11'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 14
+read_minutes: 1
+sources:
+- title: 'Vistap Global: Stock market today, 10/12/2026'
+  url: https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/
+- title: 'ABC News (Australia): Markets live, 11/12/2026'
+  url: https://abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372
+- title: 'Bloomberg via Swissinfo: Asian stocks to slide on AI jitters, dollar jumps'
+  url: https://www.swissinfo.ch/eng/asian-stocks-to-slide-on-ai-jitters,-dollar-jumps:-markets-wrap/92524393
+- title: 'StockNow (Newsquawk): European market wrap, 10/12/2026'
+  url: https://stocknow.ai/en/breaking-news/sh6sb8bgoyrpc6fmf670rphu/newsquawk-european-market-wrap-10th-december-2026

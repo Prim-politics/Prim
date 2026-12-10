@@ -1,0 +1,34 @@
+type: article
+publish_at: '2026-12-11T06:00:00Z'
+edition: '2026-12-11'
+hold: false
+pick: true
+analysis: true
+category: market
+rank: 1
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ thanh: Dow −3,13%, Nasdaq −3,03%, Russell 2000 −2,99%, S&P 500 −2,91%, Stoxx 600 −1,25% ngày 10/12'
+  en: 'Bar chart: Dow −3.13%, Nasdaq −3.03%, Russell 2000 −2.99%, S&P 500 −2.91%, Stoxx 600 −1.25% on 10 Dec'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AP, Vistap Global, Trading Economics.'
+  en: 'Graphic: Prim. Data: AP, Vistap Global, Trading Economics.'
+low_reliability:
+  vi: Mức đóng cửa Stoxx 600 (≈647,8) chỉ có từ một nguồn; một nguồn Úc đưa mức giảm của Phố Wall thấp hơn (−2,6% đến −2,8%) do lấy số trước giờ đóng cửa. Prim dùng số của AP.
+  en: The Stoxx 600 close (≈647.8) comes from a single source; an Australian outlet quoted smaller Wall Street losses (−2.6% to −2.8%), apparently taken before the close. Prim uses AP's figures.
+sources:
+- title: 'AP via Yahoo Finance: How major US stock indexes fared Thursday 12/10/2026'
+  url: https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214633896.html
+- title: 'Vistap Global: Stock market today, 10/12/2026'
+  url: https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/
+- title: 'Bloomberg via Swissinfo: Asian stocks to slide on AI jitters, dollar jumps'
+  url: https://www.swissinfo.ch/eng/asian-stocks-to-slide-on-ai-jitters,-dollar-jumps:-markets-wrap/92524393
+- title: 'Stock Titan: Stock market today live, 10/12/2026'
+  url: https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026
+- title: 'ABC News (Australia): Markets live, 11/12/2026'
+  url: https://abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372
+- title: 'Trading Economics: Euro area stock market'
+  url: https://tradingeconomics.com/euro-area/stock-market
+- title: 'StockNow (Newsquawk): European market wrap, 10/12/2026'
+  url: https://stocknow.ai/en/breaking-news/sh6sb8bgoyrpc6fmf670rphu/newsquawk-european-market-wrap-10th-december-2026

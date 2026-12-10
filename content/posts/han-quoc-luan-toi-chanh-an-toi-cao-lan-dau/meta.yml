@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-11T06:00:00Z'
+edition: '2026-12-11'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 12
+read_minutes: 1
+sources:
+- title: 'Korea Times: Supreme Court chief impeached'
+  url: https://www.koreatimes.co.kr/southkorea/politics/20261210/supreme-court-chief-impeached
+- title: 'Seoul Economic Daily: First chief justice impeachment in Korean history'
+  url: https://en.sedaily.com/politics/2026/12/10/first-chief-justice-impeachment-in-korean-history-suspends

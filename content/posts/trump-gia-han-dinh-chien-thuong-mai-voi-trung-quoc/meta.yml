@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-11T06:00:00Z'
+edition: '2026-12-11'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 11
+read_minutes: 1
+sources:
+- title: 'Al Jazeera: Trump says US will extend trade truce with China'
+  url: https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china
+- title: 'Washington Times (AP): Trump says US and China will extend a trade truce set to expire 10 Jan'
+  url: https://www.washingtontimes.com/news/2026/dec/10/donald-trump-says-us-china-extend-trade-truce-set-expire-jan-10/
+- title: 'StockNow (Newsquawk): European market wrap, 10/12/2026'
+  url: https://stocknow.ai/en/breaking-news/sh6sb8bgoyrpc6fmf670rphu/newsquawk-european-market-wrap-10th-december-2026

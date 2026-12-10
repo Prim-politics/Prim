@@ -1,0 +1,19 @@
+type: brief
+publish_at: '2026-12-11T06:00:00Z'
+edition: '2026-12-11'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 16
+read_minutes: 1
+low_reliability:
+  vi: Các nguồn đưa mức giảm cổ phiếu Adobe khác nhau (từ khoảng −2% đến −7%) tùy thời điểm; số liệu dự báo lấy từ một nguồn tổng hợp.
+  en: Sources report different drops in Adobe shares (from about −2% to −7%) depending on timing; the guidance figures come from a single aggregator.
+sources:
+- title: 'StockAnalysis: Adobe falls after hours as its fiscal 2027 forecast misses'
+  url: https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/
+- title: 'Stock Titan: Stock market today live, 10/12/2026'
+  url: https://www.stocktitan.net/articles/stock-market-today-live-december-10-2026
+- title: 'Bloomberg via Swissinfo: Asian stocks to slide on AI jitters, dollar jumps'
+  url: https://www.swissinfo.ch/eng/asian-stocks-to-slide-on-ai-jitters,-dollar-jumps:-markets-wrap/92524393
