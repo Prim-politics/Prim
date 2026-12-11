@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-12T06:00:00Z'
+edition: '2026-12-12'
+hold: false
+pick: true
+analysis: true
+category: geo
+rank: 2
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: phiếu tín nhiệm 58–50, khối Netanyahu 53 ghế và khối đối lập 48 ghế, các đảng Ả Rập 19 ghế, Netanyahu tại vị 19 năm'
+  en: 'Data cards: 58–50 confidence vote, Netanyahu bloc 53 seats and opposition 48, Arab-led parties 19 seats, Netanyahu 19 years in office'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Times of Israel, Al Jazeera.'
+  en: 'Graphic: Prim. Data: Times of Israel, Al Jazeera.'
+low_reliability:
+  vi: Chi tiết ông Trump mời ông Eisenkot tới Nhà Trắng lấy từ một bản tổng hợp tin (dẫn BBC), Prim chưa đọc được bài gốc.
+  en: The detail that Trump invited Eisenkot to the White House comes from a news roundup (citing the BBC); Prim has not seen the original.
+sources:
+- title: 'Times of Israel: Gadi Eisenkot voted in as Israel''s 15th prime minister'
+  url: https://www.timesofisrael.com/liveblog_entry/gadi-eisenkot-voted-in-as-israels-15th-prime-minister-ousting-benjamin-netanyahu/
+- title: 'Al Jazeera: Gadi Eisenkot becomes Israel''s new prime minister, replacing Netanyahu'
+  url: https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm
+- title: 'CBC: Netanyahu ousted from power by Gadi Eisenkot'
+  url: https://www.cbc.ca/news/world/israel-confidence-vote-netanyahu-eisenkot-9.7454683
+- title: 'Bloomberg: Israel''s Eisenkot unseats Netanyahu after hard-fought vote'
+  url: https://www.bloomberg.com/news/articles/2026-12-10/israel-s-eisenkot-unseats-netanyahu-after-hard-fought-vote
+- title: 'World in Summary: World news, 11/12/2026 (BBC, NYT)'
+  url: https://www.worldinsummary.com/editions/2026-12-11/

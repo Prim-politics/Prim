@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-12T06:00:00Z'
+edition: '2026-12-12'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 13
+read_minutes: 1
+low_reliability:
+  vi: Tin dựa trên bài NYT có tường phí, Prim chỉ thấy qua hai bản tổng hợp tin.
+  en: Based on a paywalled NYT article that Prim saw only via two news roundups.
+sources:
+- title: 'Just Security: Early Edition, 11/12/2026 (NYT)'
+  url: https://www.justsecurity.org/178219/early-edition-december-11-2026/
+- title: 'World in Summary: World news, 11/12/2026 (NYT)'
+  url: https://www.worldinsummary.com/editions/2026-12-11/

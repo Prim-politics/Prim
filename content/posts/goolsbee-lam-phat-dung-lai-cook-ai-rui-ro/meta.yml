@@ -1,0 +1,19 @@
+type: brief
+publish_at: '2026-12-12T06:00:00Z'
+edition: '2026-12-12'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 15
+read_minutes: 1
+low_reliability:
+  vi: Phát biểu của ông Waller về "hai đến ba lần" chỉ thấy ở một nguồn (Yahoo Finance).
+  en: Waller's "two or three" remark comes from a single source (Yahoo Finance).
+sources:
+- title: 'Stock Titan: Stock market today live, 11/12/2026'
+  url: https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026
+- title: 'Yahoo Finance: Stock market today, 11/12/2026'
+  url: https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html
+- title: 'Fortune: Fed unanimously hikes rates, signals two more next year'
+  url: https://fortune.com/2026/12/09/fed-unanimously-hikes-rates-signals-two-more-next-year-defying-trump/

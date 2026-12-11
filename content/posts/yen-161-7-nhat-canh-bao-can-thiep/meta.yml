@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-12T06:00:00Z'
+edition: '2026-12-12'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 11
+read_minutes: 1
+low_reliability:
+  vi: Mức đóng cửa chính xác của USD/JPY và EUR/USD ngày 11/12 chưa có; số liệu là giá trong phiên.
+  en: Exact 11 Dec closes for USD/JPY and EUR/USD were not available; figures are intraday.
+sources:
+- title: 'FXStreet: US dollar stabilizes near 21-month high'
+  url: https://www.fxstreet.com/news/forex-today-us-dollar-stabilizes-near-21-month-high-markets-await-comments-from-fed-officials-202612110723
+- title: 'AP via WSLS: Asian shares sink after inflation report'
+  url: https://www.wsls.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/

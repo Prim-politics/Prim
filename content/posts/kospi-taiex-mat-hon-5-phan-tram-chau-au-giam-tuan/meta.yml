@@ -1,0 +1,34 @@
+type: article
+publish_at: '2026-12-12T06:00:00Z'
+edition: '2026-12-12'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 6
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ cột: phiên 11/12 Kospi −5,36%, Taiex −5,31%, Nikkei −3,76%, ASX −2,4%, DAX −1,31%, Hang Seng −0,88%, Stoxx 600 −0,74%, Shanghai −0,65%'
+  en: 'Bar chart: on 11 Dec Kospi −5.36%, Taiex −5.31%, Nikkei −3.76%, ASX −2.4%, DAX −1.31%, Hang Seng −0.88%, Stoxx 600 −0.74%, Shanghai −0.65%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: MLQ, Euronews, Ad-hoc News, The Library.'
+  en: 'Graphic: Prim. Data: MLQ, Euronews, Ad-hoc News, The Library.'
+low_reliability:
+  vi: Mức đóng cửa của Nikkei, Kospi, Taiex và các chỉ số châu Âu chủ yếu lấy từ một nguồn tổng hợp (MLQ); mức % khớp với Euronews và AP trong phiên.
+  en: Closing levels for the Nikkei, Kospi, Taiex and European indices come mainly from one aggregator (MLQ); the percentages match intraday reports from Euronews and AP.
+sources:
+- title: 'MLQ: Kospi sinks nearly 4% and Nikkei 2.7% as Wall Street''s rout hits Asia'
+  url: https://mlq.ai/news/kospi-sinks-nearly-4-and-nikkei-27-as-wall-streets-rout-hits-asia/
+- title: 'Euronews: Further sell-off in tech stocks as anxiety grows over the future of AI'
+  url: https://www.euronews.com/2026/12/11/further-sell-off-in-tech-stocks-as-anxiety-grows-over-the-future-of-ai
+- title: 'AP via WSLS: Asian shares sink after inflation report sends US stocks tumbling'
+  url: https://www.wsls.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/
+- title: 'Ad-hoc News: Hang Seng closes 0.88% lower at 22,227.41'
+  url: https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-88-prozent-lower-at-22-227-41-on-friday/70666466
+- title: 'The Library: Shanghai closes 0.65% lower at 3,629.10'
+  url: https://thelibraryestate.com/china-shanghai-markets-closing-report-shanghai-closes-0-65-lower-at-3629-10-as-chip-names-lead-the-fall-and-home-appliances-rise-dec-11-2026/
+- title: 'MLQ: European stocks fall 0.7% and post a 2% weekly loss'
+  url: https://mlq.ai/news/european-stocks-fall-07-and-post-a-2-weekly-loss-as-bp-and-shell-sink/
+- title: 'Euronext: European shares hit two-week low as energy and banks lead selloff'
+  url: https://live.euronext.com/en/financial-news/european-shares-hit-two-week-low-energy-and-banks-lead-selloff

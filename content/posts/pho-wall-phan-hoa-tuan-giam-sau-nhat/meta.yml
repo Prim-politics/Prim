@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-12T06:00:00Z'
+edition: '2026-12-12'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 3
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ cột: cả tuần Russell 2000 −4,6%, Dow −3,5%, S&P 500 −3,2%, Nasdaq −2,5%, SOX −2,1%'
+  en: 'Bar chart: for the week Russell 2000 −4.6%, Dow −3.5%, S&P 500 −3.2%, Nasdaq −2.5%, SOX −2.1%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: The Company Chronicle, Yahoo Finance.'
+  en: 'Graphic: Prim. Data: The Company Chronicle, Yahoo Finance.'
+low_reliability:
+  vi: Mức giảm cả tuần của Dow được các nguồn đưa khác nhau (khoảng −3% đến −3,5%). Thông tin 8/10 ngân hàng lớn nhất Mỹ vào thị trường giá xuống chỉ có từ một nguồn.
+  en: Sources differ on the Dow's weekly loss (about −3% to −3.5%). The claim that 8 of the 10 largest US banks are in bear markets comes from a single source.
+sources:
+- title: 'The Company Chronicle: Stocks close mixed, chips jump 4.2%'
+  url: https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026
+- title: 'Yahoo Finance: Dow, S&P 500, Nasdaq post weekly losses after volatile sell-off'
+  url: https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html
+- title: 'Vistap Global: Weekly market summary, 11/12/2026'
+  url: https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/
+- title: 'Motley Fool: Stock market today, 11/12/2026'
+  url: https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/
+- title: 'Stock Titan: Stock market today live, 11/12/2026'
+  url: https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026

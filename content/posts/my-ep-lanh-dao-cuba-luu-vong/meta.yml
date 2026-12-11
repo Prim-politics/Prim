@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-12T06:00:00Z'
+edition: '2026-12-12'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 14
+read_minutes: 1
+low_reliability:
+  vi: Tin chỉ dựa trên một bài NYT có tường phí, qua bản tổng hợp tin; chưa có xác nhận độc lập.
+  en: Rests on a single paywalled NYT report, seen via roundups, with no independent confirmation.
+sources:
+- title: 'World in Summary: World news, 11/12/2026 (NYT)'
+  url: https://www.worldinsummary.com/editions/2026-12-11/
+- title: 'Just Security: Early Edition, 11/12/2026'
+  url: https://www.justsecurity.org/178219/early-edition-december-11-2026/

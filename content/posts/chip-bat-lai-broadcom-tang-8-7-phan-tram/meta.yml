@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-12T06:00:00Z'
+edition: '2026-12-12'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 5
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ cột: phiên 11/12 Broadcom +8,7%, Micron +6,6%, Meta khoảng +5%, Anthropic +4,7%, SOX +4,2%, Nvidia +1,6%, Alphabet −1,2%, Dell −8,9%'
+  en: 'Bar chart: on 11 Dec Broadcom +8.7%, Micron +6.6%, Meta about +5%, Anthropic +4.7%, SOX +4.2%, Nvidia +1.6%, Alphabet −1.2%, Dell −8.9%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Company Chronicle, Motley Fool, Vistap Global.'
+  en: 'Graphic: Prim. Data: Company Chronicle, Motley Fool, Vistap Global.'
+low_reliability:
+  vi: Mức tăng của Meta, mức giảm của Dell, tin trợ lý Muse đứng đầu App Store ở EU và tin 18 dự án trung tâm dữ liệu ở Texas bị lùi lịch mỗi tin chỉ có từ một nguồn.
+  en: Meta's gain, Dell's drop, the Muse app ranking in the EU and the delay of 18 Texas data-centre projects each come from a single source.
+sources:
+- title: 'Motley Fool: Broadcom jumps nearly 9% as Nasdaq bounces, but Dow slips'
+  url: https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/
+- title: 'The Company Chronicle: Chips jump 4.2% and the Nasdaq gains 1.1%'
+  url: https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026
+- title: 'Vistap Global: Weekly market summary, 11/12/2026'
+  url: https://vistapglobal.com/weekly-market-summary-wall-street-ends-a-turbulent-week-as-the-feds-rate-hike-ai-funding-worries-and-an-oil-plunge-dominate-friday-december-11-2026-aglt-amzn-ant-eprx-gme-googl-meta/
+- title: 'Yahoo Finance: Stock market today, 11/12/2026'
+  url: https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html
+- title: 'Finviz: Anthropic shares rise as Nasdaq-100 inclusion is scheduled for December 21'
+  url: https://finviz.com/news/430113/anthropic-shares-rise-as-nasdaq-100-inclusion-is-scheduled-for-december-21-under-fast-entry-rule
+- title: 'Stock Titan: Stock market today live, 11/12/2026'
+  url: https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026

@@ -1,0 +1,34 @@
+type: article
+publish_at: '2026-12-12T06:00:00Z'
+edition: '2026-12-12'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 4
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: Hạ viện 213–208, 4 nghị sĩ Cộng hòa bỏ phiếu thuận, Thượng viện 85–14, hạn cấp vốn mới 19/3/2027'
+  en: 'Data cards: House 213–208, 4 Republicans voted yes, Senate 85–14, new funding deadline 19 March 2027'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: CBS News, Axios, Heritage Review.'
+  en: 'Graphic: Prim. Data: CBS News, Axios, Heritage Review.'
+low_reliability:
+  vi: Đến lúc Prim biên soạn, chưa tìm thấy nguồn xác nhận kết quả bỏ phiếu cuối ở Thượng viện và chữ ký của Tổng thống; chỉ có tin ông Rick Scott rút phản đối (The Hill).
+  en: At the time of writing, Prim had found no source confirming the Senate's final vote or the president's signature; only that Sen. Rick Scott lifted his objection (The Hill).
+sources:
+- title: 'CBS News: Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump'
+  url: https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/
+- title: 'The Hill: House passes fourth war powers resolution to limit Iran military action'
+  url: https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/
+- title: 'Axios: Senate clears key hurdle to avert government shutdown'
+  url: https://www.axios.com/2026/12/11/government-shutdown-senate-congress-midnight-deadline
+- title: 'Heritage Review: Senate clears stopgap funding bill'
+  url: https://heritagereview.com/senate-clears-stopgap-funding-bill-nearly-dodging-a-holiday-shutdown
+- title: 'Yahoo News: Rick Scott insistence on daylight saving time vote delays Senate action'
+  url: https://www.yahoo.com/news/politics/articles/rick-scott-insistence-daylight-saving-203202417.html
+- title: 'The Hill: Rick Scott lifts objection to stopgap funding bill, easing path to Senate vote'
+  url: https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/amp/
+- title: 'Just Security: Early Edition, 11/12/2026'
+  url: https://www.justsecurity.org/178219/early-edition-december-11-2026/
