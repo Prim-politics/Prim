@@ -1,13 +1,5 @@
 [
   {
-    "slug": "canh-bao-ma-hoa-luong-tu-bitcoin-an-ninh-mang",
-    "added": "2026-12-04"
-  },
-  {
-    "slug": "huang-dieu-tran-thuong-vien-buon-lau-chip",
-    "added": "2026-12-04"
-  },
-  {
     "slug": "nvidia-tre-10q-openai-hut-doanh-thu",
     "added": "2026-12-05"
   },
@@ -54,5 +46,13 @@
   {
     "slug": "ngan-sach-my-ha-vien-344-74-thuong-vien-be-tac",
     "added": "2026-12-10"
+  },
+  {
+    "slug": "nscale-tam-dung-trung-tam-du-lieu-cho-anthropic",
+    "added": "2026-12-11"
+  },
+  {
+    "slug": "pho-wall-mat-3-phan-tram-cpi-va-noi-lo-von-ai",
+    "added": "2026-12-11"
   }
 ]
