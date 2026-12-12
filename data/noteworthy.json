@@ -1,13 +1,5 @@
 [
   {
-    "slug": "nvidia-tre-10q-openai-hut-doanh-thu",
-    "added": "2026-12-05"
-  },
-  {
-    "slug": "viec-lam-thang-11-giam-6000-fed-van-tang-lai",
-    "added": "2026-12-05"
-  },
-  {
     "slug": "bitcoin-mat-them-20-phan-tram-tin-don-luong-tu",
     "added": "2026-12-06"
   },
@@ -54,5 +46,13 @@
   {
     "slug": "pho-wall-mat-3-phan-tram-cpi-va-noi-lo-von-ai",
     "added": "2026-12-11"
+  },
+  {
+    "slug": "brent-84-77-thap-nhat-tu-thang-8-ky-vong-ha-nhiet-iran",
+    "added": "2026-12-12"
+  },
+  {
+    "slug": "eisenkot-thay-netanyahu-iran-va-gia-dau",
+    "added": "2026-12-12"
   }
 ]
