@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-13T06:00:00Z'
+edition: '2026-12-13'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 2
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Bốn thẻ số liệu về hội nghị G20 ở Miami
+  en: Four figure cards on the G20 summit in Miami
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Reuters, The Guardian, AP.'
+  en: 'Graphic: Prim. Data: Reuters, The Guardian, AP.'
+low_reliability:
+  vi: Thông tin ông Trump dự kiến ký thỏa thuận thương mại với Việt Nam tại G20 hiện chỉ thấy trong một bài của The Guardian (qua trang tổng hợp), chưa có xác nhận chính thức.
+  en: The report that Trump expects to sign a trade agreement with Vietnam at the G20 appears only in one Guardian article (via an aggregator) and has not been officially confirmed.
+sources:
+- title: 'Reuters via Yahoo News: Trump to host Xi for dinner at end of G20 summit'
+  url: https://www.yahoo.com/news/politics/articles/trump-host-xi-dinner-end-150406936.html
+- title: 'Finwire (The Guardian): World leaders arrive in Miami for G20 summit'
+  url: https://finwire.io/news/world-news/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump
+- title: 'US News America: The Morning Briefing, 12/12/2026 (AP, NPR)'
+  url: https://usnewsamerica.com/the-morning-briefing-december-12-2026/
+- title: 'Around Prague: Trump news today, 12/12/2026 (SCMP)'
+  url: https://aroundprague.cz/en/news/us/trump-news-today-december-12-2026-holiday-ukraine-ceasefires-and-control-of-the
+- title: 'TalkMarkets: Week ahead – G20 may give Trump and Xi opportunity to extend tariff truce'
+  url: https://talkmarkets.com/article/week-ahead-ecb-boe-and-boj-to-hike-while-g20-may-give-trump-and-xi-opportunity-t

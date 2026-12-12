@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-13T06:00:00Z'
+edition: '2026-12-13'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 11
+read_minutes: 1
+sources:
+- title: 'CBS News: Deadly shooting at Milwaukee Islamic center was ''targeted attack'''
+  url: https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/
+- title: 'NBC News: Milwaukee mosque shooting live blog'
+  url: https://www.nbcnews.com/news/us-news/live-blog/mass-shooting-milwaukee-islamic-dawah-center-rcna614132
+- title: 'WISN: Shooting at Milwaukee Islamic Dawah Center'
+  url: https://www.wisn.com/article/milwaukee-muslim-center/74679730

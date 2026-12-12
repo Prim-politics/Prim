@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-13T06:00:00Z'
+edition: '2026-12-13'
+hold: false
+pick: false
+analysis: true
+category: tech
+rank: 6
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ cột định giá DeepSeek: 52,6 tỷ, khoảng 90 tỷ và mục tiêu 250 tỷ USD'
+  en: 'Bar chart of DeepSeek''s valuation: $52.6bn, about $90bn and a $250bn target'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Reuters qua The Next Web.'
+  en: 'Graphic: Prim. Data: Reuters via The Next Web.'
+low_reliability:
+  vi: Thông số GPT-6.3 Astra và con số mảng doanh nghiệp của OpenAI thấp hơn 42% so với mục tiêu mới thấy qua bản tóm tắt thứ cấp của CNBC và WSJ.
+  en: GPT-6.3 Astra's figures and the claim that OpenAI's business product was 42% below target were found only via secondary summaries of CNBC and WSJ reports.
+sources:
+- title: 'The Next Web (Reuters): DeepSeek reportedly targets a $250bn valuation in Shanghai listing'
+  url: https://thenextweb.com/news/deepseek-250bn-ipo-valuation-shanghai-reuters
+- title: 'BusinessDay: DeepSeek said to seek $250bn valuation for IPO in February'
+  url: https://businessday.co.za/world/international-companies/2026-12-10-deepseek-said-to-seek-250bn-valuation-for-ipo-in-february
+- title: 'ByteBrief: Daily Tech Brief, 12/12/2026 (CNBC, WSJ)'
+  url: https://bytebrief.ai/brief/2026-12-12
+- title: 'Yad Val Journal: December 12, 2026 Daily Newsletter (OpenAI)'
+  url: https://yadvaljournal.substack.com/p/december-12-2026-daily-newsletter
+- title: 'StockAnalysis (WSJ): OpenAI trails Q4 revenue targets'
+  url: https://stockanalysis.com/news/openai-trails-q4-revenue-targets/

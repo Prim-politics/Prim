@@ -1,0 +1,15 @@
+type: brief
+publish_at: '2026-12-13T06:00:00Z'
+edition: '2026-12-13'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 15
+read_minutes: 1
+low_reliability:
+  vi: Mức giá bitcoin ngày 12/12 mới thấy qua một nguồn tổng hợp.
+  en: The 12 December bitcoin price was found only in one news digest.
+sources:
+- title: 'Around Prague: Trump news today, 12/12/2026'
+  url: https://aroundprague.cz/en/news/us/trump-news-today-december-12-2026-holiday-ukraine-ceasefires-and-control-of-the

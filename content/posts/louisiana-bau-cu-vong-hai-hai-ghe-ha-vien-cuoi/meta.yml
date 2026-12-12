@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-13T06:00:00Z'
+edition: '2026-12-13'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 13
+read_minutes: 1
+sources:
+- title: 'Decision Desk HQ: 2026 Louisiana US House 5 runoff'
+  url: https://votes.decisiondeskhq.com/races/2026-12-12/louisiana-us-house-5-runoff
+- title: 'Decision Desk HQ: 2026 Louisiana US House 6 runoff'
+  url: https://votes.decisiondeskhq.com/races/2026-12-12/louisiana-us-house-6-runoff
+- title: 'Around Prague: Trump news today, 12/12/2026'
+  url: https://aroundprague.cz/en/news/us/trump-news-today-december-12-2026-holiday-ukraine-ceasefires-and-control-of-the

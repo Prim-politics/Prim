@@ -1,0 +1,25 @@
+type: article
+publish_at: '2026-12-13T06:00:00Z'
+edition: '2026-12-13'
+hold: false
+pick: true
+analysis: true
+category: market
+rank: 4
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: Lịch sự kiện tuần 14–21/12 theo giờ Việt Nam
+  en: Calendar of events for 14–21 December in Vietnam time
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: TalkMarkets (Marc Chandler), MLQ, CMC Markets.'
+  en: 'Graphic: Prim. Data: TalkMarkets (Marc Chandler), MLQ, CMC Markets.'
+sources:
+- title: 'TalkMarkets: Week ahead – ECB, BOE and BOJ to hike, while G20 may give Trump and Xi opportunity'
+  url: https://talkmarkets.com/article/week-ahead-ecb-boe-and-boj-to-hike-while-g20-may-give-trump-and-xi-opportunity-t
+- title: 'MLQ: Week ahead – Oracle, Micron, US retail sales and three rate decisions'
+  url: https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/
+- title: 'US News America: The Morning Briefing, 12/12/2026 (Fed decision, CPI)'
+  url: https://usnewsamerica.com/the-morning-briefing-december-12-2026/
+- title: 'Trading Economics: Week ahead, 14/12/2026'
+  url: https://tradingeconomics.com/articles/12112026162654.htm

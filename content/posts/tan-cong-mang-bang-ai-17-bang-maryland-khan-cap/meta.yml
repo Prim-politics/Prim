@@ -1,0 +1,28 @@
+type: article
+publish_at: '2026-12-13T06:00:00Z'
+edition: '2026-12-13'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 5
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Bốn thẻ số liệu về các vụ tấn công mạng vào hệ thống trợ cấp thất nghiệp
+  en: Four figure cards on cyberattacks against unemployment systems
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Stateline, AP, NYT.'
+  en: 'Graphic: Prim. Data: Stateline, AP, NYT.'
+low_reliability:
+  vi: Chi tiết về tình trạng khẩn cấp ở Maryland và sắc lệnh NSPM-19 mới thấy qua các bản tóm tắt thứ cấp của NYT và AP; chưa có kết luận chính thức về thủ phạm.
+  en: Details of Maryland's emergency and of NSPM-19 were found only via secondary summaries of NYT and AP reports; no official attribution has been made.
+sources:
+- title: 'Stateline: At least 17 state unemployment systems hit by AI cyberattacks'
+  url: https://stateline.org/2026/12/10/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/
+- title: 'WJLA (AP): Maryland among at least 17 states hit by AI attacks on unemployment systems'
+  url: https://wjla.com/news/local/maryland-among-at-least-17-states-hit-by-ai-attacks-on-unemployment-systems-ap-says
+- title: 'ByteBrief: Daily Tech Brief, 12/12/2026 (NYT)'
+  url: https://bytebrief.ai/brief/2026-12-12
+- title: 'Yad Val Journal: December 12, 2026 Daily Newsletter (AP)'
+  url: https://yadvaljournal.substack.com/p/december-12-2026-daily-newsletter

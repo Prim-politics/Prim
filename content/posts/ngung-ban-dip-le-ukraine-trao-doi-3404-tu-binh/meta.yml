@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-13T06:00:00Z'
+edition: '2026-12-13'
+hold: false
+pick: true
+analysis: true
+category: geo
+rank: 1
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian các mốc ngừng bắn dịp lễ và trao đổi tù binh Nga – Ukraine
+  en: Timeline of the Russia–Ukraine holiday ceasefires and prisoner exchange
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Nhà Trắng, Điện Kremlin, văn phòng Tổng thống Ukraine qua bne IntelliNews, DW.'
+  en: 'Graphic: Prim. Data: White House, Kremlin and Ukrainian presidency via bne IntelliNews, DW.'
+low_reliability:
+  vi: Diễn biến cuộc gọi Trump – Zelensky dựa trên nguồn giấu tên của Axios; tin đánh bom xe ở Kyiv mới thấy qua một bản tổng hợp dẫn Reuters và Fox News.
+  en: The account of the Trump–Zelensky call rests on an anonymous source cited by Axios; the Kyiv car bomb was found only in one digest citing Reuters and Fox News.
+sources:
+- title: 'bne IntelliNews: Putin, Zelenskiy back Trump''s holiday ceasefire but split over dates'
+  url: https://www.intellinews.com/putin-zelenskiy-back-trumps-holiday-ceasefire-in-ukraine-but-split-over-dates/
+- title: 'Around Prague: Trump news today, 12/12/2026 (DW, Al Jazeera)'
+  url: https://aroundprague.cz/en/news/us/trump-news-today-december-12-2026-holiday-ukraine-ceasefires-and-control-of-the
+- title: 'US News America: The Morning Briefing, 12/12/2026 (Reuters, AP)'
+  url: https://usnewsamerica.com/the-morning-briefing-december-12-2026/
+- title: 'Ukraine Today (UNIAN/Axios): Trump, Zelensky hold difficult 50-minute call'
+  url: https://ukrainetoday.org/trump-accused-zelensky-and-raised-his-voice-axios-on-the-december-11-phone-call/
+- title: 'The Defense Post: Russia, Ukraine back holiday ceasefires'
+  url: https://thedefensepost.com/2026/12/12/russia-ukraine-back-holiday-ceasefires-over-new-year-orthodox-christmas/

@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-13T06:00:00Z'
+edition: '2026-12-13'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 3
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Bốn thẻ số liệu: Brent 84,77 USD, WTI 77,20 USD, xăng Mỹ 3,43 USD, diesel 5,29 USD'
+  en: 'Four figure cards: Brent $84.77, WTI $77.20, US gasoline $3.43, diesel $5.29'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: ICE, NYMEX, AAA, EIA.'
+  en: 'Graphic: Prim. Data: ICE, NYMEX, AAA, EIA.'
+low_reliability:
+  vi: Tin siêu tàu dầu trúng thủy lôi chỉ dựa trên tuyên bố của IRGC, chưa được xác minh độc lập. Việc Iran cho nghỉ lễ thứ Bảy để tiết kiệm nhiên liệu và giá xăng AAA ngày 12/12 mới thấy qua một nguồn thứ cấp.
+  en: The supertanker mine report rests only on an IRGC statement and has not been independently verified. Iran's Saturday holiday to save fuel and the AAA gasoline price for 12 December were each found via a single secondary source.
+sources:
+- title: 'Daily News Egypt: Iran says Hormuz mine set supertanker on fire in new claim'
+  url: https://africa.dailynewsegypt.com/hormuz-mine-supertanker-iran/
+- title: 'APA: IRGC says supertanker that struck mine was carrying over 2 million barrels'
+  url: https://en.apa.az/asia/irgc-supertanker-that-struck-mine-overnight-was-carrying-over-2-million-barrels-of-crude-oil-541835
+- title: 'EA WorldView: US war on Iran, Day 289'
+  url: https://eaworldview.com/2026/12/us-war-on-iran-houthis-strike-saudi-towers-in-saudi-capital-riyadh/
+- title: 'Gas Discount Guide: Why are gas prices falling? (12/12/2026)'
+  url: https://gasdiscountguide.com/why-are-gas-prices-going-up/
+- title: 'Hormuz.now: Strait of Hormuz status and traffic'
+  url: https://hormuz.now/timeline
+- title: 'US News America: The Morning Briefing, 12/12/2026 (Reuters, WSJ)'
+  url: https://usnewsamerica.com/the-morning-briefing-december-12-2026/

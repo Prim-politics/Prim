@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-13T06:00:00Z'
+edition: '2026-12-13'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 14
+read_minutes: 1
+sources:
+- title: 'CryptoSlate: Passports of presidents, princes and CEOs leaked online amid border-control data vulnerability'
+  url: https://cryptoslate.com/passports-of-presidents-princes-and-ceos-leaked-online-amid-border-control-data-vulnerability/
+- title: 'IBTimes UK: Border security flaws in six countries exposed passport data'
+  url: https://www.ibtimes.co.uk/immigration-system-security-flaws-expose-millions-records-1838012
