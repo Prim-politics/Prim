@@ -1,0 +1,15 @@
+type: brief
+publish_at: '2026-12-16T06:00:00Z'
+edition: '2026-12-16'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 15
+read_minutes: 1
+low_reliability:
+  vi: Tin này chỉ có một nguồn thứ cấp, độ tin cậy chưa cao.
+  en: This story relies on a single secondary source and is not yet verified.
+sources:
+- title: 'Ted Pillows: Crypto & Finance market report, 15/12/2026'
+  url: https://tedpillows.substack.com/p/crypto-and-finance-market-report-fb2

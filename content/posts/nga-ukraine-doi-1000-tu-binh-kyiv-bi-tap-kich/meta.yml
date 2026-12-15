@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-16T06:00:00Z'
+edition: '2026-12-16'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 14
+read_minutes: 1
+low_reliability:
+  vi: Số người chết ở Kyiv và chi tiết trao đổi tù binh lấy từ một trang tổng hợp dẫn AP/NPR; Prim chưa đối chiếu được bài gốc.
+  en: The Kyiv death toll and prisoner-swap details come from an aggregator citing AP/NPR; Prim could not check the originals.
+sources:
+- title: 'Unbiased Headlines (AP, NPR): G20 closes at Doral as Russia strikes Kyiv'
+  url: https://unbiasedheadlines.com/article/g20-closes-at-doral-with-a-declaration-that-omits-ukraine-as-russia-strikes-kyiv
+- title: 'Just Security: Early Edition, 15 December 2026'
+  url: https://www.justsecurity.org/178846/early-edition-december-15-2026/

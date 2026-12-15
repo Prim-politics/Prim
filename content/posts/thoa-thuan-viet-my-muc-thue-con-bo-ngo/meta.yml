@@ -1,0 +1,28 @@
+type: article
+publish_at: '2026-12-16T06:00:00Z'
+edition: '2026-12-16'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 5
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Các khoản mua sắm trong thỏa thuận thương mại Việt – Mỹ và mức thuế chưa ấn định
+  en: Purchases in the Vietnam–US trade deal and the tariff rate still to be set
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Nhà Trắng qua Reuters/AsiaOne, SCMP.'
+  en: 'Graphic: Prim. Data: White House via Reuters/AsiaOne, SCMP.'
+low_reliability:
+  vi: Con số 2,6 tỷ USD nông sản chỉ dựa trên phát biểu của ông Trump, chưa có văn bản công bố.
+  en: The $2.6bn farm-goods figure rests only on Mr Trump's remarks; no text has been published.
+sources:
+- title: 'AsiaOne (Reuters): Trump, Vietnamese President Lam sign trade agreement at G20 summit'
+  url: https://www.asiaone.com/world/trump-vietnamese-president-lam-sign-trade-agreement-g20-summit
+- title: 'SCMP: What Vietnam''s US trade deal leaves unresolved after G20 signing'
+  url: https://www.scmp.com/week-asia/economics/article/3378128/what-vietnams-us-trade-deal-leaves-unresolved-after-g20-signing
+- title: 'Business Standard: Trump, Vietnam''s To Lam sign trade deal, scrap tariffs on US goods'
+  url: https://www.business-standard.com/world-news/trump-vietnam-s-to-lam-sign-trade-deal-scrap-tariffs-on-us-goods-126121500100_1.html
+- title: 'The Washington Post: Trump signs trade deal with Vietnam'
+  url: https://www.washingtonpost.com/politics/2026/12/14/trump-signs-trade-deal-with-vietnam/

@@ -1,0 +1,36 @@
+type: article
+publish_at: '2026-12-16T06:00:00Z'
+edition: '2026-12-16'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 3
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian các mốc chính của hội nghị G20 ở Doral
+  en: Timeline of key milestones at the G20 summit in Doral
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Hội đồng EU, Reuters, AP, SCMP, Fox News.'
+  en: 'Graphic: Prim. Data: Council of the EU, Reuters, AP, SCMP, Fox News.'
+low_reliability:
+  vi: Tổng 625 tỷ USD và câu nói về Greenland chỉ được một nguồn tổng hợp ghi lại; kết quả bữa tối Trump – Tập chưa có khi bài được viết.
+  en: The $625bn total and the Greenland remark come from a single aggregator; the outcome of the Trump–Xi dinner was not known at the time of writing.
+sources:
+- title: 'Council of the EU: G20 summit – Doral Declaration, 14–15 December 2026'
+  url: https://www.consilium.europa.eu/en/press/press-releases/2026/12/15/g20-summit-doral-declaration-miami-united-states-14-15-december-2026/
+- title: 'Unbiased Headlines (AP, NPR): G20 closes at Doral with a declaration that omits Ukraine'
+  url: https://unbiasedheadlines.com/article/g20-closes-at-doral-with-a-declaration-that-omits-ukraine-as-russia-strikes-kyiv
+- title: 'SCMP: China backs G20''s ''Doral Declaration'' without Brazil ahead of Xi-Trump dinner'
+  url: https://www.scmp.com/news/us/diplomacy/article/3378215/xi-and-trump-take-centre-stage-final-day-g20-miami-summit
+- title: 'Reuters via AOL: Trump rejects global AI rules at G20 as Xi, Europeans urge cooperation'
+  url: https://www.aol.com/articles/trump-tells-world-leaders-us-163358000.html
+- title: 'Fox News: Trump discussed his relationship with world leaders after signing India deal'
+  url: https://www.foxnews.com/live-news/trump-g20-india-miami-china-december-15
+- title: 'GSM Global News: Trump at closing G20 news conference'
+  url: https://gsmglobalnews.com/article/d20261215-trumpwatch-pressconf1.html
+- title: 'PBS NewsHour (AP): Latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path'
+  url: https://pbs.org/newshour/world/latest-trump-xi-meeting-comes-as-nvidia-fallout-leaves-a-rockier-path-for-u-s-china-relations
+- title: 'Just Security: Early Edition, 15 December 2026'
+  url: https://www.justsecurity.org/178846/early-edition-december-15-2026/

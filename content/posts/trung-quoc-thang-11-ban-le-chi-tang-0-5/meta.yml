@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-16T06:00:00Z'
+edition: '2026-12-16'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 11
+read_minutes: 1
+sources:
+- title: 'Reuters via Yahoo Finance: China''s factory output slows in November, retail sales pick up slightly'
+  url: https://finance.yahoo.com/economy/articles/chinas-factory-output-slows-november-020351500.html
+- title: 'Ad-hoc-news: Hang Seng closes 0.92% lower'
+  url: https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-92-prozent-lower-as-ai-fears-hit-tech-shares/70674527
+- title: 'Ad-hoc-news: Shanghai Composite closes 0.14% lower at 3,627.56'
+  url: https://www.ad-hoc-news.de/boerse/news/marktberichte/shanghai-composite-closes-0-14-prozent-lower-at-3-627-56-on-tuesday/70674563

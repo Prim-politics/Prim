@@ -1,0 +1,29 @@
+type: article
+publish_at: '2026-12-16T06:00:00Z'
+edition: '2026-12-16'
+hold: false
+pick: true
+analysis: true
+category: market
+rank: 1
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ mức thay đổi từ đầu năm của Dow, Nasdaq, S&P 500 và Russell 2000
+  en: Chart of year-to-date changes for the Dow, Nasdaq, S&P 500 and Russell 2000
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AP, Investing.com.'
+  en: 'Graphic: Prim. Data: AP, Investing.com.'
+sources:
+- title: 'AP via Yahoo Finance: How major US stock indexes fared Tuesday 12/15/2026'
+  url: https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html
+- title: 'The Company Chronicle: Dow drops 786 points, Dow and Nasdaq now down for 2026'
+  url: https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026
+- title: 'Investing.com: U.S. stocks lower at close of trade'
+  url: https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-162-5088342
+- title: 'Reuters via Yahoo Finance: Fed''s Williams says ''some further tightening'' likely'
+  url: https://finance.yahoo.com/economy/policy/articles/feds-williams-says-further-tightening-181638951.html
+- title: 'Bloomberg: Fed''s Williams says more rate hikes needed'
+  url: https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation
+- title: 'Ted Pillows: Crypto & Finance market report, 15/12/2026'
+  url: https://tedpillows.substack.com/p/crypto-and-finance-market-report-fb2

@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-16T06:00:00Z'
+edition: '2026-12-16'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 4
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ giá Brent giảm từ 90,18 xuống 83,17 USD/thùng và thẻ giá xăng, diesel Mỹ
+  en: Chart of Brent falling from $90.18 to $83.17 a barrel with US gasoline and diesel cards
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: ICE qua Reuters, AAA, UKMTO.'
+  en: 'Graphic: Prim. Data: ICE via Reuters, AAA, UKMTO.'
+low_reliability:
+  vi: Tuyên bố của Iran về 5 tàu dầu trúng thủy lôi chưa được xác minh độc lập; Bộ Tư lệnh Trung tâm Mỹ gọi đó là sai sự thật.
+  en: Iran's claim that five tankers hit mines has not been independently verified; US Central Command called it false.
+sources:
+- title: 'Rigzone (Bloomberg): Oil slides as glut fears eclipse tanker attacks'
+  url: https://www.rigzone.com/news/oil_slides_as_glut_fears_eclipse_tanker_attacks-15-dec-2026-185322-article
+- title: 'The Circuitry (Reuters): Brent settles at $83.17 and WTI at $76.08, four-month lows'
+  url: https://thecircuitry.to/article/brent-settles-at-8317-and-wti-at-7608-four-month-lows-mxp7xtyw
+- title: 'Invezz: Brent hits lowest since early August as surplus fears bite'
+  url: https://invezz.com/news/2026/12/15/oil-price-today-brent-hits-lowest-since-early-august-surplus-fears/
+- title: 'The Company Chronicle: UKMTO logs 7 attack alerts in the Strait of Hormuz'
+  url: https://thecompanychronicle.com/story/hormuz-ukmto-attack-alerts-december-15-2026
+- title: 'Quartz: Gas prices hit lowest since Iran war but stay at a December record'
+  url: https://qz.com/gas-prices-lowest-iran-war-record-december-121526
+- title: 'Motoring Chronicle (AAA, EIA): Diesel falls to $5.24 a gallon'
+  url: https://motoringchronicle.com/diesel-falls-to-5-24-a-gallon-but-still-runs-1-59-above-last-year/

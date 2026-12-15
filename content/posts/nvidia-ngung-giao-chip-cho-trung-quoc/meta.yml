@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-16T06:00:00Z'
+edition: '2026-12-16'
+hold: false
+pick: true
+analysis: false
+category: tech
+rank: 2
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Doanh thu Trung Quốc của Nvidia và các con số chính về lệnh dừng giao chip
+  en: Nvidia's China revenue and key figures on the shipment halt
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Reuters, Investing.com.'
+  en: 'Graphic: Prim. Data: Reuters, Investing.com.'
+low_reliability:
+  vi: Tin dừng giao chip dựa trên hai nguồn giấu tên của Reuters; các báo khác chủ yếu dẫn lại và Nvidia chưa xác nhận.
+  en: The shipment halt rests on two unnamed sources cited by Reuters; other outlets mostly relay it, and Nvidia has not confirmed it.
+sources:
+- title: 'Reuters via Yahoo Finance: Exclusive – Nvidia halts China shipments of AI chips that comply with US export rules'
+  url: https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html
+- title: 'TechCrunch: Nvidia reportedly pauses AI chip shipments to China'
+  url: https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/
+- title: 'CNBC: Nvidia halts China shipments of several AI chips that meet US export rules'
+  url: https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html
+- title: 'PBS NewsHour (AP): Latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path'
+  url: https://pbs.org/newshour/world/latest-trump-xi-meeting-comes-as-nvidia-fallout-leaves-a-rockier-path-for-u-s-china-relations
+- title: 'Investing.com: U.S. stocks lower at close of trade'
+  url: https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-162-5088342

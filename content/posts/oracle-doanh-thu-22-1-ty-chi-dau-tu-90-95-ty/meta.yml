@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-16T06:00:00Z'
+edition: '2026-12-16'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 13
+read_minutes: 1
+sources:
+- title: Oracle 8-K, Exhibit 99.1 (SEC)
+  url: https://www.sec.gov/Archives/edgar/data/0001341439/000119312526495937/orcl-ex99_1.htm
+- title: 'Investing.com: U.S. stocks lower at close of trade'
+  url: https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-162-5088342
