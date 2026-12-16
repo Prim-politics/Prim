@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-17T06:00:00Z'
+edition: '2026-12-17'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 11
+read_minutes: 1
+sources:
+- title: 'AP via Yahoo: Supreme Court will hear appeal of $83 million verdict won by E. Jean Carroll'
+  url: https://www.yahoo.com/news/us/articles/supreme-court-hear-appeal-83-144141683.html
+- title: 'Washington Post: Supreme Court to hear Trump''s challenge of loss in Carroll defamation case'
+  url: https://www.washingtonpost.com/politics/2026/12/16/supreme-court-hear-trumps-bid-toss-83m-judgment-e-jean-carroll-case/

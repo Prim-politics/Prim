@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-17T06:00:00Z'
+edition: '2026-12-17'
+hold: false
+pick: true
+analysis: false
+category: market
+rank: 2
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ giá Brent từ 10/12 đến 16/12, kèm giá xăng, diesel Mỹ và tồn kho dầu
+  en: Chart of Brent from 10 to 16 December, with US gasoline, diesel and crude stocks
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: ICE qua Reuters, AAA, EIA.'
+  en: 'Graphic: Prim. Data: ICE via Reuters, AAA, EIA.'
+low_reliability:
+  vi: Tin bốn tàu dầu bốc cháy ở Hormuz chỉ dựa trên tuyên bố của IRGC; Reuters chưa kiểm chứng độc lập.
+  en: The report of four tankers on fire in Hormuz rests on an IRGC statement that Reuters could not verify.
+sources:
+- title: 'Reuters via AOL: Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks'
+  url: https://www.aol.com/articles/oil-prices-edge-higher-us-015956000.html
+- title: 'Reuters via MarineLink: Iran announces new phase of management as four tankers burn in Hormuz'
+  url: https://www.marinelink.com/news/iran-announces-new-phase-management-four-545143
+- title: 'Euronext (Reuters): Oil prices rise more than 2% on US crude stock draw'
+  url: https://live.euronext.com/en/financial-news/oil-prices-rise-more-2-us-crude-stock-draw-middle-east-tanker-attacks
+- title: 'Stock Analysis: US gas prices fall to $3.38, lowest since early March'
+  url: https://stockanalysis.com/news/us-gas-prices-lowest-since-march-2026/
+- title: 'TipRanks: EIA crude oil stocks change −2.074M'
+  url: https://www.tipranks.com/news/company-announcements/eia-crude-oil-stocks-change-2-074m-vs-2-360m-previous

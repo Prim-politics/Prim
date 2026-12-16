@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-17T06:00:00Z'
+edition: '2026-12-17'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 13
+read_minutes: 1
+sources:
+- title: 'Reuters via Yahoo Finance: European shares slide as soft euro zone PMI data adds to growth fears'
+  url: https://finance.yahoo.com/markets/world-indices/articles/european-shares-slide-soft-euro-180023438.html
+- title: 'Business Recorder (Reuters): European shares slip as defence stocks drag'
+  url: https://www.brecorder.com/news/40453912/european-shares-slip-as-defence-stocks-drag-eyes-on-ecb-rate-decision-key-data

@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-17T06:00:00Z'
+edition: '2026-12-17'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 12
+read_minutes: 1
+sources:
+- title: 'Al Jazeera: Zelenskyy offers to step down: What will it take to end Russia-Ukraine war?'
+  url: https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war
+- title: 'Defense News: Zelenskyy says he would be willing to step down if Russia ends the war'
+  url: https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/
+- title: 'Japan Times: Zelenskyy says he is ready to step down if Russia stops the war'
+  url: https://www.japantimes.co.jp/news/2026/12/16/world/politics/zelenskyy-step-down-russia-war/

@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-16",
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "6.974,08",
+      "en": "6,974.08"
+     },
+     "change": {
+      "vi": "+1,17%",
+      "en": "+1.17%"
+     },
+     "note": {
+      "vi": "+80,62 điểm; từ đầu năm +1,9%",
+      "en": "+80.62 points; YTD +1.9%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "23.448,50",
+      "en": "23,448.50"
+     },
+     "change": {
+      "vi": "+1,48%",
+      "en": "+1.48%"
+     },
+     "note": {
+      "vi": "+342,07 điểm; từ đầu năm +0,9%; AMD +9,3%, Micron +7,9%",
+      "en": "+342.07 points; YTD +0.9%; AMD +9.3%, Micron +7.9%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "47.916,42",
+      "en": "47,916.42"
+     },
+     "change": {
+      "vi": "+0,43%",
+      "en": "+0.43%"
+     },
+     "note": {
+      "vi": "+202,91 điểm; từ đầu năm −0,3%",
+      "en": "+202.91 points; YTD −0.3%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "58.033,11",
+      "en": "58,033.11"
+     },
+     "change": {
+      "vi": "−0,28%",
+      "en": "−0.28%"
+     },
+     "note": {
+      "vi": "Topix −0,99%; Kospi +0,6%",
+      "en": "Topix −0.99%; Kospi +0.6%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "21.956,81",
+      "en": "21,956.81"
+     },
+     "change": {
+      "vi": "−0,77%",
+      "en": "−0.77%"
+     },
+     "note": {
+      "vi": "Mức điểm theo một nguồn; % khớp với nguồn thứ hai",
+      "en": "Level from one source; % matches a second source"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.622,14",
+      "en": "3,622.14"
+     },
+     "change": {
+      "vi": "−0,15%",
+      "en": "−0.15%"
+     },
+     "note": {
+      "vi": "Mức điểm theo một nguồn",
+      "en": "Level from a single source"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "629,03",
+      "en": "629.03"
+     },
+     "change": {
+      "vi": "−0,9%",
+      "en": "−0.9%"
+     },
+     "note": {
+      "vi": "Phiên giảm thứ năm; thấp nhất từ 26/11; hàng xa xỉ −3,1%",
+      "en": "Fifth straight loss; lowest since 26 Nov; luxury −3.1%"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, tháng 2)",
+      "en": "Brent crude (ICE, Feb)"
+     },
+     "value": {
+      "vi": "86,18",
+      "en": "86.18"
+     },
+     "change": {
+      "vi": "+3,62%",
+      "en": "+3.62%"
+     },
+     "note": {
+      "vi": "+3,01 USD; tăng mạnh nhất từ 5/11",
+      "en": "+$3.01; biggest gain since 5 Nov"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX, tháng 1)",
+      "en": "WTI crude (NYMEX, Jan)"
+     },
+     "value": {
+      "vi": "78,34",
+      "en": "78.34"
+     },
+     "change": {
+      "vi": "+2,97%",
+      "en": "+2.97%"
+     },
+     "note": {
+      "vi": "+2,26 USD; tồn kho Mỹ −2,1 triệu thùng",
+      "en": "+$2.26; US stocks −2.1 million barrels"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng (USD/oz)",
+      "en": "Gold (USD/oz)"
+     },
+     "value": {
+      "vi": "≈3.674",
+      "en": "≈3,674"
+     },
+     "change": {
+      "vi": "−1,7%",
+      "en": "−1.7%"
+     },
+     "note": {
+      "vi": "Hợp đồng tương lai; giá giao ngay ≈3.654",
+      "en": "Futures; spot ≈3,654"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "≈162,20",
+      "en": "≈162.20"
+     },
+     "change": {
+      "vi": "+0,27%",
+      "en": "+0.27%"
+     },
+     "note": {
+      "vi": "BoJ họp thứ Sáu 18/12",
+      "en": "BoJ meets Friday 18 Dec"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "≈1,0668",
+      "en": "≈1.0668"
+     },
+     "change": {
+      "vi": "−0,89%",
+      "en": "−0.89%"
+     },
+     "note": {
+      "vi": "DXY ≈106,6, cao nhất chu kỳ",
+      "en": "DXY ≈106.6, a cycle high"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.707",
+      "en": "25,707"
+     },
+     "change": {
+      "vi": "+6 đồng",
+      "en": "+6 dong"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN 16/12",
+      "en": "SBV central rate 16 Dec"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "vi": "Giá chốt thứ Tư 16/12 (giờ New York); Stoxx 600 và chỉ số châu Á là giá đóng cửa trong ngày theo giờ địa phương. Lợi suất TPCP Mỹ 10 năm ≈4,89%. Xăng thường Mỹ (AAA) 3,38 USD/gallon, diesel 5,19 USD/gallon ngày 16/12. Bitcoin quanh 43.700 USD. Nguồn: AP, Reuters, Motley Fool, Babypips, Armenpress, Vietstock, Thời báo Ngân hàng.",
+  "en": "Closing prices for Wednesday 16 Dec (New York time); the Stoxx 600 and Asian indices are local closes. US 10-year Treasury yield ≈4.89%. US regular gasoline (AAA) $3.38 a gallon, diesel $5.19 on 16 Dec. Bitcoin around $43,700. Sources: AP, Reuters, Motley Fool, Babypips, Armenpress, Vietstock, Thoi bao Ngan hang."
+ }
+}

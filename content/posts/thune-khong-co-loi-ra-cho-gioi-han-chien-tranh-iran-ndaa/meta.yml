@@ -1,0 +1,25 @@
+type: article
+publish_at: '2026-12-17T06:00:00Z'
+edition: '2026-12-17'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 3
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Thẻ số liệu về luật quốc phòng NDAA và lịch Quốc hội Mỹ
+  en: Key-figure cards on the NDAA and the US congressional calendar
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Reuters, Roll Call, NPR.'
+  en: 'Graphic: Prim. Data: Reuters, Roll Call, NPR.'
+sources:
+- title: 'Reuters via Yahoo: Top US Senate Republican sees no path for Iran war restrictions in funding talks'
+  url: https://www.yahoo.com/news/politics/articles/top-us-senate-republican-sees-190558030.html
+- title: 'Roll Call: House preps for redo on NDAA, FISA'
+  url: https://www.rollcall.com/2026/12/15/house-preps-for-redo-on-ndaa-fisa
+- title: 'Latin Times: House fails again to advance $1.15 trillion defense bill'
+  url: https://www.latintimes.com/house-rejects-fiscal-2027-defense-bill-rule-602836
+- title: 'NPR: What can a Democrat-controlled Congress do with Trump in the White House?'
+  url: https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house

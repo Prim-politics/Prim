@@ -1,0 +1,27 @@
+type: article
+publish_at: '2026-12-17T06:00:00Z'
+edition: '2026-12-17'
+hold: false
+pick: true
+analysis: false
+category: market
+rank: 1
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ mức tăng giảm của AMD, Micron, Nvidia và các chỉ số Mỹ ngày 16/12
+  en: Chart of moves in AMD, Micron, Nvidia and US indices on 16 December
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AP, Motley Fool.'
+  en: 'Graphic: Prim. Data: AP, Motley Fool.'
+sources:
+- title: 'AP via Yahoo Finance: How major US stock indexes fared Wednesday 12/16/2026'
+  url: https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html
+- title: 'Motley Fool: Stocks rebound as chipmakers rally on U.S.-China trade hopes'
+  url: https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/
+- title: 'Benzinga: Micron jumps on Apple deal as S&P 500 fights to stay green for 2026'
+  url: https://www.benzinga.com/markets/market-summary/26/12/64219449/micron-jumps-on-apple-deal-as-sp-500-fights-to-stay-green-for-2026
+- title: 'Tom''s Hardware: Apple to procure American-made memory from Micron'
+  url: https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal
+- title: 'Babypips: Financial & Forex Market Recap, 16/12/2026'
+  url: https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-16

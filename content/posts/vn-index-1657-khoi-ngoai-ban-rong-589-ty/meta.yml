@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-17T06:00:00Z'
+edition: '2026-12-17'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 14
+read_minutes: 1
+sources:
+- title: 'Vietstock: Nhịp đập thị trường 16/12'
+  url: https://vietstock.vn/2026/12/nhip-dap-thi-truong-1612-thi-truong-tiep-tuc-phan-hoa-trong-boi-canh-thieu-hut-dong-tien-1636-1524270.htm
+- title: 'Vietnam.vn: Cổ phiếu lớn bị khối ngoại xả ròng, VN-Index lùi nhẹ về mốc 1.658 điểm'
+  url: https://www.vietnam.vn/co-phieu-lon-bi-khoi-ngoai-xa-rong-vn-index-lui-nhe-ve-moc-1-658-diem
+- title: 'Thời báo Ngân hàng: Sáng 16/12, NHNN niêm yết tỷ giá trung tâm ở mức 25.707 đồng'
+  url: https://thoibaonganhang.vn/sang-1612-nhnn-niem-yet-ty-gia-trung-tam-o-muc-25707-dong-192251.html

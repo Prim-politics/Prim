@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-17T06:00:00Z'
+edition: '2026-12-17'
+hold: false
+pick: false
+analysis: true
+category: tech
+rank: 6
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian tranh cãi về xuất khẩu chip AI của Mỹ sang Trung Quốc
+  en: Timeline of the dispute over US AI chip exports to China
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AP, ABC News, Reuters, Chip Dispatch.'
+  en: 'Graphic: Prim. Data: AP, ABC News, Reuters, Chip Dispatch.'
+low_reliability:
+  vi: Thông tin ông Trump đồng ý bán thêm chip chỉ đến từ phía Trung Quốc; Nhà Trắng chưa xác nhận.
+  en: The claim that Mr Trump agreed to sell more chips comes only from the Chinese side; the White House has not confirmed it.
+sources:
+- title: 'AP via Inquirer: Xi Jinping says Trump told him the U.S. could export more computing chips to China'
+  url: https://www.inquirer.com/news/nation-world/trump-xi-g20-chip-exports-china-nvidia-huang-20261216.html
+- title: 'ABC News: Trump tells Xi that US is willing to export more chips to China, Chinese state media'
+  url: https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735
+- title: 'Washington Times: U.S. willing to export more chips to China, Beijing says'
+  url: https://www.washingtontimes.com/news/2026/dec/16/us-willing-export-chips-china-beijing-says-trump-xi-meeting/
+- title: 'Chip Dispatch: Lutnick faces Senate panel as China Nvidia chip probe widens'
+  url: https://chipdispatch.com/articles/lutnick-faces-senate-panel-as-china-nvidia-chip-probe-widens
+- title: 'Benzinga: Micron jumps on Apple deal as S&P 500 fights to stay green for 2026'
+  url: https://www.benzinga.com/markets/market-summary/26/12/64219449/micron-jumps-on-apple-deal-as-sp-500-fights-to-stay-green-for-2026

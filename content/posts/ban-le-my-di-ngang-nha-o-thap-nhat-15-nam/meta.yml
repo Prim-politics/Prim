@@ -1,0 +1,27 @@
+type: article
+publish_at: '2026-12-17T06:00:00Z'
+edition: '2026-12-17'
+hold: false
+pick: false
+analysis: true
+category: market
+rank: 5
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Thẻ số liệu bán lẻ tháng 11, chỉ số NAHB và lợi suất trái phiếu Mỹ
+  en: Key-figure cards on November retail sales, the NAHB index and Treasury yields
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Bộ Thương mại Mỹ, NAHB, Babypips.'
+  en: 'Graphic: Prim. Data: US Commerce Department, NAHB, Babypips.'
+sources:
+- title: 'Quartz: U.S. retail sales hold steady in November as gas prices fall'
+  url: https://qz.com/us-retail-sales-flat-november-gas-prices-holiday-121626
+- title: 'Reuters via Investing.com: US homebuilder sentiment falls to 15-year low in December'
+  url: https://www.investing.com/news/economy-news/us-homebuilder-sentiment-falls-to-15year-low-in-december-5090467
+- title: 'Stock Analysis: Home builder sentiment index falls from 25 to 24'
+  url: https://stockanalysis.com/news/home-builder-sentiment-december-2026/
+- title: 'Babypips: Financial & Forex Market Recap, 16/12/2026'
+  url: https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-16
+- title: 'Chase: Fed raises rates 25 basis points at December meeting'
+  url: https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points
