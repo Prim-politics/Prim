@@ -1,13 +1,5 @@
 [
   {
-    "slug": "ba-ngay-truoc-han-dong-cua-chinh-phu-my-du-luat-19-3",
-    "added": "2026-12-09"
-  },
-  {
-    "slug": "fed-hom-nay-tang-lai-suat-dot-plot-2027",
-    "added": "2026-12-09"
-  },
-  {
     "slug": "fed-tang-lai-suat-4-25-bao-hieu-hai-lan-nua-2027",
     "added": "2026-12-10"
   },
@@ -54,5 +46,13 @@
   {
     "slug": "deepseek-ipo-250-ty-usd-openai-gpt-6-3-astra",
     "added": "2026-12-15"
+  },
+  {
+    "slug": "dow-nasdaq-xoa-sach-muc-tang-2026",
+    "added": "2026-12-16"
+  },
+  {
+    "slug": "nvidia-ngung-giao-chip-cho-trung-quoc",
+    "added": "2026-12-16"
   }
 ]
