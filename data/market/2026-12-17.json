@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-17",
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.196,60",
+      "en": "7,196.60"
+     },
+     "change": {
+      "vi": "+3,19%",
+      "en": "+3.19%"
+     },
+     "note": {
+      "vi": "+222,52 điểm; từ đầu năm ≈+5,2%; tăng mạnh thứ hai trong năm",
+      "en": "+222.52 points; YTD ≈+5.2%; second-best day of the year"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "24.420,18",
+      "en": "24,420.18"
+     },
+     "change": {
+      "vi": "+4,14%",
+      "en": "+4.14%"
+     },
+     "note": {
+      "vi": "+971,68 điểm; từ đầu năm ≈+5,1%; Nvidia +11,75%, Arm +12,77%",
+      "en": "+971.68 points; YTD ≈+5.1%; Nvidia +11.75%, Arm +12.77%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "48.973,79",
+      "en": "48,973.79"
+     },
+     "change": {
+      "vi": "+2,21%",
+      "en": "+2.21%"
+     },
+     "note": {
+      "vi": "+1.057,37 điểm; từ đầu năm ≈+1,9%",
+      "en": "+1,057.37 points; YTD ≈+1.9%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "59.765,96",
+      "en": "59,765.96"
+     },
+     "change": {
+      "vi": "+2,99%",
+      "en": "+2.99%"
+     },
+     "note": {
+      "vi": "Topix +1,80%; Kospi ≈+2,3%",
+      "en": "Topix +1.80%; Kospi ≈+2.3%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "21.872,67",
+      "en": "21,872.67"
+     },
+     "change": {
+      "vi": "−0,38%",
+      "en": "−0.38%"
+     },
+     "note": {
+      "vi": "Mức điểm theo một nguồn; % khớp với nguồn thứ hai",
+      "en": "Level from one source; % matches a second source"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.616,04",
+      "en": "3,616.04"
+     },
+     "change": {
+      "vi": "−0,17%",
+      "en": "−0.17%"
+     },
+     "note": {
+      "vi": "Mức điểm theo một nguồn; % khớp với nguồn thứ hai",
+      "en": "Level from one source; % matches a second source"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "636,48",
+      "en": "636.48"
+     },
+     "change": {
+      "vi": "+1,18%",
+      "en": "+1.18%"
+     },
+     "note": {
+      "vi": "Chấm dứt chuỗi 5 phiên giảm; DAX +1,41%; nhóm chip dẫn đầu",
+      "en": "Ends five-day losing streak; DAX +1.41%; chipmakers led"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, tháng 2)",
+      "en": "Brent crude (ICE, Feb)"
+     },
+     "value": {
+      "vi": "89,66",
+      "en": "89.66"
+     },
+     "change": {
+      "vi": "+4,04%",
+      "en": "+4.04%"
+     },
+     "note": {
+      "vi": "+3,48 USD; tăng mạnh nhất từ đầu tháng 10",
+      "en": "+$3.48; biggest gain since early October"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX, tháng 1)",
+      "en": "WTI crude (NYMEX, Jan)"
+     },
+     "value": {
+      "vi": "81,51",
+      "en": "81.51"
+     },
+     "change": {
+      "vi": "+4,05%",
+      "en": "+4.05%"
+     },
+     "note": {
+      "vi": "+3,17 USD; Iran tấn công ít nhất 8 tàu dầu",
+      "en": "+$3.17; Iran hit at least eight tankers"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng (USD/oz)",
+      "en": "Gold (USD/oz)"
+     },
+     "value": {
+      "vi": "3.693,20",
+      "en": "3,693.20"
+     },
+     "change": {
+      "vi": "+0,99%",
+      "en": "+0.99%"
+     },
+     "note": {
+      "vi": "Giá giao ngay; hợp đồng tương lai ≈3.702",
+      "en": "Spot; futures ≈3,702"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "≈161,51",
+      "en": "≈161.51"
+     },
+     "change": {
+      "vi": "−0,43%",
+      "en": "−0.43%"
+     },
+     "note": {
+      "vi": "BoJ công bố lãi suất trưa 18/12 (giờ VN)",
+      "en": "BoJ decision due midday Tokyo, 18 Dec"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "≈1,0730",
+      "en": "≈1.0730"
+     },
+     "change": {
+      "vi": "+0,55%",
+      "en": "+0.55%"
+     },
+     "note": {
+      "vi": "ECB tăng lãi suất lên 2,75%; DXY ≈106,04",
+      "en": "ECB hiked to 2.75%; DXY ≈106.04"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.717",
+      "en": "25,717"
+     },
+     "change": {
+      "vi": "+10 đồng",
+      "en": "+10 dong"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN 17/12",
+      "en": "SBV central rate 17 Dec"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "vi": "Giá chốt thứ Năm 17/12 (giờ New York); Stoxx 600 và chỉ số châu Á là giá đóng cửa trong ngày theo giờ địa phương. Mức tăng từ đầu năm là ước tính của Prim. Lợi suất TPCP Mỹ 10 năm ≈4,99%. Xăng thường Mỹ (AAA) 3,38 USD/gallon, diesel 5,19 USD/gallon ngày 16/12 (chưa có số 17/12). Bitcoin quanh 46.076 USD. Nguồn: Motley Fool, Kitco, Bloomberg qua Rigzone, Babypips, MLQ.ai, Armenpress, Squawk News, Thị trường Tài chính Tiền tệ.",
+  "en": "Closing prices for Thursday 17 Dec (New York time); the Stoxx 600 and Asian indices are local closes. YTD changes are Prim estimates. US 10-year Treasury yield ≈4.99%. US regular gasoline (AAA) $3.38 a gallon, diesel $5.19 on 16 Dec (17 Dec not yet available). Bitcoin around $46,076. Sources: Motley Fool, Kitco, Bloomberg via Rigzone, Babypips, MLQ.ai, Armenpress, Squawk News, Thi truong Tai chinh Tien te."
+ }
+}

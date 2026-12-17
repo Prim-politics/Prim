@@ -1,0 +1,31 @@
+type: article
+publish_at: '2026-12-18T06:00:00Z'
+edition: '2026-12-18'
+hold: false
+pick: false
+analysis: true
+category: market
+rank: 4
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Thẻ số liệu lãi suất ECB 2,75%, BoE 4%, BoJ dự kiến 1,5%
+  en: 'Data cards: ECB 2.75%, BoE 4%, BoJ expected 1.5%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: ECB, Babypips, Euronews, investingLive.'
+  en: 'Graphic: Prim. Data: ECB, Babypips, Euronews, investingLive.'
+sources:
+- title: 'ECB: Monetary policy decisions, 17/12/2026'
+  url: https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html
+- title: 'Babypips: ECB raises deposit rate to 2.75%'
+  url: https://www.babypips.com/news/headline-ecb-rate-decision-december-2026-rate-hike-lagarde
+- title: 'AP via ClickOnDetroit: ECB raises rates by a quarter point'
+  url: https://www.clickondetroit.com/business/2026/12/17/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-from-iran-war/
+- title: 'Euronews: The Bank of England holds 4% interest rate in surprise move'
+  url: https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move
+- title: 'StockAnalysis: Bank of England holds rates at 4% as four members vote for an increase'
+  url: https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/
+- title: 'investingLive: Economic calendar in Asia, 18/12/2026 – BoJ rate hike expected'
+  url: https://investinglive.com/central-banks/economic-calendar-in-asia-december-18-2026-bank-of-japan-rate-hike-expected/
+- title: 'Nikkei Asia: Bank of Japan chief signals strong chance of December rate hike'
+  url: https://asia.nikkei.com/economy/bank-of-japan/bank-of-japan-chief-signals-strong-chance-of-december-rate-hike

@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-18T06:00:00Z'
+edition: '2026-12-18'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 12
+read_minutes: 1
+sources:
+- title: 'CBS News: Zelenskyy says Trump''s claim Ukraine doesn''t want peace is "nonsense"'
+  url: https://www.cbsnews.com/news/zelenskyy-trump-russia-ukraine-war-putin-peace/
+- title: 'News Minimalist: Ukraine ready for compromise, but Russia blocks peace talks'
+  url: https://www.newsminimalist.com/articles/ukraine-ready-for-compromise-but-russia-blocks-peace-talks-says-foreign-ministry-817c6288

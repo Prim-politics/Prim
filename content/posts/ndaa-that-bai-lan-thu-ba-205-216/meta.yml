@@ -1,0 +1,21 @@
+type: article
+publish_at: '2026-12-18T06:00:00Z'
+edition: '2026-12-18'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 6
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: NDAA thất bại 205–216'
+  en: 'Data cards: NDAA fails 205-216'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Roll Call, GlobeTV.'
+  en: 'Graphic: Prim. Data: Roll Call, GlobeTV.'
+sources:
+- title: 'Roll Call: NDAA is knocked down again in the House'
+  url: https://www.rollcall.com/2026/12/17/ndaa-is-knocked-down-again-in-the-house
+- title: 'GlobeTV: US House rejects $1.15 trillion defense bill for third time'
+  url: https://globetv.app/news/us-house-rejects-115-trillion-defense-bill-for-third-time-risking-first-ndaa-failure-since-1961-6b2393c3c055b

@@ -1,0 +1,34 @@
+type: article
+publish_at: '2026-12-18T06:00:00Z'
+edition: '2026-12-18'
+hold: false
+pick: true
+analysis: false
+category: market
+rank: 1
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ mức tăng của Arm, Nvidia, Alphabet, Microsoft và ba chỉ số Mỹ ngày 17/12
+  en: Chart of gains in Arm, Nvidia, Alphabet, Microsoft and three US indices on 17 December
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Motley Fool, Kitco.'
+  en: 'Graphic: Prim. Data: Motley Fool, Kitco.'
+low_reliability:
+  vi: Thương vụ chip 17 tỷ USD của Anthropic hiện chỉ dựa trên nguồn tin giấu tên của Bloomberg, chưa được các bên xác nhận. Thông tin hợp tác Arm–Anthropic mới có một nguồn.
+  en: Anthropic's $17 billion chip deal rests on unnamed sources cited by Bloomberg and has not been confirmed by the companies. The Arm–Anthropic collaboration comes from a single source.
+sources:
+- title: 'Motley Fool: Stocks surge as Nvidia jumps nearly 12%'
+  url: https://fool.com/coverage/stock-market-today/2026/12/17/stock-market-today-dec-17-stocks-surge-as-nvidia-jumps-nearly-12-is-wall-street-s-ai-sell-off-over
+- title: 'Kitco: Gold and silver rebound as U.S. dollar eases'
+  url: https://www.kitco.com/news/article/2026-12-17/gold-and-silver-rebound-us-dollar-eases-wall-street-surges-despite-elevated
+- title: 'Babypips: Financial & Forex Market Recap, 17/12/2026'
+  url: https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17
+- title: 'Yahoo Finance (Bloomberg): Anthropic in talks to buy $17 billion in Nvidia chips'
+  url: https://finance.yahoo.com/markets/stocks/article/anthropic-in-talks-to-buy-17-billion-in-nvidia-chips-171327710.html
+- title: 'The Star (Bloomberg): Goldman, Apollo in talks for Anthropic''s $17 billion chip financing'
+  url: https://www.thestar.com.my/tech/tech-news/2026/12/17/goldman-apollo-in-talks-for-anthropic039s-17-billion-chip-financing-bloomberg-news-reports
+- title: 'StockAnalysis: Micron revenue grows 366% to $63.6B, shares fall after hours'
+  url: https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat
+- title: 'Seoul Economic Daily: Micron beats estimates but shares slide'
+  url: https://en.sedaily.com/world/2026/12/18/micron-beats-estimates-but-shares-slide-as-investors-want

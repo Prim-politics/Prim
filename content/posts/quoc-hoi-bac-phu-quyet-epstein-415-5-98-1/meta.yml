@@ -1,0 +1,25 @@
+type: article
+publish_at: '2026-12-18T06:00:00Z'
+edition: '2026-12-18'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 3
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: Hạ viện 415–5, Thượng viện 98–1'
+  en: 'Data cards: House 415-5, Senate 98-1'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Al Jazeera, Fox News, C-SPAN.'
+  en: 'Graphic: Prim. Data: Al Jazeera, Fox News, C-SPAN.'
+sources:
+- title: 'Al Jazeera: Congress overrides Trump''s Epstein files veto: What happens next?'
+  url: https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next
+- title: 'Fox News: Senate overrides Trump''s Epstein files veto, Tuberville casts lone no vote'
+  url: https://www.foxnews.com/politics/senate-overrides-trumps-epstein-files-veto-tuberville-casts-lone-no-vote
+- title: 'C-SPAN: Senate joins House in overturning Epstein files bill veto, 98-1'
+  url: https://www.c-span.org/clip/us-senate/senate-joins-house-in-overturning-president-trumps-epstein-files-bill-veto-98-1/5212860
+- title: 'CNBC: Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge'
+  url: https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html

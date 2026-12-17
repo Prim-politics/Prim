@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-18T06:00:00Z'
+edition: '2026-12-18'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 11
+read_minutes: 1
+sources:
+- title: 'StockAnalysis: Micron revenue grows 366% to $63.6B, shares fall after hours'
+  url: https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat
+- title: 'Seoul Economic Daily: Micron beats estimates but shares slide'
+  url: https://en.sedaily.com/world/2026/12/18/micron-beats-estimates-but-shares-slide-as-investors-want

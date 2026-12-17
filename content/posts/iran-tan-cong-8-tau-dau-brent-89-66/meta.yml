@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-18T06:00:00Z'
+edition: '2026-12-18'
+hold: false
+pick: true
+analysis: false
+category: market
+rank: 2
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ giá dầu Brent các phiên từ 8/12 đến 17/12, lên 89,66 USD
+  en: Chart of Brent prices from 8 to 17 December, rising to $89.66
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Bloomberg qua Rigzone, bảng thị trường Prim.'
+  en: 'Graphic: Prim. Data: Bloomberg via Rigzone, Prim market tables.'
+low_reliability:
+  vi: Tuyên bố của IRGC về bốn tàu nổ và trúng thủy lôi chưa được kiểm chứng độc lập. Việc Houthi đứng sau vụ tàu Lilac chìm mới là khả năng Reuters nêu, chưa ai nhận.
+  en: The IRGC's claim that four tankers exploded or hit mines has not been independently verified. Houthi involvement in the sinking of the Lilac is only a possibility raised by Reuters; no one has claimed it.
+sources:
+- title: 'Rigzone (Bloomberg): Oil surges as Iran intensifies attacks'
+  url: https://www.rigzone.com/news/wire/oil_surges_as_iran_intensifies_attacks-17-dec-2026-185345-article/
+- title: 'Al Jazeera: Iran attacks most tankers in single day since start of war'
+  url: https://aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war
+- title: 'The Defense Post: Iran''s Guards declare new phase of control over Hormuz shipping'
+  url: https://thedefensepost.com/2026/12/17/iran-new-phase-control-hormuz/
+- title: 'Babypips: Financial & Forex Market Recap, 17/12/2026'
+  url: https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-17
+- title: 'Kitco: Gold and silver rebound as U.S. dollar eases'
+  url: https://www.kitco.com/news/article/2026-12-17/gold-and-silver-rebound-us-dollar-eases-wall-street-surges-despite-elevated
+- title: 'AAA: Gas prices'
+  url: https://gasprices.aaa.com/?fuel=Regular

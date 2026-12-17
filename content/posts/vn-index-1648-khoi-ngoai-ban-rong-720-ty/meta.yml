@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-18T06:00:00Z'
+edition: '2026-12-18'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 15
+read_minutes: 1
+sources:
+- title: 'Vietnam.vn: VN-Index lùi về 1.648,63 điểm phiên 17/12'
+  url: https://www.vietnam.vn/vn-index-lui-ve-1-648-63-diem-phien-17-12-khoi-ngoai-ban-rong-gan-720-ty-dong-tren-ba-san
+- title: 'Thời báo Ngân hàng: VN-Index thủng mốc 1.650 điểm'
+  url: https://thoibaonganhang.vn/vn-index-thung-moc-1650-diem-dong-tien-tim-den-ngan-hang-nho-192342.html
+- title: 'Thị trường Tài chính Tiền tệ: Ngày 17/12 tỷ giá trung tâm tăng 10 đồng'
+  url: https://thitruongtaichinhtiente.vn/ngay-17-12-ty-gia-trung-tam-tang-10-dong-87811.html
