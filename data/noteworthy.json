@@ -1,13 +1,5 @@
 [
   {
-    "slug": "fed-tang-lai-suat-4-25-bao-hieu-hai-lan-nua-2027",
-    "added": "2026-12-10"
-  },
-  {
-    "slug": "ngan-sach-my-ha-vien-344-74-thuong-vien-be-tac",
-    "added": "2026-12-10"
-  },
-  {
     "slug": "nscale-tam-dung-trung-tam-du-lieu-cho-anthropic",
     "added": "2026-12-11"
   },
@@ -54,5 +46,13 @@
   {
     "slug": "nvidia-ngung-giao-chip-cho-trung-quoc",
     "added": "2026-12-16"
+  },
+  {
+    "slug": "iran-noi-4-tau-dau-chay-o-hormuz-brent-86",
+    "added": "2026-12-17"
+  },
+  {
+    "slug": "pho-wall-hoi-phuc-chip-dan-dau-micron-apple",
+    "added": "2026-12-17"
   }
 ]
