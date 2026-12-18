@@ -1,0 +1,27 @@
+type: article
+publish_at: '2026-12-19T06:00:00Z'
+edition: '2026-12-19'
+hold: false
+pick: true
+analysis: true
+category: market
+rank: 2
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ lãi suất điều hành của Fed, BoE, ECB và BoJ sau tuần 14–18/12
+  en: Chart of Fed, BoE, ECB and BoJ policy rates after the week of 14–18 December
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: BoJ qua StockAnalysis, MLQ.ai; Reuters.'
+  en: 'Graphic: Prim. Data: BoJ via StockAnalysis, MLQ.ai; Reuters.'
+sources:
+- title: 'StockAnalysis: Bank of Japan lifts rates to 31-year high of 1.5%'
+  url: https://stockanalysis.com/news/boj-raises-rates-december-2026/
+- title: 'MLQ.ai: Bank of Japan raises rates to 1.5% in 7-2 vote and signals more hikes'
+  url: https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/
+- title: 'Babypips: BOJ hiked to 1.50% as expected, Ueda mum on further tightening'
+  url: https://www.babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18
+- title: 'Business Recorder (Reuters): Yen holds ground as BOJ delivers expected hike'
+  url: https://www.brecorder.com/news/40454234/yen-holds-ground-as-boj-delivers-expected-hike-dollar-eyes-best-run-since-2023
+- title: 'MLQ.ai: European stocks close up 1.2%'
+  url: https://mlq.ai/news/european-stocks-close-up-12-as-chip-stocks-recover-and-wall-street-rallies/

@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-19T06:00:00Z'
+edition: '2026-12-19'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 5
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: Brent 90,01 USD, WTI 81,25 USD, xăng AAA 3,37 USD, diesel 5,15 USD'
+  en: 'Data cards: Brent $90.01, WTI $81.25, AAA gasoline $3.37, diesel $5.15'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Reuters qua EnergyNow, AAA qua FITSNews.'
+  en: 'Graphic: Prim. Data: Reuters via EnergyNow, AAA via FITSNews.'
+low_reliability:
+  vi: Con số ít nhất 8 tàu dầu bị tấn công trong 24 giờ dựa trên nguồn an ninh hàng hải giấu tên; UKMTO chỉ xác nhận một vụ. Các tuyên bố về thủy lôi của IRGC chưa được kiểm chứng độc lập.
+  en: The count of at least eight tankers hit in 24 hours rests on unnamed maritime security sources; UKMTO confirmed only one strike. IRGC claims about mines have not been independently verified.
+sources:
+- title: 'EnergyNow: Oil prices rebound more than 5% this week; WTI closes at $81.25, Brent at $90.01'
+  url: https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/
+- title: 'Eurasia Business News: Market wrap 18/12/2026'
+  url: https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide
+- title: 'The Defense Post: Tanker attacks hit one-day high'
+  url: https://thedefensepost.com/2026/12/18/iran-eight-oil-tankers/
+- title: 'FITSNews: Gas prices continue plummeting ahead of Christmas travel'
+  url: https://www.fitsnews.com/2026/12/18/gas-prices-continue-plummeting-ahead-of-christmas-travel/
+- title: 'Gas Price Today: U.S. diesel average'
+  url: https://gas-price-today.com/diesel/
+- title: 'AAA: Gas prices'
+  url: https://gasprices.aaa.com/

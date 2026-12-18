@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-19T06:00:00Z'
+edition: '2026-12-19'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 11
+read_minutes: 1
+sources:
+- title: 'VietnamPlus: Chốt tuần giảm điểm, khối ngoại trở lại mua ròng'
+  url: https://www.vietnamplus.vn/chot-tuan-giam-diem-khoi-ngoai-tro-lai-mua-rong-loat-co-phieu-lon-post1155451.vnp
+- title: 'Index.vn: VN-Index hôm nay 18/12 đảo chiều cuối phiên'
+  url: https://index.vn/tin-tuc/vn-index-hom-nay-18-12-dao-chieu-cuoi-phien-giam-5-3-diem
+- title: 'Thời báo Ngân hàng: Sáng 18/12, NHNN niêm yết tỷ giá trung tâm 25.725 đồng'
+  url: https://thoibaonganhang.vn/sang-1812-nhnn-niem-yet-ty-gia-trung-tam-o-muc-25725-dong-192360.html

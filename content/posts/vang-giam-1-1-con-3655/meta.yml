@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-19T06:00:00Z'
+edition: '2026-12-19'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 13
+read_minutes: 1
+low_reliability:
+  vi: Giá vàng, bạc và tiền số cuối phiên chỉ có một nguồn tổng hợp, chưa có giá chốt chính thức.
+  en: Late-session gold, silver and crypto prices come from a single aggregator; official settlement prices are not yet available.
+sources:
+- title: 'Eurasia Business News: Market wrap 18/12/2026'
+  url: https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide
+- title: 'Motley Fool: Stock market today, 18/12/2026'
+  url: https://fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement

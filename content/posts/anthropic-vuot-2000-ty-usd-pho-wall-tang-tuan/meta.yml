@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-19T06:00:00Z'
+edition: '2026-12-19'
+hold: false
+pick: true
+analysis: false
+category: market
+rank: 1
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ % thay đổi của Anthropic, Tesla, Microsoft, Apple, Nvidia, Nasdaq, S&P 500 và Micron ngày 18/12
+  en: Chart of percentage changes in Anthropic, Tesla, Microsoft, Apple, Nvidia, the Nasdaq, the S&P 500 and Micron on 18 December
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Motley Fool, Yahoo Finance.'
+  en: 'Graphic: Prim. Data: Motley Fool, Yahoo Finance.'
+low_reliability:
+  vi: Ước tính khoảng 12,7 tỷ USD lực mua thụ động của JPMorgan chỉ có một nguồn. Lịch mở khóa cổ phiếu Anthropic chưa khớp giữa các nguồn.
+  en: JPMorgan's estimate of about $12.7 billion in passive buying comes from a single source. Sources disagree on the timing of Anthropic's share lockup expiries.
+sources:
+- title: 'Yahoo Finance: Stock market today, 18/12/2026'
+  url: https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html
+- title: 'Motley Fool: Apple rises on Micron memory chip supply agreement'
+  url: https://fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement
+- title: 'Eurasia Business News: Dow and S&P 500 extend gains as Nasdaq climbs'
+  url: https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide
+- title: 'Unbiased Headlines: Anthropic closes at record $155.07'
+  url: https://unbiasedheadlines.com/article/anthropic-closes-at-record-15507-above-2-trillion-in-market-value-ahead
+- title: 'Beinsure: Anthropic stock jumps 12.8% as market cap tops $2 trillion'
+  url: https://beinsure.com/news/anthropic-stock-jumps-as-market-value-surpasses-2tn/

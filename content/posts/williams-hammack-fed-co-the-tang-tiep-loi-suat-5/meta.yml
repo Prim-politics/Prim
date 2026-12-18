@@ -1,0 +1,25 @@
+type: article
+publish_at: '2026-12-19T06:00:00Z'
+edition: '2026-12-19'
+hold: false
+pick: false
+analysis: true
+category: market
+rank: 4
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu lãi suất Mỹ: quỹ liên bang 4–4,25%, lợi suất 10 năm 4,99%'
+  en: 'US rates data cards: fed funds 4–4.25%, 10-year yield 4.99%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Reuters, Tradeweb.'
+  en: 'Graphic: Prim. Data: Reuters, Tradeweb.'
+sources:
+- title: 'Reuters via Hawaii Tribune-Herald: Fed officials united on inflation fight'
+  url: https://www.hawaiitribune-herald.com/2026/12/18/nation-world-news/fed-officials-united-on-inflation-fight-but-keeping-rate-view-cards-close/
+- title: 'Yahoo Finance: Stock market today, 18/12/2026'
+  url: https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html
+- title: 'Fortune: Top Fed official warns of an ''inflationary mindset'''
+  url: https://fortune.com/2026/12/18/fed-rate-hikes-outlook-inflationary-mindset-wage-price-spiral-consumer-psychology/
+- title: 'Eurasia Business News: Market wrap 18/12/2026'
+  url: https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide

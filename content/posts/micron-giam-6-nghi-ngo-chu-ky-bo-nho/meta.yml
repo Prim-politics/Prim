@@ -1,0 +1,27 @@
+type: article
+publish_at: '2026-12-19T06:00:00Z'
+edition: '2026-12-19'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 6
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu Micron: doanh thu 63,6 tỷ USD, dự báo 68 tỷ USD, cổ phiếu −6,22%, hợp đồng Apple 8,5 tỷ USD'
+  en: 'Micron data cards: revenue $63.6bn, guidance $68bn, shares −6.22%, $8.5bn Apple deal'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: StockAnalysis, Yahoo Finance, Motley Fool.'
+  en: 'Graphic: Prim. Data: StockAnalysis, Yahoo Finance, Motley Fool.'
+sources:
+- title: 'Yahoo Finance: Stock market today, 18/12/2026'
+  url: https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html
+- title: 'StockAnalysis: Micron revenue grows 366% to $63.6B'
+  url: https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat
+- title: 'Eurasia Business News: Market wrap 18/12/2026'
+  url: https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide
+- title: 'Motley Fool: Apple rises on Micron memory chip supply agreement'
+  url: https://fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-apple-rises-on-micron-memory-chip-supply-agreement
+- title: 'Virginia Business: Micron, Apple expand partnership with $8.5B deal'
+  url: https://virginiabusiness.com/micron-and-apple-expand-us-memory-chip-partnership-with-8-5-billion-deal/

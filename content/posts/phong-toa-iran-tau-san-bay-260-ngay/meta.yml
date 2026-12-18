@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-19T06:00:00Z'
+edition: '2026-12-19'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 15
+read_minutes: 1
+low_reliability:
+  vi: Số tàu bị tấn công và chi phí phong tỏa là ước tính của các chuyên gia được Al Jazeera dẫn, chưa có số chính thức.
+  en: The number of ships attacked and the cost of the blockade are estimates by analysts quoted by Al Jazeera, not official figures.
+sources:
+- title: 'Al Jazeera: How long can US hold out in Hormuz as Iran pushes back against blockade?'
+  url: https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade
+- title: 'Just Security: Early Edition, 18/12/2026'
+  url: https://www.justsecurity.org/179779/early-edition-december-18-2026/

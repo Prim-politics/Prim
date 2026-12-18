@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-19T06:00:00Z'
+edition: '2026-12-19'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 14
+read_minutes: 1
+low_reliability:
+  vi: Các số liệu này hiện chỉ có một nguồn tổng hợp; Prim chưa đối chiếu được với thông cáo gốc.
+  en: These figures currently come from a single aggregator; Prim has not checked them against the original releases.
+sources:
+- title: 'Eurasia Business News: Market wrap 18/12/2026'
+  url: https://eurasiabusinessnews.com/2026/12/18/stock-market-today-december-18-2026-dow-and-sp-500-extend-gains-as-nasdaq-climbs-despite-micron-slide
+- title: 'InvestingLive: US December UMich prelim consumer sentiment 55.7'
+  url: https://investinglive.com/news/us-december-umich-prelim-consumer-sentiment-vs-53-0-expected/

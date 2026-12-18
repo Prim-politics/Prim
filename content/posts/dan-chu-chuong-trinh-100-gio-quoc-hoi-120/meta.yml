@@ -1,0 +1,25 @@
+type: article
+publish_at: '2026-12-19T06:00:00Z'
+edition: '2026-12-19'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 3
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: Hạ viện 260–175, Thượng viện 56–44, ngưỡng bác phủ quyết 290/67'
+  en: 'Data cards: House 260–175, Senate 56–44, veto override thresholds 290/67'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AP, PolitiFact qua PBS NewsHour.'
+  en: 'Graphic: Prim. Data: AP, PolitiFact via PBS NewsHour.'
+sources:
+- title: 'AP via News4JAX: Jeffries unveils agenda for the first 100 hours of the new Congress'
+  url: https://news4jax.com/news/politics/2026/12/18/democratic-leader-jeffries-unveils-agenda-for-the-first-100-hours-of-the-new-congress
+- title: 'PBS NewsHour (PolitiFact): What to expect from the 120th Congress'
+  url: https://www.pbs.org/newshour/politics/what-to-expect-from-the-120th-congress-starting-in-january-led-by-democrats
+- title: 'NPR: Congress overrides Trump''s veto over Epstein bill'
+  url: https://www.npr.org/2026/12/18/nx-s1-6082804/congress-overrides-trumps-veto-over-epstein-bill
+- title: 'Al Jazeera: How long can US hold out in Hormuz?'
+  url: https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade
