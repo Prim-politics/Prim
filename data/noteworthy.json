@@ -1,13 +1,5 @@
 [
   {
-    "slug": "nscale-tam-dung-trung-tam-du-lieu-cho-anthropic",
-    "added": "2026-12-11"
-  },
-  {
-    "slug": "pho-wall-mat-3-phan-tram-cpi-va-noi-lo-von-ai",
-    "added": "2026-12-11"
-  },
-  {
     "slug": "brent-84-77-thap-nhat-tu-thang-8-ky-vong-ha-nhiet-iran",
     "added": "2026-12-12"
   },
@@ -54,5 +46,13 @@
   {
     "slug": "pho-wall-hoi-phuc-chip-dan-dau-micron-apple",
     "added": "2026-12-17"
+  },
+  {
+    "slug": "iran-tan-cong-8-tau-dau-brent-89-66",
+    "added": "2026-12-18"
+  },
+  {
+    "slug": "pho-wall-tang-3-2-nvidia-12-anthropic-17-ty",
+    "added": "2026-12-18"
   }
 ]
