@@ -1,0 +1,27 @@
+type: article
+publish_at: '2026-12-20T06:00:00Z'
+edition: '2026-12-20'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 5
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ cột giá diesel Mỹ theo các mốc thời gian
+  en: Bar chart of US diesel prices at several points in time
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AAA.'
+  en: 'Graphic: Prim. Data: AAA.'
+sources:
+- title: 'AAA: Gas prices – national average'
+  url: https://gasprices.aaa.com/
+- title: 'AAA: As holiday road trips begin, travelers find relief at the pump'
+  url: https://gasprices.aaa.com/as-holiday-road-trips-begin-travelers-find-relief-at-the-pump/
+- title: 'Viewstorys: Gas prices December 2026 – average falls to $3.36'
+  url: https://www.viewstorys.com/2026/12/gas-prices-december-2026-average-falls.html
+- title: 'FleetOwner: Diesel prices drop nationwide, but oil market uncertainty clouds 2027 outlook'
+  url: https://www.fleetowner.com/emissions-efficiency/news/55425478/weekly-diesel-and-gas-prices-drop-as-eia-projects-lower-oil-costs-in-2027
+- title: 'Yahoo (UPI): Senate passes first farm bill since 2018'
+  url: https://www.yahoo.com/news/politics/articles/senate-passes-first-farm-bill-182329693.html

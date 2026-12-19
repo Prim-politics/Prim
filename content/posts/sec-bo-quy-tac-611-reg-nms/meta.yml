@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-20T06:00:00Z'
+edition: '2026-12-20'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 12
+read_minutes: 1
+sources:
+- title: 'MLQ.ai: SEC rescinds 2005 Reg NMS trade-through rule 611 and locked-market rule 610(e)'
+  url: https://mlq.ai/news/sec-rescinds-2005-reg-nms-trade-through-rule-611-and-locked-market-rule-610e
+- title: 'Cryptonews: SEC adopts repeal of US stock order protection rule'
+  url: https://cryptonews.net/news/legal/33922321/
+- title: 'Traders Magazine: SEC rescinds Regulation NMS Rules 611 and 610(e)'
+  url: https://www.tradersmagazine.com/xtra/sec-rescinds-regulation-nms-rules-611-and-610e/

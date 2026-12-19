@@ -1,0 +1,28 @@
+type: article
+publish_at: '2026-12-20T06:00:00Z'
+edition: '2026-12-20'
+hold: false
+pick: false
+analysis: true
+category: tech
+rank: 3
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Thẻ số liệu về cảnh báo an toàn AI và chi phí tấn công mạng
+  en: Number cards on the AI safety warning and the cost of cyberattacks
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Times of Israel, WSJ qua IANS.'
+  en: 'Graphic: Prim. Data: Times of Israel, WSJ via IANS.'
+low_reliability:
+  vi: Phần về doanh nghiệp quay lại dùng giấy dựa trên bài WSJ được một hãng tin dẫn lại; Prim chưa đọc được bài gốc.
+  en: The section on firms returning to paper relies on a WSJ report relayed by a news agency; Prim has not read the original.
+sources:
+- title: 'Times of Israel: Leading Google AI researcher resigns, warns tech industry risks an ''AI Chernobyl'''
+  url: https://www.timesofisrael.com/leading-google-ai-researcher-resigns-warns-tech-industry-risks-an-ai-chernobyl/
+- title: 'Yahoo Tech: Second Google engineer quits and warns of ''AI Chernobyl'''
+  url: https://tech.yahoo.com/ai/articles/second-google-engineer-quits-warns-170820458.html
+- title: 'AOL: Leading Google AI researcher resigns, warning of ''AI Chernobyl'' and calling for slowdown'
+  url: https://www.aol.com/articles/lead-google-ai-researcher-resigns-193705000.html
+- title: 'Morung Express (IANS, dẫn WSJ): Cyberattacks drive US firms back to paper'
+  url: https://www.morungexpress.com/cyberattacks-drive-us-firms-back-to-paper

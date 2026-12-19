@@ -1,0 +1,25 @@
+type: article
+publish_at: '2026-12-20T06:00:00Z'
+edition: '2026-12-20'
+hold: false
+pick: false
+analysis: true
+category: market
+rank: 4
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian các sự kiện kinh tế tuần 21–25/12
+  en: Timeline of economic events for the week of 21–25 December
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Newsquawk, Schaeffer''s.'
+  en: 'Graphic: Prim. Data: Newsquawk, Schaeffer''s.'
+sources:
+- title: 'Newsquawk: Week in Focus 21st–24th December 2026'
+  url: https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc
+- title: 'Schaeffer''s: The Week Ahead – Inflation, GDP data close out Christmas week'
+  url: https://www.schaeffersresearch.com/content/news/2026/12/17/the-week-ahead-inflation-gdp-data-close-out-christmas-week
+- title: 'LiteFinance: Weekly economic calendar 21.12.2026–27.12.2026'
+  url: https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/
+- title: 'CEO Economy: Markets wrap, 18/12/2026'
+  url: https://ceoeconomy.com/article/markets-wrap-2026-12-18

@@ -1,0 +1,25 @@
+type: article
+publish_at: '2026-12-20T06:00:00Z'
+edition: '2026-12-20'
+hold: false
+pick: true
+analysis: true
+category: geo
+rank: 2
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu quan hệ Mỹ – Hàn: quân đồn trú, thâm hụt, phí đồn trú, chi quốc phòng'
+  en: 'Number cards on US–South Korea ties: troops, deficit, basing costs, defence spending'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AP, Cục Thống kê Mỹ.'
+  en: 'Graphic: Prim. Data: AP, US Census Bureau.'
+sources:
+- title: 'Gulf News (AP): Trump threatens to withdraw US troops from South Korea, plans Kim Jong Un meeting in 2027'
+  url: https://gulfnews.com/world/americas/trump-threatens-to-withdraw-us-troops-from-south-korea-plans-kim-jong-un-meeting-in-2027-1.500789230
+- title: 'Euronews: Trump threatens to withdraw US troops from South Korea over trade and defence costs'
+  url: https://www.euronews.com/2026/12/19/trump-threatens-to-withdraw-us-troops-from-south-korea-over-trade-and-defence-costs
+- title: 'Fox News: Trump threatens to pull US troops from South Korea over trade deficit'
+  url: https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs
+- title: 'CNBC: Trump presses South Korea on trade gap, troop costs at summit'
+  url: https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html

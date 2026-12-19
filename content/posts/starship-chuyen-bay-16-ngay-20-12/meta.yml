@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-20T06:00:00Z'
+edition: '2026-12-20'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 14
+read_minutes: 1
+sources:
+- title: 'SpacePolicyOnline: SpaceX Starship Flight 16, 20/12/2026'
+  url: https://spacepolicyonline.com/events/spacex-starship-ift-16-dec-20-2026-starbase-tx-window-opens-400-pm-et/
+- title: 'Fox Weather: Starship Flight 16 countdown heats up'
+  url: https://www.foxweather.com/earth-space/starship-flight-16-countdown-spacex-rapid-turnaround-texas-kalshi
+- title: 'Advanced Television: Next Starship launch on Dec 20?'
+  url: https://www.advanced-television.com/2026/12/14/next-starship-launch-on-dec-20/

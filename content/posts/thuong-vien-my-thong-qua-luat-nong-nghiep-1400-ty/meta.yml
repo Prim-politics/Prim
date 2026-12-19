@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-20T06:00:00Z'
+edition: '2026-12-20'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 13
+read_minutes: 1
+sources:
+- title: 'Yahoo (UPI): Senate passes first farm bill since 2018; pauses SNAP cuts'
+  url: https://www.yahoo.com/news/politics/articles/senate-passes-first-farm-bill-182329693.html
+- title: 'Yahoo News: Senate passes $1.4 trillion farm bill delaying SNAP cuts until 2030'
+  url: https://www.yahoo.com/news/politics/articles/senate-passes-1-4-trillion-154814190.html
+- title: 'WAGM: Senate passes 5-year farm bill, sending it to Trump'
+  url: https://www.wagmtv.com/2026/12/18/senate-passes-5-year-farm-bill-heres-what-it-means-snap-recipients/?outputType=amp

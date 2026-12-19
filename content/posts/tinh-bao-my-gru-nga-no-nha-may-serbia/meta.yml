@@ -1,0 +1,28 @@
+type: article
+publish_at: '2026-12-20T06:00:00Z'
+edition: '2026-12-20'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 6
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: Thẻ số liệu về vụ nổ nhà máy thuốc nổ ở Serbia
+  en: Number cards on the explosives plant blasts in Serbia
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: NYT, IISS.'
+  en: 'Graphic: Prim. Data: NYT, IISS.'
+low_reliability:
+  vi: Đánh giá của tình báo Mỹ đến từ nguồn giấu tên qua NYT, chưa được công bố chính thức; số người chết khác nhau giữa các hãng.
+  en: The US intelligence assessment comes from anonymous sources via the NYT and has not been made public; death tolls differ between outlets.
+sources:
+- title: 'Kyiv Independent: US intelligence believes Russian spies behind massive blasts at Serbian defense plant, sources tell NYT'
+  url: https://kyivindependent.com/us-intelligence-believes-russian-spies-behind-massive-blasts-at-serbian-defense-plant-sources-tell-nyt
+- title: 'Arab News: US believes Russia was behind Serbia explosives factory blast – NY Times'
+  url: https://www.arabnews.com/world/us-believes-russia-was-behind-serbia-explosives-factory-blast-ny-times-3017112
+- title: 'Newscord: US intelligence assesses Russia''s GRU was responsible for Serbian factory blasts – 7 outlets compared'
+  url: https://newscord.org/article/us-intelligence-assesses-russias-gru-was-responsible-for-serbian-factory-blasts--Story_20261219_USIsSaidtoBlameRussi25336e95
+- title: 'Ukrainska Pravda: US intelligence blames Russia''s GRU for detonation at Serbian explosives plant'
+  url: https://www.pravda.com.ua/eng/news/2026/12/19/8068537/
