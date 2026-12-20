@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-21T06:00:00Z'
+edition: '2026-12-21'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 11
+read_minutes: 1
+sources:
+- title: 'Yahoo News (The Hill): Senate wraps 2026 session with late-night votes'
+  url: https://www.yahoo.com/news/politics/articles/senate-wraps-2026-session-night-110000623.html
+- title: 'Fox News: Senate overnight scramble ends with historic Pentagon setback'
+  url: https://www.foxnews.com/politics/senate-overnight-scramble-ends-historic-pentagon-setback-last-minute-wins-trump
+low_reliability:
+  vi: Tin này chỉ có một nguồn thứ cấp, độ tin cậy chưa cao.
+  en: This story relies on a single secondary source and is not yet verified.

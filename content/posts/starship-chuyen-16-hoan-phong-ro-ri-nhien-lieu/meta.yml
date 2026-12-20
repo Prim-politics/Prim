@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-21T06:00:00Z'
+edition: '2026-12-21'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 13
+read_minutes: 1
+sources:
+- title: 'Seeking Alpha: SpaceX scrubs Starship Flight 16 after ground system propellant leak'
+  url: https://seekingalpha.com/news/4684877-spacex-scrubs-starship-flight-16-after-ground-system-propellant-leak
+- title: 'Space.com: Abort! SpaceX scrubs Starship Flight 16 launch due to pad fuel leak'
+  url: https://www.space.com/space-exploration/launches-spacecraft/spacex-aborts-starship-flight-16-launch-due-to-pad-fuel-leak-video
+- title: 'Spaceflight Now: SpaceX attempts full rocket recovery with Starship Flight 16'
+  url: https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/

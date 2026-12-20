@@ -1,0 +1,15 @@
+type: brief
+publish_at: '2026-12-21T06:00:00Z'
+edition: '2026-12-21'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 14
+read_minutes: 1
+sources:
+- title: 'MindPattern (citing WSJ): OpenAI moved its safety teams back under research chief Mark Chen'
+  url: https://mindpattern.ai/s/2026-12-20-openai-moved-its-safety-teams-back-under-research-chief-mark-chen-undoing-its-july-re
+low_reliability:
+  vi: Tin này chỉ có một nguồn thứ cấp, độ tin cậy chưa cao.
+  en: This story relies on a single secondary source and is not yet verified.

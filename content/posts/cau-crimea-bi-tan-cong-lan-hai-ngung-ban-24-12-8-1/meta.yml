@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-21T06:00:00Z'
+edition: '2026-12-21'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 4
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ các khung ngừng bắn được đề xuất từ 23/12 đến 8/1
+  en: Chart of proposed ceasefire windows from 23 December to 8 January
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: NV, Radio Svoboda.'
+  en: 'Graphic: Prim. Data: NV, Radio Svoboda.'
+low_reliability:
+  vi: Số drone, tên lửa và thương vong do quan chức Nga hoặc Ukraine công bố, chưa được kiểm chứng độc lập; tin kho dầu Kerch trúng đòn chỉ từ mạng xã hội Nga.
+  en: Figures for drones, missiles and casualties come from Russian or Ukrainian officials and are not independently verified; the Kerch oil depot report comes only from Russian social media.
+sources:
+- title: 'RBC-Ukraine: Ukraine attacks Crimean Bridge on December 20, traffic suspended'
+  url: https://newsukraine.rbc.ua/news/russian-occupation-authorities-confirm-attack-1797750723.html
+- title: 'Óskar Hallgrímsson: Ukraine desk note, 20/12/2026'
+  url: https://oskarhallgrimsson.substack.com/p/ukraine-desk-note-20-december-2026
+- title: 'NV: Russia is preparing statement on possible Dec. 25 Christmas ceasefire'
+  url: https://english.nv.ua/nation/christmas-2026-truce-russia-preparing-ceasefire-statement-50667890.html
+- title: 'Yahoo News: Kremlin says no new Ukraine peace talks are planned before 2027'
+  url: https://www.yahoo.com/news/politics/articles/kremlin-says-no-ukraine-peace-193635735.html
+- title: 'UPI: Ukrainian forces attack Crimean Bridge, traffic suspended (18/12)'
+  url: https://www.upi.com/Top_News/World-News/2026/12/18/Ukraine-targets-Crimea-Bridge-again/5161797593448/

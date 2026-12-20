@@ -1,0 +1,27 @@
+type: article
+publish_at: '2026-12-21T06:00:00Z'
+edition: '2026-12-21'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 5
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Sơ đồ ba bước: Thượng viện đã thông qua, Hạ viện bỏ phiếu hôm nay, chờ Tổng thống ký'
+  en: 'Three-step diagram: passed Senate, House votes today, awaiting the President'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: investingLive, The Hill.'
+  en: 'Graphic: Prim. Data: investingLive, The Hill.'
+sources:
+- title: 'investingLive: US Senate clears China chip curbs package, House faces two-thirds vote Monday'
+  url: https://investinglive.com/news/us-senate-clears-china-chip-curbs-package-house-faces-two-thirds-vote-monday/
+- title: 'The Hill: Senate passes chip export bills to block China''s AI access'
+  url: https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/
+- title: 'Senator Tom Cotton: Cotton bill to tighten chip export controls passes Senate'
+  url: https://www.cotton.senate.gov/news/press-releases/cotton-bill-to-tighten-chip-export-controls-passes-senate/
+- title: 'AP (via WSB-TV): Taiwan''s Foxconn helping with probe into theft of computer chips'
+  url: https://www.wsbtv.com/news/business/taiwans-foxconn/3HXOILDJSE5I7JPXOCZ6Q33CZE/
+- title: 'AI Weekly: AI news, 20/12/2026'
+  url: https://aiweekly.co/ai-news-today/edition/2026-12-20

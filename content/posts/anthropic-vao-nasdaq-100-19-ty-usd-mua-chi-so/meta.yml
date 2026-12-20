@@ -1,0 +1,25 @@
+type: article
+publish_at: '2026-12-21T06:00:00Z'
+edition: '2026-12-21'
+hold: false
+pick: true
+analysis: true
+category: market
+rank: 2
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ giá Anthropic từ 83 USD (IPO) lên 129,22 rồi 155,07 USD
+  en: Chart of Anthropic rising from $83 (IPO) to $129.22 and $155.07
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: 24/7 Wall St., Motley Fool.'
+  en: 'Graphic: Prim. Data: 24/7 Wall St., Motley Fool.'
+sources:
+- title: '24/7 Wall St.: JPMorgan sees $19 billion of index buying as Anthropic joins the Nasdaq-100 Monday'
+  url: https://247wallst.com/investing/2026/12/20/jpmorgan-sees-19-billion-of-index-buying-as-anthropic-stock-joins-the-nasdaq-100-monday/
+- title: 'The Motley Fool: Anthropic joins the Nasdaq-100 before the end of the year'
+  url: https://www.fool.com/investing/2026/12/17/anthropic-joins-the-nasdaq-100-before-the-end-of-the-year-history-says-this-is-what-happens-next/
+- title: 'Nasdaq.com: Anthropic joins the Nasdaq-100 on Dec. 21 – what happened when SpaceX did'
+  url: https://www.nasdaq.com/articles/anthropic-joins-nasdaq-100-dec-21-heres-what-happened-when-spacex-did-same-thing
+- title: 'The Company Chronicle: Week ahead for futures traders, 20/12/2026'
+  url: https://thecompanychronicle.com/story/week-ahead-for-futures-traders-december-20-2026

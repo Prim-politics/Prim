@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-21T06:00:00Z'
+edition: '2026-12-21'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 3
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian các vụ tấn công hạ tầng năng lượng Ả Rập Xê Út từ 9 đến 20/12
+  en: Timeline of attacks on Saudi energy infrastructure from 9 to 20 December
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Al Jazeera, Gulf News.'
+  en: 'Graphic: Prim. Data: Al Jazeera, Gulf News.'
+low_reliability:
+  vi: Thiệt hại ở Riyadh và Jazan dựa trên tuyên bố của Houthi; chi tiết vụ tàu SHT2 hiện chủ yếu từ một nguồn (Gulf News).
+  en: Damage claims in Riyadh and Jazan come from the Houthis; details of the SHT2 tanker attack rest mainly on one source (Gulf News).
+sources:
+- title: 'Al Jazeera: Saudi-led coalition says Houthi drone hits Jeddah gas facility'
+  url: https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility
+- title: 'Gulf News: Saudi Arabia issues warning after Jeddah gas facility attack'
+  url: https://gulfnews.com/uae/middle-east-war-saudi-arabia-issues-warning-after-jeddah-gas-facility-attack-israeli-attacks-on-gaza-continue-1.500790113
+- title: 'Gulf News: US tightens sanctions on Iran as Houthis target Saudi energy facilities'
+  url: https://gulfnews.com/world/mena/middle-east-war-us-tightens-sanctions-on-iran-as-houthis-target-saudi-energy-facilities-1.500789300
+- title: 'CNBC: Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says'
+  url: https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html
+- title: 'Nakoda: Daily Briefing, 20/12/2026'
+  url: https://news.nakoda.ai/briefing/2026-12-20

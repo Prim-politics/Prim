@@ -1,0 +1,15 @@
+type: brief
+publish_at: '2026-12-21T06:00:00Z'
+edition: '2026-12-21'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 15
+read_minutes: 1
+sources:
+- title: 'AI Weekly (citing CNBC): AI news, 20/12/2026'
+  url: https://aiweekly.co/ai-news-today/edition/2026-12-20
+low_reliability:
+  vi: Tin này chỉ có một nguồn thứ cấp, độ tin cậy chưa cao.
+  en: This story relies on a single secondary source and is not yet verified.

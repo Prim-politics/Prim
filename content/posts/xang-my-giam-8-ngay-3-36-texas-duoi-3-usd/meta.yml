@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-21T06:00:00Z'
+edition: '2026-12-21'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 6
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ cột giá xăng Mỹ: 2,91; 3,78; 3,46 và 3,36 USD/gallon'
+  en: 'Bar chart of US gasoline: $2.91, $3.78, $3.46 and $3.36 a gallon'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AAA.'
+  en: 'Graphic: Prim. Data: AAA.'
+low_reliability:
+  vi: Một số giá theo bang và giá diesel lấy từ một trang tổng hợp thứ cấp dẫn AAA, chưa đối chiếu trực tiếp với AAA.
+  en: Some state prices and the diesel figure come from a secondary site citing AAA and were not checked directly against AAA.
+sources:
+- title: 'AAA Newsroom: As holiday road trips begin, travelers find relief at the pump'
+  url: https://newsroom.aaa.com/2026/12/as-holiday-road-trips-begin-travelers-find-relief-at-the-pump/
+- title: 'ViewStorys: Gas prices December 2026 – average falls to $3.36'
+  url: https://www.viewstorys.com/2026/12/gas-prices-december-2026-average-falls.html
+- title: 'FinanceFeeds: Oil price today – Brent $84.77, lowest settle since August (13/12)'
+  url: https://financefeeds.com/oil-price-today-brent-84-77-sunday-futures-reopen-lowest-settle-since-august-bull-90-bear-79/
+- title: 'The Company Chronicle: Week ahead for futures traders, 20/12/2026'
+  url: https://thecompanychronicle.com/story/week-ahead-for-futures-traders-december-20-2026
+- title: 'AAA: Gas prices'
+  url: https://gasprices.aaa.com/

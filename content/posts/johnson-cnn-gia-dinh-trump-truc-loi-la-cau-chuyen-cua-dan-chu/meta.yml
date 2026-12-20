@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-21T06:00:00Z'
+edition: '2026-12-21'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 12
+read_minutes: 1
+sources:
+- title: 'Yahoo News (The Hill): Mike Johnson dismisses notion Trump family saw windfall'
+  url: https://www.yahoo.com/news/politics/articles/mike-johnson-dismisses-notion-trump-183509578.html
+- title: 'The Hill: Mike Johnson says Trump family finances aren''t his ''lane'''
+  url: https://thehill.com/homenews/house/6293322-johnson-dodges-trump-corruption-claims/
