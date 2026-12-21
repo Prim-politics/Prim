@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-22T06:00:00Z'
+edition: '2026-12-22'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 14
+read_minutes: 1
+low_reliability:
+  vi: Prim mới thấy tin này qua tiêu đề của Trading Economics và dự báo của Bloomberg, chưa đọc được thông báo gốc của PBoC.
+  en: Prim has seen this only through Trading Economics headlines and Bloomberg's preview; we have not read the PBoC notice itself.
+sources:
+- title: 'Trading Economics: China interest rate news'
+  url: https://tradingeconomics.com/china/interest-rate/news/518171
+- title: 'Yahoo Finance (Bloomberg): week-ahead calendar'
+  url: https://finance.yahoo.com/economy/policy/articles/fed-look-beyond-moderation-preferred-210000941.html

@@ -1,0 +1,15 @@
+type: brief
+publish_at: '2026-12-22T06:00:00Z'
+edition: '2026-12-22'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 15
+read_minutes: 1
+low_reliability:
+  vi: Tin này chỉ có một nguồn (Reuters, qua bản tổng hợp của Just Security).
+  en: This story has a single source (Reuters, via Just Security's digest).
+sources:
+- title: 'Just Security: Early Edition, 21/12/2026 (Reuters)'
+  url: https://www.justsecurity.org/180050/early-edition-december-21-2026/

@@ -1,0 +1,28 @@
+type: article
+publish_at: '2026-12-22T06:00:00Z'
+edition: '2026-12-22'
+hold: false
+pick: true
+analysis: true
+category: tech
+rank: 2
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: Hạ viện 331–0, Thượng viện nhất trí, 3 đạo luật, báo trước 15 ngày'
+  en: 'Data cards: House 331-0, Senate unanimous, 3 measures, 15 days'' notice'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Al Jazeera, Axios, Political.org.'
+  en: 'Graphic: Prim. Data: Al Jazeera, Axios, Political.org.'
+low_reliability:
+  vi: Chi tiết luật cấm bán chip Blackwell cho Trung Quốc và đánh giá của JPMorgan về ASML chỉ thấy ở một nguồn tổng hợp (Political.org).
+  en: The Blackwell sales ban and JPMorgan's ASML assessment appear only in one aggregator (Political.org).
+sources:
+- title: 'Al Jazeera: US House votes to tighten AI chip exports to China amid Nvidia scandal'
+  url: https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal
+- title: 'Axios: House sends China chip sales crackdown to Trump''s desk'
+  url: https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia
+- title: 'Political.org: House passes sweeping bipartisan chip export bill 331-0'
+  url: https://political.org/2026/12/21/house-passes-sweeping-bipartisan-chip-export-bill-aimed-at-china-331-0-sending-it-to-trump/
+- title: 'Just Security: Early Edition, 21/12/2026 (Politico, Reuters, Axios)'
+  url: https://www.justsecurity.org/180050/early-edition-december-21-2026/

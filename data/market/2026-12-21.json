@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-21",
+ "tables": [
+  {
+   "title": {"vi": "Chỉ số chứng khoán", "en": "Stock indices"},
+   "rows": [
+    {"name": {"vi": "S&P 500", "en": "S&P 500"}, "value": {"vi": "7.349,16", "en": "7,349.16"}, "change": {"vi": "+0,66%", "en": "+0.66%"}, "note": {"vi": "+47,83 điểm; tăng 4 phiên liên tiếp, dài nhất từ đầu tháng 10", "en": "+47.83 points; fourth straight gain, longest since early October"}},
+    {"name": {"vi": "Nasdaq Composite", "en": "Nasdaq Composite"}, "value": {"vi": "25.017,28", "en": "25,017.28"}, "change": {"vi": "+0,52%", "en": "+0.52%"}, "note": {"vi": "+129,10 điểm; Anthropic −4,24% phiên đầu trong Nasdaq-100, GM ≈+6–7%", "en": "+129.10 points; Anthropic −4.24% on Nasdaq-100 debut, GM ≈+6–7%"}},
+    {"name": {"vi": "Dow Jones", "en": "Dow Jones"}, "value": {"vi": "49.799,83", "en": "49,799.83"}, "change": {"vi": "+0,45%", "en": "+0.45%"}, "note": {"vi": "+225,20 điểm; Russell 2000 +0,32%", "en": "+225.20 points; Russell 2000 +0.32%"}},
+    {"name": {"vi": "Nikkei 225", "en": "Nikkei 225"}, "value": {"vi": "61.438,76", "en": "61,438.76"}, "change": {"vi": "+1,58%", "en": "+1.58%"}, "note": {"vi": "Topix +1,70%", "en": "Topix +1.70%"}},
+    {"name": {"vi": "Hang Seng", "en": "Hang Seng"}, "value": {"vi": "22.214,80", "en": "22,214.80"}, "change": {"vi": "+0,95%", "en": "+0.95%"}, "note": {"vi": "Kospi ≈+2,7%", "en": "Kospi ≈+2.7%"}},
+    {"name": {"vi": "Shanghai Composite", "en": "Shanghai Composite"}, "value": {"vi": "3.624,26", "en": "3,624.26"}, "change": {"vi": "+0,12%", "en": "+0.12%"}, "note": {"vi": "LPR giữ 3%/3,5% tháng thứ 19", "en": "LPR held at 3%/3.5% for 19th month"}},
+    {"name": {"vi": "Stoxx 600", "en": "Stoxx 600"}, "value": {"vi": "≈647", "en": "≈647"}, "change": {"vi": "+0,52%", "en": "+0.52%"}, "note": {"vi": "Phiên tăng thứ ba; DAX +1,26%, CAC 40 +0,82%, FTSE 100 +0,64%", "en": "Third straight gain; DAX +1.26%, CAC 40 +0.82%, FTSE 100 +0.64%"}}
+   ]
+  },
+  {
+   "title": {"vi": "Hàng hóa và tỷ giá", "en": "Commodities and currencies"},
+   "rows": [
+    {"name": {"vi": "Dầu Brent (ICE, tháng 2)", "en": "Brent crude (ICE, Feb)"}, "value": {"vi": "90,61", "en": "90.61"}, "change": {"vi": "+0,66%", "en": "+0.66%"}, "note": {"vi": "+0,59 USD; Iran đánh tàu chuyển tải dầu", "en": "+$0.59; Iran targets ship-to-ship transfers"}},
+    {"name": {"vi": "Dầu WTI (NYMEX, tháng 1)", "en": "WTI crude (NYMEX, Jan)"}, "value": {"vi": "81,94", "en": "81.94"}, "change": {"vi": "+0,85%", "en": "+0.85%"}, "note": {"vi": "Đáo hạn 21/12; hợp đồng tháng 2: 81,64 (+0,95 USD)", "en": "Expired 21 Dec; February: 81.64 (+$0.95)"}},
+    {"name": {"vi": "Vàng (USD/oz)", "en": "Gold (USD/oz)"}, "value": {"vi": "≈3.620–3.640", "en": "≈3,620–3,640"}, "change": {"vi": "≈−0,5% đến −1,0%", "en": "≈−0.5% to −1.0%"}, "note": {"vi": "Giá giao ngay cuối ngày; các nguồn lệch nhau", "en": "Spot, end of day; sources differ"}},
+    {"name": {"vi": "USD/JPY", "en": "USD/JPY"}, "value": {"vi": "≈161,7–162,0", "en": "≈161.7–162.0"}, "change": {"vi": "—", "en": "—"}, "note": {"vi": "Sát vùng từng bị can thiệp; MUFG cảnh báo rủi ro đảo chiều", "en": "Near past intervention zone; MUFG warns of reversal risk"}},
+    {"name": {"vi": "EUR/USD", "en": "EUR/USD"}, "value": {"vi": "≈1,0686", "en": "≈1.0686"}, "change": {"vi": "≈+0,2%", "en": "≈+0.2%"}, "note": {"vi": "DXY ≈106,3 (−0,2%); lãi suất tiền gửi ECB 2,75% từ 23/12", "en": "DXY ≈106.3 (−0.2%); ECB deposit rate 2.75% from 23 Dec"}},
+    {"name": {"vi": "USD/VND", "en": "USD/VND"}, "value": {"vi": "25.720", "en": "25,720"}, "change": {"vi": "−5 đồng", "en": "−5 dong"}, "note": {"vi": "Tỷ giá trung tâm NHNN 21/12", "en": "SBV central rate 21 Dec"}}
+   ]
+  }
+ ],
+ "note": {
+  "vi": "Giá đóng cửa thứ Hai 21/12 (giờ New York); Stoxx 600 và chỉ số châu Á là giá đóng cửa theo giờ địa phương. Lợi suất TPCP Mỹ 10 năm ≈5,02%, 2 năm ≈4,86%. Xăng thường Mỹ (AAA) 3,34 USD/gallon, diesel 5,02 USD. Mức đóng cửa Stoxx 600 làm tròn theo nguồn. Nguồn: AP qua Yahoo Finance, Reuters, Bloomberg, Armenpress, Longbridge, AAA, Thời báo Ngân hàng.",
+  "en": "Closing prices for Monday 21 Dec (New York time); the Stoxx 600 and Asian indices are local closes. US 10-year Treasury yield ≈5.02%, 2-year ≈4.86%. US regular gasoline (AAA) $3.34 a gallon, diesel $5.02. Stoxx 600 level rounded as reported. Sources: AP via Yahoo Finance, Reuters, Bloomberg, Armenpress, Longbridge, AAA, Thoi bao Ngan hang."
+ }
+}

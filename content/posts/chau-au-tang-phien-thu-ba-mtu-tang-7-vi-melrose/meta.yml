@@ -1,0 +1,19 @@
+type: brief
+publish_at: '2026-12-22T06:00:00Z'
+edition: '2026-12-22'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 12
+read_minutes: 1
+low_reliability:
+  vi: Mức đóng cửa của các chỉ số châu Âu và tin EU – Anh hoãn quy định xuất xứ cho xe điện chỉ dựa trên một nguồn tổng hợp (Longbridge).
+  en: European index closes and the EU–UK delay of EV origin rules rest on one aggregator (Longbridge).
+sources:
+- title: 'Longbridge: European stocks close 0.52% higher; defense and auto shares lead'
+  url: https://longbridge.com/en/news/309406345
+- title: 'Business Recorder (Reuters): European shares edge up on strength in defence and tech'
+  url: https://www.brecorder.com/news/40454614/european-shares-edge-up-on-strength-in-defence-and-tech
+- title: 'Euronext (Reuters): UK''s Melrose receives preliminary takeover interest from Germany''s MTU'
+  url: https://live.euronext.com/en/financial-news/uks-melrose-receives-preliminary-takeover-interest-germanys-mtu

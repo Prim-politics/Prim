@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-22T06:00:00Z'
+edition: '2026-12-22'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 13
+read_minutes: 1
+sources:
+- title: 'The Nation (Bloomberg): Brent rises 0.6% on Dec 21 as Iran steps up tanker attacks'
+  url: https://www.nationthailand.com/news/world/40074861
+- title: 'Everything Briefing: Global developments on December 21, 2026'
+  url: https://everythingbriefing.substack.com/p/ai-warnings-2028-and-christmas-holiday

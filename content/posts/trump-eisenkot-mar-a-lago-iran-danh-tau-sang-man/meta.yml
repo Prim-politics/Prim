@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-22T06:00:00Z'
+edition: '2026-12-22'
+hold: false
+pick: true
+analysis: true
+category: geo
+rank: 1
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: cuộc gặp 4h sáng 23/12 giờ Việt Nam, 14 tàu trúng đòn từ 1/12, khoảng 440 kg uranium, chiến sự gần tháng thứ 10'
+  en: 'Data cards: meeting at 4pm Florida time, 14 ships hit since 1 Dec, about 440 kg of uranium, war nearing its 10th month'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Times of Israel, gCaptain/JMIC, Bloomberg.'
+  en: 'Graphic: Prim. Data: Times of Israel, gCaptain/JMIC, Bloomberg.'
+low_reliability:
+  vi: Đề nghị kéo dài viện trợ quân sự 5–10 năm chỉ dựa trên tin của Channel 12 (Israel); con số khoảng 440 kg uranium do một quan chức văn phòng Thủ tướng Israel nêu, chưa được kiểm chứng độc lập.
+  en: The request to extend US military aid by 5–10 years rests only on an Israeli Channel 12 report; the figure of about 440 kg of uranium comes from an Israeli PMO official and is not independently verified.
+sources:
+- title: 'Times of Israel: Eisenkot to meet Trump at Mar-a-Lago on Tuesday in ''whirlwind'' visit'
+  url: https://www.timesofisrael.com/eisenkot-to-meet-trump-at-mar-a-lago-on-tuesday-in-whirlwind-visit/
+- title: 'Times of Israel: Eisenkot to tell Trump Iranian regime can''t be toppled from the air'
+  url: https://timesofisrael.com/eisenkot-to-tell-trump-iranian-regime-cant-be-toppled-from-the-air-pms-office
+- title: 'Just Security: Early Edition, 21/12/2026 (Axios, Reuters, NYT)'
+  url: https://www.justsecurity.org/180050/early-edition-december-21-2026/
+- title: 'gCaptain: Three more ships attacked as Gulf shipping security crisis deepens'
+  url: https://gcaptain.com/three-more-ships-attacked-as-gulf-shipping-security-crisis-deepens/
+- title: 'The Nation (Bloomberg): Brent rises as Iran steps up tanker attacks'
+  url: https://www.nationthailand.com/news/world/40074861

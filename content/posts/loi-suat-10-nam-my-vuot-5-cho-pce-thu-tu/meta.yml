@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-22T06:00:00Z'
+edition: '2026-12-22'
+hold: false
+pick: false
+analysis: true
+category: market
+rank: 5
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ lợi suất trái phiếu Mỹ 10 năm năm 2026: 4,15% đầu năm, 4,5% tháng 5, 5,13% ngày 23/9, 4,98% ngày 18/12, 5,02% ngày 21/12'
+  en: 'Chart of the US 10-year yield in 2026: 4.15% in January, 4.5% in May, 5.13% on 23 Sep, 4.98% on 18 Dec, 5.02% on 21 Dec'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Quartz, Daily Letter, CNBC.'
+  en: 'Graphic: Prim. Data: Quartz, Daily Letter, CNBC.'
+low_reliability:
+  vi: Mức chốt 5,02% và xác suất tăng lãi suất tháng 1 khoảng 83% lấy từ phần tóm tắt của một bài trả phí (Daily Letter); CNBC chỉ xác nhận lợi suất vượt lại 5%.
+  en: The 5.02% close and the roughly 83% January hike probability come from the summary of a paywalled article (Daily Letter); CNBC confirms only that the yield is back above 5%.
+sources:
+- title: 'CNBC: 10-year Treasury yield retakes 5%. Why it''s rising before the holidays'
+  url: https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html
+- title: 'Daily Letter: 10-year Treasury yield closes at 5.02% as Chicago Fed index falls'
+  url: https://dailyletter.us/story/10-year-treasury-yield-closes-5-02-percent-chicago-fed-index-falls-minus-0
+- title: 'Quartz: How the 10-year Treasury yield rose from 4.15% to back above 5%'
+  url: https://qz.com/how-the-10-year-treasury-yield-rose-from-4-15-to-back-above-5
+- title: 'Yahoo Finance (Bloomberg): Fed to look beyond moderation in preferred inflation gauge'
+  url: https://finance.yahoo.com/economy/policy/articles/fed-look-beyond-moderation-preferred-210000941.html
+- title: 'J.P. Morgan Chase: Fed raises rates 25 basis points at December meeting'
+  url: https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points
+- title: 'Yahoo Finance (AP): How major US stock indexes fared, 21/12/2026'
+  url: https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html

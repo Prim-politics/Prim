@@ -1,0 +1,23 @@
+type: article
+publish_at: '2026-12-22T06:00:00Z'
+edition: '2026-12-22'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 6
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: xăng 3,34 USD/gallon, diesel 5,02 USD, diesel giảm 84 cent trong một tháng, 121,46 triệu người đi lại dịp lễ'
+  en: 'Data cards: gasoline $3.34 a gallon, diesel $5.02, diesel down 84 cents in a month, 121.46 million holiday travellers'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AAA.'
+  en: 'Graphic: Prim. Data: AAA.'
+sources:
+- title: 'Yahoo News (USA Today): Gas prices for 12/21/26'
+  url: https://www.yahoo.com/news/us/articles/gas-prices-12-21-26-184915413.html
+- title: 'WNY Papers: AAA – Pump prices drop as holiday travel underway'
+  url: https://www.wnypapers.com/news/article/current/2026/12/21/167842/aaa-pump-prices-drop-as-holiday-travel-underway
+- title: 'AAA: Gas prices'
+  url: https://gasprices.aaa.com/

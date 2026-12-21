@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-22T06:00:00Z'
+edition: '2026-12-22'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 3
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ giá Anthropic: IPO 83 USD, 155,07 USD ngày 18/12, đáy trong phiên khoảng 137,7 USD và đóng cửa 148,50 USD ngày 21/12'
+  en: 'Chart of Anthropic: $83 IPO, $155.07 on 18 Dec, intraday low about $137.7 and $148.50 close on 21 Dec'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Yahoo Finance, Bloomberg qua Spokesman-Review.'
+  en: 'Graphic: Prim. Data: Yahoo Finance, Bloomberg via Spokesman-Review.'
+low_reliability:
+  vi: Các nguồn lệch nhau về mức giảm cuối phiên (4,2% đến 6,6%); Prim dùng số của Yahoo Finance. Tin trung tâm dữ liệu ở West Virginia sập một phần chỉ dựa trên FT qua một nguồn dẫn lại.
+  en: Sources differ on the closing loss (4.2% to 6.6%); Prim uses Yahoo Finance's figure. The partial collapse of the West Virginia data centre rests on an FT report relayed by one outlet.
+sources:
+- title: 'Yahoo Finance: Anthropic stock sinks 4% on its first day in the Nasdaq-100'
+  url: https://finance.yahoo.com/technology/article/anthropic-stock-sinks-4-on-its-first-day-in-the-nasdaq-100-214358443.html
+- title: 'Spokesman-Review (Bloomberg): Anthropic slumps on first day in Nasdaq 100'
+  url: https://www.spokesman.com/stories/2026/dec/21/anthropic-slumps-on-first-day-in-nasdaq-100-as-ind/
+- title: 'Yahoo Finance: Anthropic shares fall on Nasdaq-100 debut as $19 billion buying boost fades'
+  url: https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-nasdaq-100-133700599.html
+- title: 'MLQ.ai: Anthropic pares loss to 4.2% in Nasdaq-100 debut'
+  url: https://mlq.ai/news/anthropic-pares-loss-to-42-in-nasdaq-100-debut-as-sp-500-rises-07/
+- title: 'Yahoo Finance (AP): How major US stock indexes fared, 21/12/2026'
+  url: https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html

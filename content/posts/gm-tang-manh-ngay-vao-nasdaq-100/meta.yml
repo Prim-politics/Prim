@@ -1,0 +1,19 @@
+type: brief
+publish_at: '2026-12-22T06:00:00Z'
+edition: '2026-12-22'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 11
+read_minutes: 1
+low_reliability:
+  vi: Các nguồn lệch nhau về mức tăng cuối phiên (khoảng 5,4% đến 7,4%).
+  en: Sources differ on the closing gain (about 5.4% to 7.4%).
+sources:
+- title: 'Benzinga: GM stock jumps on Goldman''s auto profit call and Nasdaq-100 debut'
+  url: https://www.benzinga.com/trading-ideas/movers/26/12/64357589/gm-stock-jumps-on-goldmans-auto-profit-call-and-nasdaq-100-debut-whats-going-on
+- title: 'GuruFocus: Why is General Motors stock up today?'
+  url: https://www.gurufocus.com/news/9266269/why-is-general-motors-gm-stock-up-today-nasdaq100-addition-lifts-shares
+- title: 'Unusual Whales: General Motors stock rises after joining the Nasdaq-100'
+  url: https://unusualwhales.com/news/general-motors-stock-rises-nasdaq-100-addition-2026-12-21
