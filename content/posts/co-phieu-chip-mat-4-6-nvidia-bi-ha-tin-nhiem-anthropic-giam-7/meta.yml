@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-23T06:00:00Z'
+edition: '2026-12-23'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 5
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ cột mức giảm ngày 22/12: Anthropic −7,2%, AMD −5,8%, Nvidia −4,6%, chỉ số chip −4,6%, Intel khoảng −4%, Broadcom −2,7%'
+  en: 'Bar chart of 22 Dec losses: Anthropic −7.2%, AMD −5.8%, Nvidia −4.6%, chip index −4.6%, Intel about −4%, Broadcom −2.7%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Reuters qua Virginia Business, Motley Fool.'
+  en: 'Graphic: Prim. Data: Reuters via Virginia Business, Motley Fool.'
+low_reliability:
+  vi: 'Các nguồn lệch nhau về mức giảm của Anthropic (7,2% đến 7,7%); Prim dùng số của Motley Fool. Lý do giảm (chốt lời, lịch mở khóa cổ phiếu) là nhận định của các trang tài chính, không phải thông báo của công ty.'
+  en: 'Sources differ on Anthropic''s loss (7.2% to 7.7%); Prim uses Motley Fool''s figure. The reasons given (profit-taking, lock-up expiries) are commentary by financial sites, not company statements.'
+sources:
+- title: 'Virginia Business (Reuters): S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade'
+  url: https://virginiabusiness.com/sp-500-nasdaq-end-lower-on-chip-export-curbs-nvidia-downgrade/
+- title: 'Motley Fool: Stock market today, Dec. 22: Anthropic falls amid tighter AI chip export limits'
+  url: https://fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits
+- title: 'Parameter: Anthropic stock slips to $137 as index boost fades and chip curbs weigh'
+  url: https://parameter.io/anthropic-ant-stock-slips-to-137-as-index-boost-fades-and-chip-curbs-weigh/
+- title: 'Yahoo Finance: Nvidia stock leads chip sector lower as House passes export bill'
+  url: https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html
+- title: 'Longbridge: European shares extend winning streak to four sessions'
+  url: https://longbridge.com/en/news/309526953

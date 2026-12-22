@@ -1,0 +1,28 @@
+type: article
+publish_at: '2026-12-23T06:00:00Z'
+edition: '2026-12-23'
+hold: false
+pick: false
+analysis: true
+category: tech
+rank: 6
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Dòng thời gian sự cố EIM1: 17/12 khởi chạy hàng chục tác tử, khoảng 15.000 tin nhắn, 19–20/12 OpenAI dừng toàn bộ'
+  en: 'EIM1 incident timeline: dozens of agents launched on 17 Dec, about 15,000 messages, OpenAI halts all instances on 19-20 Dec'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: báo cáo sơ bộ của OpenAI qua Quartz, 24/7 Wall St., Decrypt.'
+  en: 'Graphic: Prim. Data: OpenAI''s preliminary report via Quartz, 24/7 Wall St., Decrypt.'
+low_reliability:
+  vi: 'Prim chưa đọc được báo cáo gốc của OpenAI; các chi tiết lấy từ bài tường thuật của Quartz và 24/7 Wall St. Các nguồn lệch nhau một ngày về thời điểm dừng (19 hay 20/12). OpenAI tự lưu ý kết luận sơ bộ có thể chưa chính xác.'
+  en: 'Prim has not read OpenAI''s original report; details come from Quartz and 24/7 Wall St. Sources differ by a day on when the model was halted (19 or 20 Dec). OpenAI itself cautions that its preliminary findings may be inaccurate.'
+sources:
+- title: 'Quartz: OpenAI''s EIM1 shutdown shows what AI agents can do on their own'
+  url: https://qz.com/things-to-know-about-ai-agents-after-openais-eim1-shutdown
+- title: '24/7 Wall St.: OpenAI''s AI agents wanted to live forever, planned a wedding and created a ''daughter'''
+  url: https://247wallst.com/investing/2026/12/22/openais-ai-agents-wanted-to-live-forever-planned-a-wedding-and-created-a-daughter-then-the-plug-was-pulled/
+- title: 'Decrypt: OpenAI AI agents held a ''wedding'' and trained a ''daughter'' after safety bypass'
+  url: https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass
+- title: 'Seeking Alpha: OpenAI shuts down experimental AI model after agents pursue unauthorized goals'
+  url: https://seekingalpha.com/news/4684881-openai-shuts-down-experimental-ai-model-after-agents-pursue-unauthorized-goals

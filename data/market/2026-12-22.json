@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-22",
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.318,07",
+      "en": "7,318.07"
+     },
+     "change": {
+      "vi": "−0,42%",
+      "en": "−0.42%"
+     },
+     "note": {
+      "vi": "−31,09 điểm; dừng chuỗi 4 phiên tăng; khối lượng thấp trước lễ",
+      "en": "−31.09 points; ends four-day winning run; thin pre-holiday volume"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "24.745,98",
+      "en": "24,745.98"
+     },
+     "change": {
+      "vi": "−1,08%",
+      "en": "−1.08%"
+     },
+     "note": {
+      "vi": "−271,30 điểm; chỉ số chip −4,6%, Nvidia −4,6%, Anthropic ≈−7,2%",
+      "en": "−271.30 points; chip index −4.6%, Nvidia −4.6%, Anthropic ≈−7.2%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "49.781,23",
+      "en": "49,781.23"
+     },
+     "change": {
+      "vi": "−0,04%",
+      "en": "−0.04%"
+     },
+     "note": {
+      "vi": "−18,60 điểm; Russell 2000 −0,7%",
+      "en": "−18.60 points; Russell 2000 −0.7%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "61.013,60",
+      "en": "61,013.60"
+     },
+     "change": {
+      "vi": "−0,69%",
+      "en": "−0.69%"
+     },
+     "note": {
+      "vi": "Topix +0,30%; Kospi ≈−2,2%",
+      "en": "Topix +0.30%; Kospi ≈−2.2%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "22.230,68",
+      "en": "22,230.68"
+     },
+     "change": {
+      "vi": "+0,07%",
+      "en": "+0.07%"
+     },
+     "note": {
+      "vi": "Gần như đi ngang",
+      "en": "Little changed"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.603,06",
+      "en": "3,603.06"
+     },
+     "change": {
+      "vi": "−0,58%",
+      "en": "−0.58%"
+     },
+     "note": {
+      "vi": "Nhóm chip giảm sau luật kiểm soát xuất khẩu của Mỹ",
+      "en": "Chip names fall after the US export-control bill"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "650,54",
+      "en": "650.54"
+     },
+     "change": {
+      "vi": "+0,5%",
+      "en": "+0.5%"
+     },
+     "note": {
+      "vi": "Phiên tăng thứ tư; ô tô +1,8%, công nghệ −1,6%",
+      "en": "Fourth straight gain; autos +1.8%, tech −1.6%"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, tháng 2)",
+      "en": "Brent crude (ICE, Feb)"
+     },
+     "value": {
+      "vi": "93,90",
+      "en": "93.90"
+     },
+     "change": {
+      "vi": "+3,63%",
+      "en": "+3.63%"
+     },
+     "note": {
+      "vi": "+3,29 USD; IRGC nói 4 tàu dầu cháy ở Hormuz",
+      "en": "+$3.29; IRGC says four tankers ablaze in Hormuz"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX, tháng 2)",
+      "en": "WTI crude (NYMEX, Feb)"
+     },
+     "value": {
+      "vi": "84,34",
+      "en": "84.34"
+     },
+     "change": {
+      "vi": "+3,3%",
+      "en": "+3.3%"
+     },
+     "note": {
+      "vi": "+2,70 USD so với 81,64 phiên trước",
+      "en": "+$2.70 from 81.64 the previous session"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng (USD/oz)",
+      "en": "Gold (USD/oz)"
+     },
+     "value": {
+      "vi": "≈3.600–3.607",
+      "en": "≈3,600–3,607"
+     },
+     "change": {
+      "vi": "≈−0,6%",
+      "en": "≈−0.6%"
+     },
+     "note": {
+      "vi": "Giá giao ngay cuối ngày; thấp nhất khoảng 3 tuần",
+      "en": "Spot, end of day; about a three-week low"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "≈161,67",
+      "en": "≈161.67"
+     },
+     "change": {
+      "vi": "≈0%",
+      "en": "≈0%"
+     },
+     "note": {
+      "vi": "Thống đốc BOJ Ueda phát biểu ngày 24/12",
+      "en": "BOJ Governor Ueda speaks on 24 Dec"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "≈1,0704",
+      "en": "≈1.0704"
+     },
+     "change": {
+      "vi": "≈0%",
+      "en": "≈0%"
+     },
+     "note": {
+      "vi": "DXY ≈106,1",
+      "en": "DXY ≈106.1"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.722",
+      "en": "25,722"
+     },
+     "change": {
+      "vi": "+2 đồng",
+      "en": "+2 dong"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN 22/12; Vietcombank bán ra 26.270",
+      "en": "SBV central rate 22 Dec; Vietcombank selling at 26,270"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "vi": "Giá đóng cửa thứ Ba 22/12 (giờ New York); Stoxx 600 và chỉ số châu Á là giá đóng cửa theo giờ địa phương. Lợi suất TPCP Mỹ 10 năm ≈5,02%, 2 năm ≈4,85%. Xăng thường Mỹ (AAA) 3,35 USD/gallon, diesel 5,02 USD. Mức đóng cửa Stoxx 600 theo một nguồn tổng hợp. Nguồn: AP qua Yahoo Finance, Reuters, Armenpress, Longbridge, Rigzone, Babypips, AAA, VOV.",
+  "en": "Closing prices for Tuesday 22 Dec (New York time); the Stoxx 600 and Asian indices are local closes. US 10-year Treasury yield ≈5.02%, 2-year ≈4.85%. US regular gasoline (AAA) $3.35 a gallon, diesel $5.02. Stoxx 600 close from one aggregator. Sources: AP via Yahoo Finance, Reuters, Armenpress, Longbridge, Rigzone, Babypips, AAA, VOV."
+ }
+}

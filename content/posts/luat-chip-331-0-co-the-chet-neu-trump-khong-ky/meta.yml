@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-23T06:00:00Z'
+edition: '2026-12-23'
+hold: false
+pick: true
+analysis: true
+category: tech
+rank: 3
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Dòng thời gian: Thượng viện thông qua 20/12, Hạ viện 331–0 ngày 21/12, hạn 10 ngày, Quốc hội khóa mới 3/1'
+  en: 'Timeline: Senate passes 20 Dec, House 331-0 on 21 Dec, 10-day window, new Congress on 3 Jan'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Tech Times, SCMP, NPR.'
+  en: 'Graphic: Prim. Data: Tech Times, SCMP, NPR.'
+low_reliability:
+  vi: 'Cách tính hạn 10 ngày và tranh luận về phủ quyết bỏ túi dựa chủ yếu vào phân tích của Tech Times; chưa rõ ngày văn bản được chính thức chuyển tới Nhà Trắng.'
+  en: 'The 10-day count and the pocket-veto debate rest mainly on Tech Times''s analysis; the date the bill is formally presented to the White House is not yet known.'
+sources:
+- title: 'Tech Times: Chip export bill passed 331-0 can die unsigned if Trump gets it after Tuesday'
+  url: https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm
+- title: 'SCMP: US Congress passes sweeping chip export controls targeting China'
+  url: https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature
+- title: 'NPR: Congress just made it harder to sell Nvidia chips to China'
+  url: https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill
+- title: 'Just Security: Early Edition, 22/12/2026 (NYT, AP)'
+  url: https://www.justsecurity.org/180354/early-edition-december-22-2026/
+- title: 'Virginia Business (Reuters): S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade'
+  url: https://virginiabusiness.com/sp-500-nasdaq-end-lower-on-chip-export-curbs-nvidia-downgrade/

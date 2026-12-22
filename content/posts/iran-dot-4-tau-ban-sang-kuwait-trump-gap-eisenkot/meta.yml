@@ -1,0 +1,36 @@
+type: article
+publish_at: '2026-12-23T06:00:00Z'
+edition: '2026-12-23'
+hold: false
+pick: true
+analysis: true
+category: geo
+rank: 1
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: 4 tàu dầu bốc cháy ở Hormuz, 35 tàu trúng đòn trong tháng 12, Brent 93,90 USD, Hegseth điều trần 12/1'
+  en: 'Data cards: 4 tankers on fire in Hormuz, 35 ships hit in December, Brent $93.90, Hegseth hearing on 12 Jan'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: TASS (IRGC), Tilt, Rigzone, CBS News.'
+  en: 'Graphic: Prim. Data: TASS (IRGC), Tilt, Rigzone, CBS News.'
+low_reliability:
+  vi: 'Con số 4 tàu bốc cháy chỉ dựa trên tuyên bố của IRGC, chưa được xác nhận độc lập. Con số 35 tàu trúng đòn trong tháng 12 chỉ thấy ở một nguồn (Tilt). Phát biểu của ông Trump về viện trợ cho Israel lấy từ blog trực tiếp của Times of Israel. Đến 6h sáng 23/12 giờ Việt Nam chưa có thông cáo chính thức sau cuộc gặp.'
+  en: 'The four burning tankers rest only on an IRGC statement and are not independently confirmed. The count of 35 ships hit in December appears in one source (Tilt). Mr Trump''s remarks on aid to Israel come from the Times of Israel live blog. As of 6am on 23 December Vietnam time there was no official readout of the meeting.'
+sources:
+- title: 'TASS: Four oil tankers catch fire after explosions in Strait of Hormuz — IRGC'
+  url: https://tass.com/world/2239397
+- title: 'Mehr News: Four violating tankers explode in Strait of Hormuz'
+  url: https://en.mehrnews.com/news/250298/Four-oil-violating-tankers-explode-in-Strait-of-Hormuz
+- title: 'Just Security: Early Edition, 22/12/2026 (Reuters, NYT, Axios)'
+  url: https://www.justsecurity.org/180354/early-edition-december-22-2026/
+- title: 'Iran International: Live blog, 22/12/2026'
+  url: https://iranintl.com/en/liveblog/202612223424
+- title: 'Times of Israel: Live blog, 22/12/2026'
+  url: https://timesofisrael.com/liveblog-december-22-2026
+- title: 'Arab News (AFP): New Israel PM meets Trump as Iran looms'
+  url: https://www.arabnews.com/world/new-israel-pm-meets-trump-as-iran-looms-3017469
+- title: 'ABC News (AP): Trump and Israel''s Eisenkot to discuss Iran, Gaza and Syria'
+  url: https://abcnews.com/US/wireStory/trump-israels-eisenkot-discuss-iran-gaza-syria-face-139113145
+- title: 'Tilt: Brent settles 3.63% higher after Iran hits record 35 vessels in December'
+  url: https://tilt.now/news/story/2026-12-22-brent-crude-settles-3-63-higher-after-iran-hits-record-35-263uy9tucdnlkotg0c59jzno2

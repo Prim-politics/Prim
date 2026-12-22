@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-23T06:00:00Z'
+edition: '2026-12-23'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 2
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ cột: Brent 90,61 USD ngày 21/12 và 93,90 USD ngày 22/12; WTI 81,64 và 84,34 USD'
+  en: 'Bar chart: Brent $90.61 on 21 Dec and $93.90 on 22 Dec; WTI $81.64 and $84.34'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: ICE, NYMEX qua Rigzone, Tilt, Prim ngày 22/12.'
+  en: 'Graphic: Prim. Data: ICE, NYMEX via Rigzone, Tilt, Prim''s 22 Dec edition.'
+low_reliability:
+  vi: 'Mức tăng khoảng 13% trong năm phiên và bình luận về quỹ CTA chỉ dựa trên Rigzone (qua The Circuitry).'
+  en: 'The roughly 13% five-session gain and the comment on CTA funds rest only on Rigzone (via The Circuitry).'
+sources:
+- title: 'Rigzone: Oil surges as tanker attacks intensify'
+  url: https://www.rigzone.com/news/oil_surges_as_tanker_attacks_intensify-22-dec-2026-185379-article
+- title: 'The Circuitry: Brent settles at $93.90 and WTI at $84.34 as tanker attacks widen'
+  url: https://thecircuitry.to/article/brent-settles-at-9390-and-wti-at-8434-as-tanker-attacks-widen-mxz8115b
+- title: 'Tilt: Brent crude settles 3.63% higher'
+  url: https://tilt.now/news/story/2026-12-22-brent-crude-settles-3-63-higher-after-iran-hits-record-35-263uy9tucdnlkotg0c59jzno2
+- title: 'Babypips: Financial & forex market recap, 22/12/2026'
+  url: https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22
+- title: 'AAA: Gas prices'
+  url: https://gasprices.aaa.com/?redirectto=%3Ca+href%3D

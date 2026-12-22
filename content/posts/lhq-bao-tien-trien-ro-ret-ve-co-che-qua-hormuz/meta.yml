@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-23T06:00:00Z'
+edition: '2026-12-23'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 14
+read_minutes: 1
+sources:
+- title: 'Middle East Eye: UN reports ''clear progress'' on Hormuz mechanism after Tehran talks'
+  url: https://www.middleeasteye.net/live-blog/live-blog-update/un-reports-clear-progress-hormuz-mechanism-after-tehran-talks
+- title: 'Anews: UN reports ''clear progress'' in talks with Iran on Strait of Hormuz mechanism'
+  url: https://www.anews.com.tr/world/2026/12/22/un-reports-clear-progress-in-talks-with-iran-on-strait-of-hormuz-mechanism

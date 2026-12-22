@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-23T06:00:00Z'
+edition: '2026-12-23'
+hold: false
+pick: false
+analysis: true
+category: market
+rank: 4
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ cột chỉ số niềm tin tiêu dùng Conference Board: tháng 10 là 91,9, tháng 11 là 102,4, dự báo tháng 12 là 102,0, thực tế 92,2'
+  en: 'Bar chart of the Conference Board consumer confidence index: 91.9 in October, 102.4 in November, 102.0 forecast for December, 92.2 actual'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Conference Board qua Quartz, Babypips.'
+  en: 'Graphic: Prim. Data: Conference Board via Quartz, Babypips.'
+low_reliability:
+  vi: 'Dự báo PCE lõi tháng 11 khác nhau giữa các nguồn (0,2% hoặc 0,3% so với tháng trước).'
+  en: 'Forecasts for November core PCE differ between sources (0.2% or 0.3% month on month).'
+sources:
+- title: 'Quartz: Conference Board consumer confidence falls to 92.2 in December'
+  url: https://qz.com/us-consumer-confidence-drops-december-conference-board-122226
+- title: 'Bloomberg: US consumer confidence falls in December, erasing post-election gains'
+  url: https://bloomberg.com/news/articles/2026-12-22/us-consumer-confidence-drops-reversing-post-election-gains
+- title: 'Yahoo Finance (AP): How major US stock indexes fared, 22/12/2026'
+  url: https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212427266.html
+- title: 'Virginia Business (Reuters): S&P 500, Nasdaq end lower on chip-export curbs'
+  url: https://virginiabusiness.com/sp-500-nasdaq-end-lower-on-chip-export-curbs-nvidia-downgrade/
+- title: 'We Are Savers (CNBC): Treasury yields hold steady with 10-year just above 5%'
+  url: https://wearesavers.com/world/us/2026/12/22/treasury-yields-steady-10-year-above-5-percent
+- title: 'Babypips: Financial & forex market recap, 22/12/2026'
+  url: https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22

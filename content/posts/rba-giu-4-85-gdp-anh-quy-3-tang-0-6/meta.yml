@@ -1,0 +1,15 @@
+type: brief
+publish_at: '2026-12-23T06:00:00Z'
+edition: '2026-12-23'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 13
+read_minutes: 1
+low_reliability:
+  vi: 'Tin này chỉ có một nguồn tổng hợp (Babypips); Prim chưa đọc được biên bản gốc của RBA và thông cáo của Cơ quan Thống kê Anh.'
+  en: 'This story has a single aggregator source (Babypips); Prim has not read the RBA minutes or the UK statistics release.'
+sources:
+- title: 'Babypips: Financial & forex market recap, 22/12/2026'
+  url: https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22

@@ -1,0 +1,19 @@
+type: brief
+publish_at: '2026-12-23T06:00:00Z'
+edition: '2026-12-23'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 15
+read_minutes: 1
+low_reliability:
+  vi: 'Giá bitcoin chỉ dựa trên một nguồn (Babypips); giá vàng là mức tham khảo cuối ngày, các nguồn lệch nhau vài USD.'
+  en: 'The bitcoin price rests on one source (Babypips); the gold price is an end-of-day reference and sources differ by a few dollars.'
+sources:
+- title: 'Babypips: Financial & forex market recap, 22/12/2026'
+  url: https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-22
+- title: 'USAGold: Gold slides to $3,607 as 10-year yield tops 5%'
+  url: https://www.usagold.com/daily-precious-metals-market-report-december-22-2026/
+- title: 'Samaa: Gold prices fall to three-week low, 22/12/2026'
+  url: https://www.samaa.tv/2087362666-gold-prices-fall-to-three-week-low-22-dec-2026

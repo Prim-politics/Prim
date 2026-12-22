@@ -1,0 +1,19 @@
+type: brief
+publish_at: '2026-12-23T06:00:00Z'
+edition: '2026-12-23'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 11
+read_minutes: 1
+low_reliability:
+  vi: 'Mức đóng cửa 650,54 điểm chỉ dựa trên một nguồn tổng hợp (Longbridge); Reuters mới có số giữa phiên.'
+  en: 'The 650.54 close rests on one aggregator (Longbridge); Reuters has only an intraday figure.'
+sources:
+- title: 'Longbridge: European shares extend winning streak to four sessions as autos offset tech drag'
+  url: https://longbridge.com/en/news/309526953
+- title: 'MLQ.ai: Reckitt sinks 7.7% and BKW 11% as European stocks rise for a fourth day'
+  url: https://mlq.ai/news/reckitt-sinks-77-and-bkw-11-as-european-stocks-rise-for-a-fourth-day
+- title: 'Business Recorder (Reuters): European shares rise as banks, defence stocks gain; tech lags'
+  url: https://www.brecorder.com/news/40454800/european-shares-rise-as-banks-defence-stocks-gain-tech-lags

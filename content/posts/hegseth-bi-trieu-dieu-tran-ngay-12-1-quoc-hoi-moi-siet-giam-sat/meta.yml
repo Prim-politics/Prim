@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-23T06:00:00Z'
+edition: '2026-12-23'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 7
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Dòng thời gian: 3/1 phe Dân chủ nắm Quốc hội, 10/1 hết hạn tạm hoãn đất hiếm, 12/1 phiên điều trần Hegseth, thêm hai phiên trong tháng 1'
+  en: 'Timeline: Democrats take Congress on 3 Jan, rare-earth pause ends 10 Jan, Hegseth hearing 12 Jan, two more hearings in January'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: CBS News, Quartz, SCMP.'
+  en: 'Graphic: Prim. Data: CBS News, Quartz, SCMP.'
+low_reliability:
+  vi: 'Ngày 12/1 có trong tiêu đề của CBS News và Quartz nhưng nội dung bài CBS nói ông Reed chưa công bố lịch chính thức. Lầu Năm Góc chưa xác nhận ông Hegseth sẽ ra điều trần.'
+  en: 'The 12 January date appears in CBS News and Quartz headlines, but the CBS story says Mr Reed has not released official dates. The Pentagon has not confirmed that Mr Hegseth will appear.'
+sources:
+- title: 'CBS News: Top Senate Democrat summons Hegseth to testify about Iran war'
+  url: https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/
+- title: 'Quartz: Hegseth''s Jan. 12 Senate summons follows 10 months of Iran war fights'
+  url: https://qz.com/how-the-iran-war-led-to-pete-hegseths-jan-12-senate-summons
+- title: 'The Washington Post: Hegseth summoned for congressional testimony on Iran war'
+  url: https://www.washingtonpost.com/politics/2026/12/22/hegseth-summoned-congressional-testimony-iran-war/
+- title: 'Just Security: Early Edition, 22/12/2026 (NYT, Politico, AP)'
+  url: https://www.justsecurity.org/180354/early-edition-december-22-2026/
+- title: 'Democracy Now!: Headlines, 22/12/2026'
+  url: https://www.democracynow.org/2026/12/22/headlines
