@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-24T06:00:00Z'
+edition: '2026-12-24'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 6
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: ngày chiến sự 299, ít nhất 4 tàu cháy theo IRGC, 3 tàu trúng drone ngoài khơi Basra, cơ chế 5 tàu phân bón/ngày, hạn tháng 1, viện trợ 3,8 tỷ USD/năm'
+  en: 'Data cards: day 299 of the war, at least four tankers ablaze per the IRGC, three tankers hit off Basra, a five-ship-a-day fertiliser plan, a January deadline, $3.8bn a year in aid'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Gulf News, Al Jazeera, Euronews, Axios, Latin Times.'
+  en: 'Graphic: Prim. Data: Gulf News, Al Jazeera, Euronews, Axios, Latin Times.'
+low_reliability:
+  vi: Số tàu bốc cháy ở Hormuz chỉ dựa trên tuyên bố của IRGC. Số người chết ở Dhi Qar và thân phận nạn nhân khác nhau giữa các nguồn.
+  en: The number of tankers ablaze in Hormuz rests only on IRGC claims. The Dhi Qar death toll and the identity of the victims differ between sources.
+sources:
+- title: 'Axios: Trump says "no immediate plan" for Iran strikes after meeting Eisenkot'
+  url: https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes
+- title: 'Latin Times: Trump rules out immediate Iran strike after Eisenkot talks'
+  url: https://www.latintimes.com/trump-iran-attack-january-decision-israel-talks-603338
+- title: 'Euronews: US warns hostilities with Iran may escalate rapidly'
+  url: https://www.euronews.com/2026/12/23/us-warns-hostilities-with-iran-may-escalate-rapidly-as-iranian-attacks-and-hormuz-clashes-
+- title: 'Gulf News: US-Israel-Iran conflict, key updates, 23 December'
+  url: https://gulfnews.com/world/mena/usisrael-iran-war-what-uae-residents-need-to-know-today-dec-23-2026-1.500793418
+- title: 'Al Jazeera: Iran war live, 23 December'
+  url: https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response
+- title: 'Global Oil Shock: Tankers hit off Iraq'
+  url: https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/

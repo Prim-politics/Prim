@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-24T06:00:00Z'
+edition: '2026-12-24'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 3
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ cột: Brent 90,61, 93,90 và 90,65 USD; WTI 81,64, 84,34 và 81,29 USD trong các ngày 21–23/12'
+  en: 'Bar chart: Brent $90.61, $93.90 and $90.65; WTI $81.64, $84.34 and $81.29 on 21–23 Dec'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: ICE, NYMEX qua Rigzone, Global Oil Shock, các số Prim trước.'
+  en: 'Graphic: Prim. Data: ICE, NYMEX via Rigzone, Global Oil Shock, earlier Prim editions.'
+low_reliability:
+  vi: Chi tiết ba tàu dầu bị tấn công ngoài khơi Basra chủ yếu dựa trên một nguồn (Global Oil Shock dẫn cơ quan an ninh Iraq); tình trạng xuất khẩu của Iraq còn trái ngược.
+  en: Details of the three tankers hit off Basra rest mainly on one source (Global Oil Shock, citing Iraq's security media cell); reports on Iraq's exports conflict.
+sources:
+- title: 'Rigzone: Oil falls as Trump eases Iran strike fears'
+  url: https://www.rigzone.com/news/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article
+- title: 'Global Oil Shock: Brent $90.65 close as tankers are hit off Iraq'
+  url: https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/
+- title: 'EnergyNow: Oil prices fall as Trump eases Iran attack concerns'
+  url: https://energynow.com/2026/12/oil-prices-fall-more-than-2-as-trump-eases-iran-attack-concerns-and-u-s-crude-inventories-rise/
+- title: 'Fox Business: Gas prices fall to $3.36 ahead of Christmas (AAA data)'
+  url: https://www.foxbusiness.com/lifestyle/gas-prices-dip-ahead-christmas-but-two-states-remain-stubbornly-above-5
+- title: 'BOE Report (Reuters): US drivers face highest pre-Christmas fuel prices since Y2K'
+  url: https://boereport.com/2026/12/23/us-drivers-face-highest-pre-christmas-fuel-prices-since-y2k-data-shows/
+- title: 'AAA: Gas prices'
+  url: https://gasprices.aaa.com/

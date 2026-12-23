@@ -1,0 +1,18 @@
+type: brief
+publish_at: '2026-12-24T06:00:00Z'
+edition: '2026-12-24'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 16
+read_minutes: 1
+sources:
+- title: 'White House: Fact sheet, President Trump signs the Farm Bill into law'
+  url: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-signs-the-farm-bill-into-law/
+- title: 'US News (Reuters): Trump to sign first farm bill since 2018 at Mar-a-Lago'
+  url: https://www.usnews.com/news/politics/articles/2026-12-23/trump-to-sign-first-farm-bill-since-2018-at-mar-a-lago
+- title: 'WBAY: Trump signs five-year farm bill with year-round E15 and SNAP delay'
+  url: https://www.wbay.com/2026/12/23/president-trump-signs-five-year-farm-bill-with-year-round-e15-snap-delay/
+- title: 'The Hill: Trump signs farm bill, order targeting food stamp fraud'
+  url: https://thehill.com/homenews/administration/6300512-trump-farm-bill-executive-order-fraud/

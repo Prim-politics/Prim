@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-24T06:00:00Z'
+edition: '2026-12-24'
+hold: false
+pick: false
+analysis: true
+category: market
+rank: 2
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: PCE 3,8%, PCE lõi 3,4%, xác suất Fed tăng 85%, Dow 50.106, lợi suất 10 năm 5,03%, doanh số nhà mới −11,1%'
+  en: 'Data cards: PCE 3.8%, core PCE 3.4%, 85% odds of a Fed hike, Dow 50,106, 10-year yield 5.03%, new home sales −11.1%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Bộ Thương mại Mỹ, CME qua Fox Business, StockAnalysis, AP.'
+  en: 'Graphic: Prim. Data: US Commerce Department, CME via Fox Business, StockAnalysis, AP.'
+low_reliability:
+  vi: Số GDP quý 3 (4,3%) và doanh số nhà mới (−11,1%) Prim mới thấy ở một nguồn tổng hợp, chưa đối chiếu được với Bộ Thương mại.
+  en: The Q3 GDP figure (4.3%) and new home sales (−11.1%) come from a single aggregator and have not been checked against the Commerce Department.
+sources:
+- title: 'Fox Business: November PCE, Fed''s preferred inflation gauge remained elevated'
+  url: https://www.foxbusiness.com/economy/november-2026-pce-inflation-report
+- title: 'StockAnalysis: US PCE inflation eases to 3.8% as core climbs to 3.4%'
+  url: https://stockanalysis.com/news/us-pce-inflation-november-2026/
+- title: 'The Company Chronicle: Stocks close higher, Dow back above 50,000'
+  url: https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026
+- title: 'Vistap Global: Dow closes above 50,000 as year-end rally builds'
+  url: https://vistapglobal.com/dow-closes-above-50000-as-year-end-rally-builds-hot-pce-inflation-fails-to-derail-stocks-ant-eprx-hack-nvda-modd-mp-ser-spcx-tsla/
+- title: 'SquawkNews: 23 December 2026 market LiveCast brief'
+  url: https://squawknews.com/brief/livecast/2026-12-23

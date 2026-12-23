@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-24T06:00:00Z'
+edition: '2026-12-24'
+hold: false
+pick: true
+analysis: true
+category: geo
+rank: 1
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Dòng thời gian: Thượng viện 20/12, Hạ viện 331–0 ngày 21/12, tin nhắn của ông Trump và gia hạn đình chiến 23/12, Quốc hội khóa 119 hết 3/1'
+  en: 'Timeline: Senate 20 Dec, House 331-0 on 21 Dec, Trump''s text and the truce extension on 23 Dec, 119th Congress ends 3 Jan'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: WSJ qua Axios, TNW; Reuters; AP.'
+  en: 'Graphic: Prim. Data: WSJ via Axios, TNW; Reuters; AP.'
+low_reliability:
+  vi: Thông tin Trung Quốc cân nhắc cấm xuất khẩu đất hiếm chỉ dựa trên một bài của Reuters, được các báo khác dẫn lại; Bắc Kinh chưa xác nhận. Prim chưa đọc được bài gốc của WSJ.
+  en: The report that China is weighing a rare earth export ban rests on a single Reuters story relayed by others; Beijing has not confirmed it. Prim has not read the original WSJ piece.
+sources:
+- title: 'Axios: Trump warns China chip curbs could force trade war, hinting at veto'
+  url: https://www.axios.com/2026/12/23/trump-china-chips-veto
+- title: 'TNW: Trump tells the WSJ to shield only Blackwell chips and sell China the rest'
+  url: https://thenextweb.com/news/trump-chip-bill-blackwell-trade-war-china-rare-earths
+- title: 'Kavi Market Brief: Radar, 23/12/2026'
+  url: https://kavimarketbrief.substack.com/p/radar-dec-23-2026-a-2-am-text-a-veto
+- title: 'ABC News (AP): US and China agree to extend their trade truce for 6 months'
+  url: https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848
+- title: 'The Tribune: US, China agree to 6-month extension of Busan Agreement until July 2027'
+  url: https://tribuneindia.com/news/bilateral-trade-relations/us-china-agree-to-6-month-extension-of-busan-agreement-until-july-2027
+- title: 'The Company Chronicle: Stocks close higher, Nvidia bounces 4.4%'
+  url: https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026

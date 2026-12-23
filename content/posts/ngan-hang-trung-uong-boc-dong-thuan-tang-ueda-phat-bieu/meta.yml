@@ -1,0 +1,19 @@
+type: brief
+publish_at: '2026-12-24T06:00:00Z'
+edition: '2026-12-24'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 14
+read_minutes: 1
+sources:
+- title: 'BOE Report (Canadian Press): ''Clear consensus'' for December rate hike, Bank of Canada'
+  url: https://boereport.com/2026/12/23/clear-consensus-for-december-rate-hike-despite-falling-gas-prices-bank-of-canada/
+- title: 'investingLive: Asia calendar, Thursday 24 December 2026, BOJ Gov Ueda speaks'
+  url: https://investinglive.com/central-banks/economic-and-event-calendar-in-asia-thursday-december-24-2026-boj-gov-ueda-speaks/
+- title: 'SquawkNews: 23 December 2026 market LiveCast brief'
+  url: https://squawknews.com/brief/livecast/2026-12-23
+low_reliability:
+  vi: Phát biểu của bà Schnabel chỉ thấy ở một nguồn tin nhanh, chưa có văn bản gốc.
+  en: Schnabel's remark appears only in one newswire-style brief; Prim has not seen the original text.

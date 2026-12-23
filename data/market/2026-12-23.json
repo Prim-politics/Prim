@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-23",
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.378,44",
+      "en": "7,378.44"
+     },
+     "change": {
+      "vi": "+0,82%",
+      "en": "+0.82%"
+     },
+     "note": {
+      "vi": "+60,37 điểm; PCE lõi 3,4% không cản đà tăng",
+      "en": "+60.37 points; 3.4% core PCE fails to stop the rally"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "25.028,96",
+      "en": "25,028.96"
+     },
+     "change": {
+      "vi": "+1,14%",
+      "en": "+1.14%"
+     },
+     "note": {
+      "vi": "+282,98 điểm; Anthropic +10,9%, Nvidia +4,4%",
+      "en": "+282.98 points; Anthropic +10.9%, Nvidia +4.4%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "50.106,46",
+      "en": "50,106.46"
+     },
+     "change": {
+      "vi": "+0,65%",
+      "en": "+0.65%"
+     },
+     "note": {
+      "vi": "+325,23 điểm; lần đầu trên 50.000 từ 9/12",
+      "en": "+325.23 points; first close above 50,000 since 9 Dec"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "60.196,63",
+      "en": "60,196.63"
+     },
+     "change": {
+      "vi": "−1,34%",
+      "en": "−1.34%"
+     },
+     "note": {
+      "vi": "Topix −0,56%; Advantest −6%; Taiex −3,61%",
+      "en": "Topix −0.56%; Advantest −6%; Taiex −3.61%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "22.593,49",
+      "en": "22,593.49"
+     },
+     "change": {
+      "vi": "+1,63%",
+      "en": "+1.63%"
+     },
+     "note": {
+      "vi": "Kospi +0,97%",
+      "en": "Kospi +0.97%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.578,63",
+      "en": "3,578.63"
+     },
+     "change": {
+      "vi": "−0,68%",
+      "en": "−0.68%"
+     },
+     "note": {
+      "vi": "Lo ngại luật chip của Mỹ",
+      "en": "Worries over the US chip bill"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "657,07",
+      "en": "657.07"
+     },
+     "change": {
+      "vi": "+1,00%",
+      "en": "+1.00%"
+     },
+     "note": {
+      "vi": "Phiên tăng thứ năm; ngân hàng, quốc phòng dẫn dắt",
+      "en": "Fifth straight gain; banks and defence lead"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, tháng 2)",
+      "en": "Brent crude (ICE, Feb)"
+     },
+     "value": {
+      "vi": "90,65",
+      "en": "90.65"
+     },
+     "change": {
+      "vi": "−3,46%",
+      "en": "−3.46%"
+     },
+     "note": {
+      "vi": "−3,25 USD; ông Trump nói chưa có kế hoạch đánh Iran",
+      "en": "−$3.25; Trump says no immediate plan to strike Iran"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX, tháng 2)",
+      "en": "WTI crude (NYMEX, Feb)"
+     },
+     "value": {
+      "vi": "81,29",
+      "en": "81.29"
+     },
+     "change": {
+      "vi": "−3,62%",
+      "en": "−3.62%"
+     },
+     "note": {
+      "vi": "−3,05 USD; tồn kho EIA +828.000 thùng",
+      "en": "−$3.05; EIA stocks +828,000 barrels"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng (USD/oz)",
+      "en": "Gold (USD/oz)"
+     },
+     "value": {
+      "vi": "≈3.590–3.600",
+      "en": "≈3,590–3,600"
+     },
+     "change": {
+      "vi": "≈−0,2%",
+      "en": "≈−0.2%"
+     },
+     "note": {
+      "vi": "Giao ngay; chịu sức ép từ PCE lõi và lợi suất trên 5%",
+      "en": "Spot; weighed by core PCE and yields above 5%"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "≈162",
+      "en": "≈162"
+     },
+     "change": {
+      "vi": "≈+0,2%",
+      "en": "≈+0.2%"
+     },
+     "note": {
+      "vi": "Thống đốc BOJ Ueda phát biểu 24/12",
+      "en": "BOJ Governor Ueda speaks on 24 Dec"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "≈1,068",
+      "en": "≈1.068"
+     },
+     "change": {
+      "vi": "≈−0,2%",
+      "en": "≈−0.2%"
+     },
+     "note": {
+      "vi": "USD gần đỉnh 21 tháng",
+      "en": "Dollar near a 21-month high"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.719",
+      "en": "25,719"
+     },
+     "change": {
+      "vi": "−3 đồng",
+      "en": "−3 dong"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN 23/12; Vietcombank bán ra ≈26.270–26.280",
+      "en": "SBV central rate 23 Dec; Vietcombank selling ≈26,270–26,280"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "vi": "Giá đóng cửa thứ Tư 23/12 (giờ New York); Stoxx 600 và chỉ số châu Á là giá đóng cửa theo giờ địa phương. Lợi suất TPCP Mỹ 10 năm ≈5,03%, 2 năm ≈4,86%. Xăng thường Mỹ (AAA) 3,36 USD/gallon, diesel 5,00 USD. Giá vàng khác nhau giữa các nguồn (khoảng 3.583–3.638 USD); mức đóng cửa Stoxx 600 theo một nguồn tổng hợp; USD/JPY và EUR/USD là mức ước tính cuối phiên. Nguồn: AP qua The Company Chronicle, Rigzone, Global Oil Shock, Armenpress, The Trade Academy, USAGold, SquawkNews, investingLive, AAA, Thị trường Tài chính Tiền tệ.",
+  "en": "Closing prices for Wednesday 23 Dec (New York time); the Stoxx 600 and Asian indices are local closes. US 10-year Treasury yield ≈5.03%, 2-year ≈4.86%. US regular gasoline (AAA) $3.36 a gallon, diesel $5.00. Gold quotes differ between sources (about $3,583–3,638); the Stoxx 600 close comes from one aggregator; USD/JPY and EUR/USD are estimated end-of-day levels. Sources: AP via The Company Chronicle, Rigzone, Global Oil Shock, Armenpress, The Trade Academy, USAGold, SquawkNews, investingLive, AAA, Thi truong Tai chinh Tien te."
+ }
+}

@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-24T06:00:00Z'
+edition: '2026-12-24'
+hold: false
+pick: true
+analysis: true
+category: geo
+rank: 4
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Dòng thời gian ba đợt ngừng bắn 48 giờ: 24/12, 31/12 và 6/1'
+  en: 'Timeline of three 48-hour pauses: 24 Dec, 31 Dec and 6 Jan'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: TASS, Euronews, Policy Wire, Xinhua.'
+  en: 'Graphic: Prim. Data: TASS, Euronews, Policy Wire, Xinhua.'
+low_reliability:
+  vi: Số người chết khác nhau giữa các nguồn (10 và 16). Giờ kết thúc chính xác của đợt 1 chưa thống nhất giữa TASS và các nguồn khác.
+  en: Death tolls differ between sources (10 and 16). TASS and other sources disagree on the exact end time of the first pause.
+sources:
+- title: 'Euronews: Zelenskyy slams Russia''s strikes ahead of Christmas truce'
+  url: https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say
+- title: 'Policy Wire: Ukraine and Russia begin two-day Christmas ceasefire'
+  url: https://policy-wire.com/ukraine-and-russia-begin-two-day-christmas-ceasefire-amid-deadliest-year-of-conflict/
+- title: 'TASS: Ceasefire announced by Putin for Christmas takes effect'
+  url: https://tass.com/politics/2240311
+- title: 'Xinhua: Moscow starts Christmas truce along entire frontline'
+  url: https://english.news.cn/20261224/22cccef656854b409747944acb553fbf/c.html
+- title: 'US News (Reuters): Ukraine ready to extend ceasefire past holidays, Zelenskiy tells Axios'
+  url: https://www.usnews.com/news/world/articles/2026-12-23/ukraine-ready-to-extend-ceasefire-past-holidays-zelenskiy-tells-axios
+- title: 'Meduza: Zelensky calls for an uninterrupted ceasefire from 24 December to 8 January'
+  url: https://meduza.io/en/news/2026/12/18/zelensky-calls-for-an-uninterrupted-ceasefire-from-december-24-to-january-8-rather-than-three-shorter-holiday-truces-proposed-by-russia

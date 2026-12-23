@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-24T06:00:00Z'
+edition: '2026-12-24'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 11
+read_minutes: 1
+sources:
+- title: 'Philadelphia Inquirer (NYT): U.S. ramps up planning for possible strikes on Cuba'
+  url: https://www.inquirer.com/news/nation-world/us-military-plan-strike-cuba-raid-castro-drones-troops-guantanamo-20261222.html
+- title: 'Democracy Now: NYT, US military preparing for possible strikes on Cuba'
+  url: https://www.democracynow.org/2026/12/23/headlines/nyt_us_military_preparing_for_possible_strikes_on_cuba
+- title: 'TASS: US speeds up preparations for possible military operation against Cuba'
+  url: https://tass.com/world/2239667

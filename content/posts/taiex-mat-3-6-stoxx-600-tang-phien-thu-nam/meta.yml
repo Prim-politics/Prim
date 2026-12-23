@@ -1,0 +1,21 @@
+type: brief
+publish_at: '2026-12-24T06:00:00Z'
+edition: '2026-12-24'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 15
+read_minutes: 1
+sources:
+- title: 'Armenpress: Asian stocks, 23/12/2026'
+  url: https://armenpress.am/en/article/1269076
+- title: 'Kavi Market Brief: Radar, 23/12/2026'
+  url: https://kavimarketbrief.substack.com/p/radar-dec-23-2026-a-2-am-text-a-veto
+- title: 'The Trade Academy: European evening brief, 23 December 2026'
+  url: https://www.thetrade.academy/post/european-evening-brief-wednesday-23-december-2026
+- title: 'Narrowit (Reuters): European shares rise as banks and defence lead'
+  url: https://www.narrowit.com/news/european-shares-rise-banks-defence-stoxx-600-654-2026-12-23
+low_reliability:
+  vi: Mức đóng cửa Stoxx 600 và mức tăng của Imperial Brands mới thấy ở một nguồn tổng hợp.
+  en: The Stoxx 600 close and the Imperial Brands gain come from a single aggregator.

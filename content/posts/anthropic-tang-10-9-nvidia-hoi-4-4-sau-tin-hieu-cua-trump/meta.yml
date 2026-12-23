@@ -1,0 +1,29 @@
+type: article
+publish_at: '2026-12-24T06:00:00Z'
+edition: '2026-12-24'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 5
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ thanh: % thay đổi ngày 22/12 và 23/12 của Anthropic, Nvidia, chỉ số SOX, Cadence và Synopsys'
+  en: 'Bar chart: % change on 22 and 23 Dec for Anthropic, Nvidia, the SOX index, Cadence and Synopsys'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: StockAnalysis, Unusual Whales, AP, TechFlow.'
+  en: 'Graphic: Prim. Data: StockAnalysis, Unusual Whales, AP, TechFlow.'
+sources:
+- title: 'StockAnalysis: Anthropic rebounds 10% to retake $2T market cap'
+  url: https://stockanalysis.com/news/anthropic-jumps-10-percent-back-above-2-trillion/
+- title: 'Unusual Whales: Stocks rise as Anthropic jumps 10.9% and tech leads'
+  url: https://unusualwhales.com/news/stock-market-close-anthropic-tech-rally-2026-12-23
+- title: 'GuruFocus: ANT stock jumps 11% as Jefferies reaffirms top pick'
+  url: https://www.gurufocus.com/news/9269527/ant-stock-jumps-11-as-jefferies-reaffirms-top-pick
+- title: 'The Company Chronicle: Nvidia bounces 4.4%'
+  url: https://thecompanychronicle.com/story/stocks-close-nvidia-rebound-dow-50000-december-23-2026
+- title: 'TechFlow: US stocks on 22 December, Nasdaq falls 1.08%'
+  url: https://www.techflowpost.com/en-US/article/36338/us-stocks-dec-23-nasdaq-falls-1-08-nvidia-downgraded-sox-drops-4-57
+- title: 'Kavi Market Brief: Radar, 23/12/2026 (Asia closes)'
+  url: https://kavimarketbrief.substack.com/p/radar-dec-23-2026-a-2-am-text-a-veto

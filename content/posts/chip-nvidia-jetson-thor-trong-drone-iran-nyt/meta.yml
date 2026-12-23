@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-24T06:00:00Z'
+edition: '2026-12-24'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 13
+read_minutes: 1
+sources:
+- title: 'Times of Israel: Nvidia chips found in Iranian drones used to attack US troops (NYT)'
+  url: https://www.timesofisrael.com/nvidia-chips-found-in-iranian-drones-used-to-attack-us-troops-in-middle-east-nyt
+- title: 'TNW: Nvidia chips found in Iranian drones that attacked US forces, NYT reports'
+  url: https://thenextweb.com/news/nvidia-chips-iranian-drones-us-forces-nyt
+- title: 'Israel Hayom: Officials trace Nvidia chips in Iranian drones to middlemen'
+  url: https://www.israelhayom.com/2026/12/23/nvidia-chips-found-in-iranian-drones/
