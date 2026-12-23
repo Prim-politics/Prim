@@ -1,13 +1,5 @@
 [
   {
-    "slug": "dow-nasdaq-xoa-sach-muc-tang-2026",
-    "added": "2026-12-16"
-  },
-  {
-    "slug": "nvidia-ngung-giao-chip-cho-trung-quoc",
-    "added": "2026-12-16"
-  },
-  {
     "slug": "iran-noi-4-tau-dau-chay-o-hormuz-brent-86",
     "added": "2026-12-17"
   },
@@ -54,5 +46,13 @@
   {
     "slug": "trump-eisenkot-mar-a-lago-iran-danh-tau-sang-man",
     "added": "2026-12-22"
+  },
+  {
+    "slug": "iran-dot-4-tau-ban-sang-kuwait-trump-gap-eisenkot",
+    "added": "2026-12-23"
+  },
+  {
+    "slug": "luat-chip-331-0-co-the-chet-neu-trump-khong-ky",
+    "added": "2026-12-23"
   }
 ]
