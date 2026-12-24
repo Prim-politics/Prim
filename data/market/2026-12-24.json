@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-24",
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.430,92",
+      "en": "7,430.92"
+     },
+     "change": {
+      "vi": "+0,71%",
+      "en": "+0.71%"
+     },
+     "note": {
+      "vi": "+52,48 điểm; cao nhất kể từ 13/11",
+      "en": "+52.48 points; highest close since 13 Nov"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "25.187,15",
+      "en": "25,187.15"
+     },
+     "change": {
+      "vi": "+0,63%",
+      "en": "+0.63%"
+     },
+     "note": {
+      "vi": "+158,19 điểm; Anthropic +2,7% lên kỷ lục",
+      "en": "+158.19 points; Anthropic +2.7% to a record"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "50.539,15",
+      "en": "50,539.15"
+     },
+     "change": {
+      "vi": "+0,86%",
+      "en": "+0.86%"
+     },
+     "note": {
+      "vi": "+432,69 điểm; phiên rút ngắn đến 13h",
+      "en": "+432.69 points; session closed at 1 p.m."
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "60.615,39",
+      "en": "60,615.39"
+     },
+     "change": {
+      "vi": "+0,70%",
+      "en": "+0.70%"
+     },
+     "note": {
+      "vi": "Topix +0,66%; Thống đốc Ueda phát biểu về AI",
+      "en": "Topix +0.66%; Governor Ueda speaks on AI"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "22.697,41",
+      "en": "22,697.41"
+     },
+     "change": {
+      "vi": "+0,46%",
+      "en": "+0.46%"
+     },
+     "note": {
+      "vi": "Phiên nửa ngày; Kospi +0,44%",
+      "en": "Half-day session; Kospi +0.44%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.583,72",
+      "en": "3,583.72"
+     },
+     "change": {
+      "vi": "+0,14%",
+      "en": "+0.14%"
+     },
+     "note": {
+      "vi": "Đình chiến thương mại được gia hạn 6 tháng",
+      "en": "Trade truce extended by six months"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "658,49",
+      "en": "658.49"
+     },
+     "change": {
+      "vi": "+0,22%",
+      "en": "+0.22%"
+     },
+     "note": {
+      "vi": "Phiên tăng thứ sáu; Frankfurt, Zurich, Milan nghỉ",
+      "en": "Sixth straight gain; Frankfurt, Zurich, Milan closed"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, tháng 2)",
+      "en": "Brent crude (ICE, Feb)"
+     },
+     "value": {
+      "vi": "90,80",
+      "en": "90.80"
+     },
+     "change": {
+      "vi": "+0,17%",
+      "en": "+0.17%"
+     },
+     "note": {
+      "vi": "+0,15 USD; thêm tàu dầu trúng đạn ngoài khơi Oman",
+      "en": "+$0.15; another tanker hit off Oman"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX, tháng 2)",
+      "en": "WTI crude (NYMEX, Feb)"
+     },
+     "value": {
+      "vi": "80,93",
+      "en": "80.93"
+     },
+     "change": {
+      "vi": "−0,44%",
+      "en": "−0.44%"
+     },
+     "note": {
+      "vi": "−0,36 USD; giảm khoảng 0,4% trong tuần",
+      "en": "−$0.36; down about 0.4% on the week"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng (USD/oz)",
+      "en": "Gold (USD/oz)"
+     },
+     "value": {
+      "vi": "≈3.637–3.647",
+      "en": "≈3,637–3,647"
+     },
+     "change": {
+      "vi": "≈+0,5–0,8%",
+      "en": "≈+0.5–0.8%"
+     },
+     "note": {
+      "vi": "Giao ngay; vẫn giảm khoảng 15% từ đầu năm",
+      "en": "Spot; still down about 15% this year"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "≈161,9",
+      "en": "≈161.9"
+     },
+     "change": {
+      "vi": "≈0%",
+      "en": "≈0%"
+     },
+     "note": {
+      "vi": "Yên gần như không phản ứng với phát biểu của ông Ueda",
+      "en": "Yen barely reacts to Ueda's speech"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "≈1,070",
+      "en": "≈1.070"
+     },
+     "change": {
+      "vi": "≈+0,2%",
+      "en": "≈+0.2%"
+     },
+     "note": {
+      "vi": "Tỷ giá tham chiếu ECB 1,0695",
+      "en": "ECB reference rate 1.0695"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.713",
+      "en": "25,713"
+     },
+     "change": {
+      "vi": "−6 đồng",
+      "en": "−6 dong"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN 24/12; Vietcombank bán ra 26.190",
+      "en": "SBV central rate 24 Dec; Vietcombank selling 26,190"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "vi": "Giá đóng cửa thứ Năm 24/12 (giờ New York), phiên rút ngắn dịp Giáng sinh; Stoxx 600 và chỉ số châu Á là giá đóng cửa theo giờ địa phương. Thị trường Mỹ và châu Âu nghỉ 25/12. Lợi suất TPCP Mỹ 10 năm ≈5,03%. Xăng thường Mỹ (AAA) 3,35 USD/gallon, diesel 4,99 USD. Giá vàng khác nhau giữa các nguồn; USD/JPY và EUR/USD là mức ước tính cuối phiên. Nguồn: N Globe News, Motley Fool, Armenpress, MLQ, Global Oil Shock, The Circuitry, AOL, FX Leaders, SquawkNews, AAA, Thị trường Tài chính Tiền tệ.",
+  "en": "Closing prices for Thursday 24 Dec (New York time), a shortened holiday session; the Stoxx 600 and Asian indices are local closes. US and European markets are closed on 25 Dec. US 10-year Treasury yield ≈5.03%. US regular gasoline (AAA) $3.35 a gallon, diesel $4.99. Gold quotes differ between sources; USD/JPY and EUR/USD are estimated end-of-day levels. Sources: N Globe News, Motley Fool, Armenpress, MLQ, Global Oil Shock, The Circuitry, AOL, FX Leaders, SquawkNews, AAA, Thi truong Tai chinh Tien te."
+ }
+}

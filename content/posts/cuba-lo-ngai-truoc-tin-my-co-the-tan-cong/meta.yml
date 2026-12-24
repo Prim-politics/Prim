@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-25T06:00:00Z'
+edition: '2026-12-25'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 12
+read_minutes: 1
+low_reliability:
+  vi: Các tin về kế hoạch tấn công dựa trên nguồn giấu tên, chưa được quan chức Mỹ xác nhận.
+  en: Reports of strike plans rest on anonymous sources and have not been confirmed by US officials.
+sources:
+- title: 'Nation News (Reuters): Cuba on edge as rumors of potential US military action rattle island'
+  url: https://nationnews.com/2026/12/24/cuba-on-edge-as-rumors-of-potential-us-military-action-rattle-island/
+- title: 'Washington Times: Army testing autonomous drone supply ship in Caribbean amid tension with Cuba'
+  url: https://www.washingtontimes.com/news/2026/dec/24/army-testing-autonomous-drone-supply-ship-caribbean-amid-tension-cuba/

@@ -1,0 +1,25 @@
+type: article
+publish_at: '2026-12-25T06:00:00Z'
+edition: '2026-12-25'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 6
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: Anthropic 157,05 USD, vốn hóa 2.040 tỷ USD, Nvidia bị S&P hạ xuống AA−'
+  en: 'Data cards: Anthropic $157.05, $2.04 trillion value, Nvidia cut to AA− by S&P'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Motley Fool, MLQ, Fortune, Money Morning.'
+  en: 'Graphic: Prim. Data: Motley Fool, MLQ, Fortune, Money Morning.'
+sources:
+- title: 'Motley Fool: Anthropic stock hits record high, putting its $2 trillion valuation in focus'
+  url: https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/
+- title: 'MLQ: Anthropic closes at a record $157.05 in Christmas Eve half day'
+  url: https://mlq.ai/news/anthropic-closes-at-a-record-15705-in-christmas-eve-half-day/
+- title: 'Fortune: S&P downgrades Nvidia''s credit rating as the chipmaker backs $118 billion in AI guarantees'
+  url: https://fortune.com/2026/12/24/sp-downgrades-nvidia-credit-rating-118-billion-ai-guarantees/
+- title: 'Money Morning: Mag 7 weekly, S&P cuts Nvidia, Tesla delivers first Cybercab'
+  url: https://moneymorning.com/2026/12/24/magnificent-7-weekly-report-december-24-2026

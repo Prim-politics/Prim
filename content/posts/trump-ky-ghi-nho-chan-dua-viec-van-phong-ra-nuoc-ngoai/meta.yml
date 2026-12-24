@@ -1,0 +1,28 @@
+type: article
+publish_at: '2026-12-25T06:00:00Z'
+edition: '2026-12-25'
+hold: false
+pick: true
+analysis: true
+category: geo
+rank: 5
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Thẻ số liệu về bản ghi nhớ chống chuyển việc văn phòng ra nước ngoài
+  en: Data cards on the memo against offshoring white-collar jobs
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Nhà Trắng, Reuters qua GV Wire.'
+  en: 'Graphic: Prim. Data: White House, Reuters via GV Wire.'
+low_reliability:
+  vi: Các số liệu về trung tâm năng lực toàn cầu (GCC) và việc làm là số của Nhà Trắng, Prim chưa kiểm chứng độc lập.
+  en: Figures on global capability centres (GCCs) and jobs are White House numbers that Prim has not independently verified.
+sources:
+- title: 'White House: Fact Sheet, President Trump protects American workers from the corporate offshoring of white-collar jobs'
+  url: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/
+- title: 'GV Wire (Reuters): Trump signs memo seeking ways to prevent offshoring of white-collar jobs'
+  url: https://gvwire.com/2026/12/24/trump-signs-memo-seeking-ways-to-prevent-offshoring-of-white-collar-jobs/
+- title: 'Investing.com (Reuters): Trump signs memo seeking ways to prevent offshoring of white-collar jobs'
+  url: https://www.investing.com/news/stock-market-news/trump-signs-memo-seeking-ways-to-prevent-offshoring-of-whitecollar-jobs-5104011
+- title: 'Supermarket News: U.S. suspends Kroger''s green card applications'
+  url: https://www.supermarketnews.com/grocery-operations/u-s-suspends-kroger-s-green-card-applications

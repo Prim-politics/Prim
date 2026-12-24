@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-25T06:00:00Z'
+edition: '2026-12-25'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 13
+read_minutes: 1
+sources:
+- title: 'Seoul Economic Daily: Ueda, after seven rate hikes, flags AI boom as 2027 wild card'
+  url: https://en.sedaily.com/world/2026/12/24/ueda-after-seven-rate-hikes-flags-ai-boom-as-2027-wild-card
+- title: 'FX Leaders: USD/JPY tests ¥161.92 after Ueda''s AI speech'
+  url: https://www.fxleaders.com/news/2026/12/24/usd-jpy-forecast-dollar-tests-161-92-after-uedas-ai-speech/
+- title: 'Bank of Japan: Speech by Governor Ueda (AI and Japan''s Economy)'
+  url: https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm

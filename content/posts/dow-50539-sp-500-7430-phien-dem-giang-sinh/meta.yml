@@ -1,0 +1,27 @@
+type: article
+publish_at: '2026-12-25T06:00:00Z'
+edition: '2026-12-25'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 2
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ thanh: mức tăng của các chỉ số ngày 24/12, Dow +0,86% cao nhất'
+  en: 'Bar chart: index gains on 24 Dec, Dow highest at +0.86%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: N Globe News, Motley Fool, Armenpress, MLQ.'
+  en: 'Graphic: Prim. Data: N Globe News, Motley Fool, Armenpress, MLQ.'
+sources:
+- title: 'N Globe News: Wall Street ends higher in shortened Christmas Eve session as trade truce lifts sentiment'
+  url: https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24
+- title: 'Motley Fool: Stock Market Today, Dec. 24'
+  url: https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/
+- title: 'GSM Global News: Dow gains 432.69 points to 50,539.15'
+  url: https://gsmglobalnews.com/article/d20261224-mktclose1.html
+- title: 'SquawkNews: 24 December 2026 market LiveCast brief'
+  url: https://squawknews.com/brief/livecast/2026-12-24
+- title: 'Armenpress: Asian stocks up, 24-12-26'
+  url: https://armenpress.am/en/article/1269204

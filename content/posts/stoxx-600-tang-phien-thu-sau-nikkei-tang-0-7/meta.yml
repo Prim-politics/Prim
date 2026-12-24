@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-25T06:00:00Z'
+edition: '2026-12-25'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 14
+read_minutes: 1
+sources:
+- title: 'MLQ: FTSE 100 and STOXX 600 edge higher in Christmas Eve half day as Xetra shuts'
+  url: https://mlq.ai/news/ftse-100-and-stoxx-600-edge-higher-in-christmas-eve-half-day-as-xetra-shuts/
+- title: 'Armenpress: Asian stocks up, 24-12-26'
+  url: https://armenpress.am/en/article/1269204

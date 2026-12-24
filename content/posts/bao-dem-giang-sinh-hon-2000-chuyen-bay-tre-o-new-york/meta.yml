@@ -1,0 +1,15 @@
+type: brief
+publish_at: '2026-12-25T06:00:00Z'
+edition: '2026-12-25'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 15
+read_minutes: 1
+low_reliability:
+  vi: Tin này chỉ có một nguồn (Reuters dẫn NYT và FlightAware).
+  en: This story relies on a single source (Reuters citing the NYT and FlightAware).
+sources:
+- title: 'GV Wire (Reuters): Christmas Eve storm grounds New York flights, threatens holiday travel'
+  url: https://gvwire.com/2026/12/24/christmas-eve-storm-grounds-new-york-flights-threatens-holiday-travel/

@@ -1,0 +1,28 @@
+type: article
+publish_at: '2026-12-25T06:00:00Z'
+edition: '2026-12-25'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 4
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Thẻ số liệu về đợt ngừng bắn Giáng sinh ở Ukraine
+  en: Data cards on the Christmas ceasefire in Ukraine
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: CBS News, Al Jazeera, GOV.UK, SquawkNews.'
+  en: 'Graphic: Prim. Data: CBS News, Al Jazeera, GOV.UK, SquawkNews.'
+low_reliability:
+  vi: Số vụ vi phạm do mỗi bên tự công bố, chưa được kiểm chứng độc lập. Các nguồn ghi giờ bắt đầu và kết thúc đợt 1 khác nhau.
+  en: Violation counts are each side's own claims and have not been independently verified. Sources give different start and end times for the first pause.
+sources:
+- title: 'CBS News: Ukraine and Russia accuse each other of violating U.S.-brokered Christmas ceasefire'
+  url: https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/
+- title: 'Al Jazeera: Ukraine and Russia accuse each other of violating Christmas ceasefire'
+  url: https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes
+- title: 'GOV.UK: Joint statement on the holiday ceasefires in Ukraine, 24 December 2026'
+  url: https://www.gov.uk/government/news/joint-statement-on-the-holiday-ceasefires-in-ukraine-24-december-2026
+- title: 'SquawkNews: 24 December 2026 market LiveCast brief'
+  url: https://squawknews.com/brief/livecast/2026-12-24

@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-25T06:00:00Z'
+edition: '2026-12-25'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 3
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ giá Brent: 90,02 (18/12), 93,90 (22/12), 90,65 (23/12), 90,80 (24/12)'
+  en: 'Brent chart: 90.02 (18 Dec), 93.90 (22 Dec), 90.65 (23 Dec), 90.80 (24 Dec)'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: ICE qua Global Oil Shock, The Circuitry.'
+  en: 'Graphic: Prim. Data: ICE via Global Oil Shock, The Circuitry.'
+low_reliability:
+  vi: Tuyên bố của IRGC về các tàu dầu trúng thủy lôi gần Hormuz chưa được xác nhận độc lập. UKMTO đã đính chính một phần tin về tàu ngoài khơi Shinas.
+  en: The IRGC claim of tankers hitting mines near Hormuz has not been independently confirmed. UKMTO partly corrected its report on the ship off Shinas.
+sources:
+- title: 'Global Oil Shock: Brent crude price, $90.80 close as tanker is hit off Oman'
+  url: https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/
+- title: 'The Circuitry: Brent settles at $90.80 and WTI at $80.93 as Iran fears ease'
+  url: https://thecircuitry.to/article/brent-settles-at-9080-and-wti-at-8093-as-iran-fears-ease-my22vttz
+- title: 'The National: Three Indian sailors injured and two missing after attack on tanker off Oman'
+  url: https://www.thenationalnews.com/news/mena/2026/12/24/three-indian-sailors-injured-in-attack-on-tanker-off-oman/
+- title: 'AAA Newsroom: Holiday gas prices 50 cents higher than last year'
+  url: https://newsroom.aaa.com/2026/12/holiday-gas-prices-50-cents-higher-than-last-year/
+- title: 'The Company Chronicle: Diesel drops under $5 at the pump'
+  url: https://thecompanychronicle.com/story/diesel-below-5-dollars-22-states-still-higher-december-24-2026

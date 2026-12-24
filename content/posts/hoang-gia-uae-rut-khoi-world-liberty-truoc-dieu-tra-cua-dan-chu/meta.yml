@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-25T06:00:00Z'
+edition: '2026-12-25'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 11
+read_minutes: 1
+low_reliability:
+  vi: Prim chưa đọc được bài gốc của WSJ; nội dung dựa trên các nguồn thứ cấp dẫn lại.
+  en: Prim has not read the original WSJ article; this is based on secondary sources.
+sources:
+- title: 'Asia Times: UAE royalty exits Trump crypto firm as probes and scrutiny loom'
+  url: https://asiatimes.com/2026/12/uae-royalty-exits-trump-crypto-firm-as-probes-and-scrutiny-loom/
+- title: 'Crypto Briefing: Emirati royal-backed investor exits World Liberty, donates 49% stake to US trust, WSJ reports'
+  url: https://cryptobriefing.com/emirati-royal-exits-world-liberty-stake/

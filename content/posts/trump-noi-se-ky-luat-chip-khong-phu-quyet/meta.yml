@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-25T06:00:00Z'
+edition: '2026-12-25'
+hold: false
+pick: true
+analysis: true
+category: geo
+rank: 1
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian luật kiểm soát xuất khẩu chip từ 22/12 đến 24/12
+  en: Timeline of the chip export-control bill from 22 to 24 Dec
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Quartz, NBC News qua Reuters, Polymarket qua Unusual Whales.'
+  en: 'Graphic: Prim. Data: Quartz, NBC News via Reuters, Polymarket via Unusual Whales.'
+low_reliability:
+  vi: Xác suất trên Polymarket chỉ dẫn qua một trang tổng hợp, không phải số liệu chính thức.
+  en: The Polymarket odds come from a single aggregator and are not official data.
+sources:
+- title: 'Quartz: Trump says he will sign the AI chip export bill despite warning it could spark a trade war'
+  url: https://qz.com/trump-sign-ai-chip-export-controls-bill-122426
+- title: 'Bangkok Post (Reuters): Trump says will not veto US chip export control bill - NBC News'
+  url: https://www.bangkokpost.com/world/3378491/trump-says-will-not-veto-us-chip-export-control-bill-nbc-news
+- title: 'Yahoo News (Reuters): Trump says will not veto US chip export control bill'
+  url: https://sg.news.yahoo.com/trump-says-not-veto-us-195430761.html
+- title: 'Unusual Whales: Polymarket odds of no Trump veto on chip export bill jump to 84%'
+  url: https://unusualwhales.com/news/polymarket-trump-chip-export-bill-veto-odds-2026-12-24
+- title: 'N Globe News: Wall Street ends higher in shortened Christmas Eve session'
+  url: https://nglobenews.com/en/article/us-wall-street-christmas-eve-close-higher-trade-truce-2026-12-24
