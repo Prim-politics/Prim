@@ -1,0 +1,27 @@
+type: article
+publish_at: '2026-12-26T06:00:00Z'
+edition: '2026-12-26'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 6
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Thẻ số liệu đối chiếu thông điệp Giáng sinh của ông Trump
+  en: Data cards checking Trump's Christmas message
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Al Jazeera (dẫn MPD, DHS, Cục Thống kê Dân số Mỹ).'
+  en: 'Graphic: Prim. Data: Al Jazeera (citing MPD, DHS, US Census Bureau).'
+sources:
+- title: 'Al Jazeera: Trump says ''MERRY CHRISTMAS'' while railing against criminals, immigration'
+  url: https://www.aljazeera.com/economy/2026/12/25/trump-says-merry-christmas-while-railing-against-criminals-immigration
+- title: 'NBC News: Trump posts Christmas message focused on crime, immigration and the midterm elections'
+  url: https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410
+- title: 'Just the News: Trump leads Christmas message with hits on crime, midterms, and immigration'
+  url: https://justthenews.com/politics-policy/all-things-trump/trump-leads-christmas-message-hits-crime-midterms-and-immigration
+- title: 'Around Prague: Trump news today, 25 December 2026'
+  url: https://aroundprague.cz/en/news/us/trump-news-today-december-25-2026-china-chip-bill-pledge-and-questions-on-who
+- title: 'Between Extremes: News Brief, Friday 25 December 2026'
+  url: https://themoderatecase.substack.com/p/news-brief-friday-december-25-2026

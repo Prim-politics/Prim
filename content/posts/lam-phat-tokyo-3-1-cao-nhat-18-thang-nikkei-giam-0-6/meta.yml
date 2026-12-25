@@ -1,0 +1,29 @@
+type: article
+publish_at: '2026-12-26T06:00:00Z'
+edition: '2026-12-26'
+hold: false
+pick: false
+analysis: true
+category: market
+rank: 4
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ cột CPI Tokyo tháng 11 và 12: chung 2,8% lên 3,1%, lõi 2,9% lên 3,1%, lõi lõi 2,5% lên 2,6%'
+  en: 'Bar chart of Tokyo CPI in November and December: headline 2.8% to 3.1%, core 2.9% to 3.1%, core-core 2.5% to 2.6%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Cục Thống kê Nhật Bản qua GSM Global News, Global-View.'
+  en: 'Graphic: Prim. Data: Statistics Bureau of Japan via GSM Global News, Global-View.'
+sources:
+- title: 'GSM Global News: Tokyo core consumer prices rise 3.1% in December'
+  url: https://gsmglobalnews.com/article/d20261225-sub14798-tokyocpi1.html
+- title: 'Global-View: FX Start, Tokyo core CPI tops 3% as FX pauses for Christmas'
+  url: https://global-view.com/market-desk/fx-start-tokyo-core-cpi-december/
+- title: 'ND FX: Tokyo CPI and Japan jobs, daily market update 25 Dec 2026'
+  url: https://www.ndfxbonus.com/tokyo-cpi-japan-jobs-daily-market-update-dec-25-2026/
+- title: 'HK MoneyClub: Nikkei 225 barely holds 60,000 as SoftBank falls'
+  url: https://www.hkmoneyclub.com/en/2026/12/25/nikkei-225-barely-holds-60000-as-softbank-falls-nearly-2-korean-markets-closed/
+- title: 'AP via ClickOnDetroit: Shares fall in Japan and China after US stocks finish a second winning week'
+  url: https://www.clickondetroit.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/
+- title: 'Matrix News: Shanghai stocks fall 0.72% amid concern over US semiconductor curbs'
+  url: https://web.matrixnews.in/news/mz7vjypoixs26/shanghai-stocks-fall-0-72-percent-amid-concern-over-us-semiconductor-curbs

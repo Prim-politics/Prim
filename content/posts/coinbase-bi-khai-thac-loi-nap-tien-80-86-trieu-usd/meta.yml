@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-26T06:00:00Z'
+edition: '2026-12-26'
+hold: false
+pick: true
+analysis: false
+category: tech
+rank: 3
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: Thẻ số liệu vụ Coinbase bị khai thác lỗi và giá bitcoin ngày 25/12
+  en: Data cards on the Coinbase exploit and bitcoin on 25 December
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: The Hacker News, TNW, FX Leaders, CryptoTicker.'
+  en: 'Graphic: Prim. Data: The Hacker News, TNW, FX Leaders, CryptoTicker.'
+low_reliability:
+  vi: Số tiền 80–86 triệu USD là ước tính của các công cụ theo dõi blockchain; Coinbase chưa công bố con số và chưa xác nhận các ví này liên quan đến vụ việc.
+  en: The $80–86 million figure is an estimate by blockchain trackers; Coinbase has not given a number or confirmed the wallets are linked.
+sources:
+- title: 'The Hacker News: Hackers exploit Coinbase deposit processing bug to steal corporate funds'
+  url: https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html
+- title: 'TNW: Coinbase confirms theft of corporate cash, but not analysts'' $80M figure'
+  url: https://thenextweb.com/news/coinbase-corporate-cash-theft-deposit-bug
+- title: 'The Cryptonomist: Coinbase exploit hit corporate funds, customer assets safe'
+  url: https://en.cryptonomist.ch/2026/12/25/coinbase-exploit/
+- title: 'FX Leaders: Bitcoin price tests $50,000 after $9bn Christmas options expiry'
+  url: https://www.fxleaders.com/news/2026/12/25/bitcoin-price-tests-50000-after-9bn-christmas-options-expiry/
+- title: 'CryptoTicker: Crypto market 25 December 2026'
+  url: https://cryptoticker.io/en/crypto-market-december-25-2026/

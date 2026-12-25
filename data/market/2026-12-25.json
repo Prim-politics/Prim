@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-25",
+ "note": {
+  "vi": "Thứ Sáu 25/12 (giờ New York): thị trường Mỹ, châu Âu, Hồng Kông và Hàn Quốc nghỉ Giáng sinh; các chỉ số này hiển thị giá đóng cửa 24/12. Nikkei 225 và Thượng Hải là giá đóng cửa theo giờ địa phương 25/12. Sàn dầu ICE và NYMEX đóng cửa; Brent và WTI là giá chốt 24/12. Vàng, USD/JPY và EUR/USD là mức ước tính trong phiên thưa thớt. Xăng thường Mỹ (AAA) 3,35 USD/gallon, diesel 4,97 USD. Lợi suất TPCP Mỹ 10 năm ≈5,03%. Nguồn: HK MoneyClub, AP, Matrix News, USAGOLD, ND FX, Global-View, AAA qua JBizNews, Vietstock, Doanh nghiệp và Tiếp thị.",
+  "en": "Friday 25 Dec (New York time): US, European, Hong Kong and South Korean markets were closed for Christmas; those indices show the 24 Dec close. The Nikkei 225 and Shanghai are local closes on 25 Dec. ICE and NYMEX oil were closed; Brent and WTI are 24 Dec settlements. Gold, USD/JPY and EUR/USD are estimates from thin holiday trading. US regular gasoline (AAA) $3.35 a gallon, diesel $4.97. US 10-year Treasury yield ≈5.03%. Sources: HK MoneyClub, AP, Matrix News, USAGOLD, ND FX, Global-View, AAA via JBizNews, Vietstock, Doanh nghiep va Tiep thi."
+ },
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.430,92",
+      "en": "7,430.92"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Nghỉ lễ Giáng sinh; giá đóng cửa 24/12",
+      "en": "Closed for Christmas; 24 Dec close"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "25.187,15",
+      "en": "25,187.15"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Nghỉ lễ Giáng sinh; giá đóng cửa 24/12",
+      "en": "Closed for Christmas; 24 Dec close"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "50.539,15",
+      "en": "50,539.15"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Nghỉ lễ Giáng sinh; giá đóng cửa 24/12",
+      "en": "Closed for Christmas; 24 Dec close"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "60.245,04",
+      "en": "60,245.04"
+     },
+     "change": {
+      "vi": "−0,61%",
+      "en": "−0.61%"
+     },
+     "note": {
+      "vi": "−370,35 điểm; SoftBank −1,73%; CPI Tokyo 3,1%",
+      "en": "−370.35 points; SoftBank −1.73%; Tokyo CPI 3.1%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "22.697,41",
+      "en": "22,697.41"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Nghỉ lễ; giá đóng cửa 24/12",
+      "en": "Closed; 24 Dec close"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.557,74",
+      "en": "3,557.74"
+     },
+     "change": {
+      "vi": "−0,72%",
+      "en": "−0.72%"
+     },
+     "note": {
+      "vi": "−25,99 điểm; cổ phiếu chip giảm vì luật chip Mỹ",
+      "en": "−25.99 points; chip stocks fall on US chip bill"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "658,49",
+      "en": "658.49"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Nghỉ lễ; giá đóng cửa 24/12",
+      "en": "Closed; 24 Dec close"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, tháng 2)",
+      "en": "Brent crude (ICE, Feb)"
+     },
+     "value": {
+      "vi": "90,80",
+      "en": "90.80"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Sàn nghỉ lễ; giá chốt 24/12",
+      "en": "Exchange closed; 24 Dec settlement"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX, tháng 2)",
+      "en": "WTI crude (NYMEX, Feb)"
+     },
+     "value": {
+      "vi": "80,93",
+      "en": "80.93"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Sàn nghỉ lễ; giá chốt 24/12",
+      "en": "Exchange closed; 24 Dec settlement"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng (USD/ounce)",
+      "en": "Gold (USD/oz)"
+     },
+     "value": {
+      "vi": "≈3.650–3.658",
+      "en": "≈3,650–3,658"
+     },
+     "change": {
+      "vi": "≈+0,5–1%",
+      "en": "≈+0.5–1%"
+     },
+     "note": {
+      "vi": "Giao ngay; Mỹ và London nghỉ lễ; bạc +2%",
+      "en": "Spot; US and London closed; silver +2%"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "≈161,9",
+      "en": "≈161.9"
+     },
+     "change": {
+      "vi": "≈0%",
+      "en": "≈0%"
+     },
+     "note": {
+      "vi": "Chưa vượt mốc 162",
+      "en": "Holding below 162"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "≈1,070",
+      "en": "≈1.070"
+     },
+     "change": {
+      "vi": "≈0%",
+      "en": "≈0%"
+     },
+     "note": {
+      "vi": "Thanh khoản mỏng dịp lễ",
+      "en": "Thin holiday liquidity"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.701",
+      "en": "25,701"
+     },
+     "change": {
+      "vi": "−12 đồng",
+      "en": "−12 dong"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN 25/12; Vietcombank bán 26.150",
+      "en": "SBV central rate 25 Dec; Vietcombank selling 26,150"
+     }
+    }
+   ]
+  }
+ ]
+}

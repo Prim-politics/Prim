@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-26T06:00:00Z'
+edition: '2026-12-26'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 8
+read_minutes: 1
+sources:
+- title: 'CNN: Pope Leo''s Christmas message, ''wake-up call'' needed on AI'
+  url: https://edition.cnn.com/2026/12/25/world/pope-leo-christmas-message-ai-intl
+- title: 'America Magazine: On Christmas Day, Pope Leo says birth of Jesus is a ''wake-up call'''
+  url: https://www.americamagazine.org/news/2026/12/25/christmas-pope-leo-jesus-urbi-et-orbi-artificial-intelligence/
+- title: 'Vatican News: Christmas awakens us from the slumber behind so many tragedies'
+  url: https://www.vaticannews.va/en/pope/news/2026-12/pope-urbi-et-orbi-wake-up-christmas-humanity-peace.html

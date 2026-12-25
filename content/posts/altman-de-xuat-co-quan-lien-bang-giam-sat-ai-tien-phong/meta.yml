@@ -1,0 +1,28 @@
+type: article
+publish_at: '2026-12-26T06:00:00Z'
+edition: '2026-12-26'
+hold: false
+pick: false
+analysis: true
+category: tech
+rank: 7
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Thẻ tóm tắt đề xuất cơ quan liên bang về AI của Sam Altman
+  en: Cards summarising Sam Altman's proposed federal AI agency
+image_credit:
+  vi: 'Đồ họa: Prim. Nội dung: Yahoo News, Unite.AI, AI Weekly.'
+  en: 'Graphic: Prim. Content: Yahoo News, Unite.AI, AI Weekly.'
+low_reliability:
+  vi: Prim chưa đọc được bài đăng gốc trên X; nội dung đề xuất được tổng hợp qua các nguồn thứ cấp.
+  en: Prim has not read the original post on X; the proposal is summarised from secondary sources.
+sources:
+- title: 'Yahoo News: Sam Altman proposes a new federal agency'
+  url: https://www.yahoo.com/news/politics/articles/sam-altman-proposes-federal-agency-221938062.html
+- title: 'Unite.AI: Sam Altman proposes federal AI agency with capability limits'
+  url: https://www.unite.ai/sam-altman-proposes-federal-ai-agency-with-capability-limits/
+- title: 'Yahoo Finance: Sam Altman wants a federal agency to cap how smart AI can get'
+  url: https://finance.yahoo.com/technology/ai/articles/sam-altman-wants-federal-agency-152352387.html
+- title: 'AI Weekly: OpenAI resumes EIM-1 after employee, not model, cut monitoring'
+  url: https://aiweekly.co/alerts/openai-resumes-eim-1-after-employee-not-model-cut-monitoring

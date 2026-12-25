@@ -1,0 +1,19 @@
+type: brief
+publish_at: '2026-12-26T06:00:00Z'
+edition: '2026-12-26'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 11
+read_minutes: 1
+low_reliability:
+  vi: Tuyên bố của IRGC chỉ đến từ truyền thông nhà nước Iran, chưa được xác nhận độc lập.
+  en: The IRGC claim comes only from Iranian state media and has not been independently confirmed.
+sources:
+- title: 'Al Jazeera: As Trump again threatens Iran, what are the war''s prospects in 2027?'
+  url: https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027
+- title: 'Al Jazeera: Drone attacks target three oil tankers near Basra'
+  url: https://aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports
+- title: 'Between Extremes: News Brief, Friday 25 December 2026'
+  url: https://themoderatecase.substack.com/p/news-brief-friday-december-25-2026

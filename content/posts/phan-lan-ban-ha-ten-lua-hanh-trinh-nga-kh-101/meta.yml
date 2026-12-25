@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-26T06:00:00Z'
+edition: '2026-12-26'
+hold: false
+pick: true
+analysis: true
+category: geo
+rank: 1
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian vụ Phần Lan bắn hạ vật thể nghi là tên lửa Kh-101 ngày 23/12
+  en: Timeline of Finland shooting down a suspected Kh-101 missile on 23 December
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Yle, Al Jazeera.'
+  en: 'Graphic: Prim. Data: Yle, Al Jazeera.'
+low_reliability:
+  vi: Loại tên lửa là đánh giá sơ bộ của Tổng thống Phần Lan; cuộc điều tra chưa kết thúc. Các nguồn ghi khác nhau về nơi vật thể bị bắn hạ (miền Trung hay vùng Ostrobothnia).
+  en: The missile type is the Finnish president's preliminary assessment and the investigation is ongoing. Sources differ on where the object was downed (Central Finland or Ostrobothnia).
+sources:
+- title: 'Al Jazeera: Finland says it likely shot down an armed Russian cruise missile'
+  url: https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile
+- title: 'Yle: Stubb says object shot down by Finland "highly likely" a Russian cruise missile'
+  url: https://yle.fi/a/74-20264001
+- title: 'The Washington Post: Finland says it downed a suspected Russian cruise missile carrying explosives'
+  url: https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/
+- title: 'Kyiv Post: Finland says shot-down object likely Russian Kh-101 missile'
+  url: https://www.kyivpost.com/post/93947
+- title: 'CTV News: Finland says it ''highly likely'' downed a Russian cruise missile'
+  url: https://www.ctvnews.ca/world/russia-ukraine-war/article/finland-says-highly-likely-it-downed-russian-cruise-missile/

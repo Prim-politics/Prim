@@ -1,0 +1,19 @@
+type: brief
+publish_at: '2026-12-26T06:00:00Z'
+edition: '2026-12-26'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 13
+read_minutes: 1
+low_reliability:
+  vi: Số liệu khối ngoại và thanh khoản của tuần chỉ dựa trên một nguồn.
+  en: Weekly foreign-flow and turnover figures rely on a single source.
+sources:
+- title: 'Công Luận: Chứng khoán hôm nay 25/12/2026, VN-Index giảm 70 điểm trong tuần'
+  url: https://congluan.vn/chung-khoan-hom-nay-25122026-vn-index-giam-70-diem-trong-tuan-lui-ve-vung-1570-diem-post372439.html
+- title: 'Vietstock qua Investing.com: Tuần 21–25/12, tỷ giá trung tâm và ngân hàng đồng loạt giảm'
+  url: https://vn.investing.com/news/economy-news/tuan-212512-usdindex-ha-nhiet-truoc-ky-nghi-le-ty-gia-trung-tam-va-ngan-hang-dong-loat-giam-2792559
+- title: 'Doanh nghiệp và Tiếp thị: Tỷ giá USD ngày 25/12, tỷ giá trung tâm ở mức 25.701 đồng'
+  url: https://doanhnghieptiepthi.vn/ty-gia-usd-ngay-25-12-ty-gia-trung-tam-o-muc-25701-dong-161261225110509712.htm

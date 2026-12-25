@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-26T06:00:00Z'
+edition: '2026-12-26'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 9
+read_minutes: 1
+low_reliability:
+  vi: Tin dựa trên các trang tổng hợp thứ cấp; Prim chưa đọc được thông báo gốc của OpenAI.
+  en: Based on secondary aggregator sites; Prim has not read OpenAI's original statement.
+sources:
+- title: 'AI Weekly: OpenAI resumes EIM-1 after employee, not model, cut monitoring'
+  url: https://aiweekly.co/alerts/openai-resumes-eim-1-after-employee-not-model-cut-monitoring
+- title: 'The Intelligent: OpenAI resumes internal EIM-1 testing under stricter controls'
+  url: https://theintelligent.us/technology/2026/openai-resumes-internal-eim-1-model-testing-under-stricter-controls-after-review

@@ -1,0 +1,28 @@
+type: article
+publish_at: '2026-12-26T06:00:00Z'
+edition: '2026-12-26'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 2
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: Lịch ba đợt ngừng bắn 48 giờ ở Ukraine dịp lễ cuối năm
+  en: Schedule of three 48-hour holiday truces in Ukraine
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AP qua ABC News (Úc), Euronews.'
+  en: 'Graphic: Prim. Data: AP via ABC News (Australia), Euronews.'
+low_reliability:
+  vi: Số vụ vi phạm do Nga tự công bố qua hãng Tass, chưa được kiểm chứng. Thông tin về cậu bé 15 tuổi ở Zaporizhzhia (bị thương hay thiệt mạng) không thống nhất giữa các bản tin.
+  en: The violation count is Russia's own claim via Tass and is unverified. Reports conflict on whether a 15-year-old boy in Zaporizhzhia was wounded or killed.
+sources:
+- title: 'ABC News (Australia), AP: Russian attack kills two as both countries trade accusations of truce violations'
+  url: https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200
+- title: 'Euronews: Russia and Ukraine accuse each other of breaching fragile Christmas ceasefire'
+  url: https://www.euronews.com/2026/12/25/russia-and-ukraine-accuse-each-other-of-breaching-fragile-christmas-ceasefire-putin-says-i
+- title: 'The Washington Post: Russian attack kills 2 as Moscow and Kyiv trade accusations'
+  url: https://www.washingtonpost.com/world/2026/12/25/russia-ukraine-war-christmas-ceasefire/711f004e-004b-11f2-80de-af242cb53285_story.html
+- title: 'Between Extremes: News Brief, Friday 25 December 2026'
+  url: https://themoderatecase.substack.com/p/news-brief-friday-december-25-2026

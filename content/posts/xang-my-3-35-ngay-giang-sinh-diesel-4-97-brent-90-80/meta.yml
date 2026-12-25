@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-26T06:00:00Z'
+edition: '2026-12-26'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 5
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ giá xăng thường Mỹ: 2,85 USD (25/12/2025), 3,59 (25/11), 3,36 (18/12), 3,35 (25/12/2026)'
+  en: 'Chart of US regular gasoline: $2.85 (25 Dec 2025), 3.59 (25 Nov), 3.36 (18 Dec), 3.35 (25 Dec 2026)'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AAA qua JBizNews.'
+  en: 'Graphic: Prim. Data: AAA via JBizNews.'
+low_reliability:
+  vi: Tuyên bố của IRGC về việc phá hủy tàu không người lái của Mỹ chưa được quân đội Mỹ xác nhận. Một bản tin AP ghi Brent 88,22 USD, khác với giá chốt 90,80 USD của sàn ICE mà Prim sử dụng.
+  en: The IRGC claim to have destroyed a US unmanned vessel has not been confirmed by the US military. One AP report gave Brent at $88.22, differing from the ICE settlement of $90.80 that Prim uses.
+sources:
+- title: 'JBizNews: Drivers pay about 50 cents more a gallon this Christmas than a year ago (AAA data)'
+  url: https://jbiznews.com/gas-prices-christmas-day-50-cents-higher-than-year-ago/
+- title: 'Fox 5 DC: Holiday gas prices give drivers big break compared to last month, but not last year'
+  url: https://www.fox5dc.com/news/holiday-gas-prices-give-drivers-big-break-compared-last-month-not-last-year
+- title: 'Global Oil Shock: Brent crude price, $90.80 close as tanker is hit off Oman'
+  url: https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/
+- title: 'Al Jazeera: As Trump again threatens Iran, what are the war''s prospects in 2027?'
+  url: https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027
+- title: 'AAA: Gas prices'
+  url: https://gasprices.aaa.com/

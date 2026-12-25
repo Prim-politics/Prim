@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-26T06:00:00Z'
+edition: '2026-12-26'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 10
+read_minutes: 1
+sources:
+- title: 'USAGOLD: Daily precious metals report, 25 December 2026'
+  url: https://www.usagold.com/daily-precious-metals-market-report-december-25-2026/
+- title: 'ND FX: Tokyo CPI and Japan jobs, daily market update 25 Dec 2026'
+  url: https://www.ndfxbonus.com/tokyo-cpi-japan-jobs-daily-market-update-dec-25-2026/
+- title: 'The Company Chronicle: Gold rises on Christmas Eve but sits 19% below a year ago'
+  url: https://thecompanychronicle.com/story/gold-silver-rise-christmas-eve-down-from-year-ago-december-24-2026
