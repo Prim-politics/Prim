@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-27T06:00:00Z'
+edition: '2026-12-27'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 8
+read_minutes: 1
+sources:
+- title: 'Euronews: Boko Haram attack killed 56 Chadian soldiers, 145 wounded'
+  url: https://www.euronews.com/2026/12/26/boko-haram-attack-killed-56-chadian-soldiers-145-wounded
+- title: 'WTNH (AP): A Boko Haram raid kills 56 Chadian soldiers'
+  url: https://www.wtnh.com/news/international/ap-an-attack-by-boko-haram-killed-56-chadian-soldiers-and-wounded-145-others-an-army-spokesperson-says/

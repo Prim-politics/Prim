@@ -1,0 +1,34 @@
+type: article
+publish_at: '2026-12-27T06:00:00Z'
+edition: '2026-12-27'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 3
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ giá Brent từ 90,02 lên 93,90 rồi về 90,80 USD/thùng
+  en: Chart of Brent from 90.02 to 93.90 and back to 90.80 dollars
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: ICE qua HDFC Sky, Global Oil Shock.'
+  en: 'Graphic: Prim. Data: ICE via HDFC Sky, Global Oil Shock.'
+low_reliability:
+  vi: Lưu lượng qua Hormuz (11,9 triệu thùng/ngày) chỉ có một nguồn thứ cấp. Tuyên bố của Iran về 7 tàu dầu trúng thủy lôi chưa có xác nhận độc lập.
+  en: The Hormuz flow figure (11.9 million b/d) comes from a single secondary source. Iran's claim that seven tankers hit mines is unconfirmed.
+sources:
+- title: 'HDFC Sky: Brent settles at $90.80 as Trump''s Iran reversal erases war premium'
+  url: https://hdfcsky.com/news/brent-settles-at-90-80-as-trumps-iran-reversal-erases-3-6percent-war-premium-mcx-crude-ends-week-0-87percent-higher
+- title: 'Global Oil Shock: Brent $90.80 close as tanker is hit off Oman'
+  url: https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-oman-kuwait-drones-24-december-2026/
+- title: 'Iran International: Iran says no serious ceasefire talks underway with US'
+  url: https://www.iranintl.com/en/202612264914
+- title: 'Middle East Eye: Araghchi says Iran not engaging in any ''serious'' ceasefire talks'
+  url: https://www.middleeasteye.net/live-blog/live-blog-update/araghchi-says-iran-not-engaging-any-serious-ceasefire-talks-us
+- title: 'gCaptain: Two tankers attacked off Oman, UKMTO says'
+  url: https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/
+- title: 'ValuePlays: Weekly Market Brief, Dec 25, 2026'
+  url: https://www.valueplays.net/2026/12/26/weekly-market-brief-dec-25-2026/
+- title: 'AAA: Holiday gas prices 50 cents higher than last year'
+  url: https://gasprices.aaa.com/holiday-gas-prices-50-cents-higher-than-last-year/

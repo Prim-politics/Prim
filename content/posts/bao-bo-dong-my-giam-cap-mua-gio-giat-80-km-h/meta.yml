@@ -1,0 +1,15 @@
+type: brief
+publish_at: '2026-12-27T06:00:00Z'
+edition: '2026-12-27'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 11
+read_minutes: 1
+sources:
+- title: 'FOX Weather: Coastal storm could ring in the New Year along the East Coast'
+  url: https://www.foxweather.com/weather-news/going-out-bang-coastal-storm-could-bomb-out-ring-new-year-along-east-coast
+low_reliability:
+  vi: Dự báo thời tiết từ một nguồn và có thể thay đổi.
+  en: Weather forecast from a single source; subject to change.

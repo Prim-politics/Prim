@@ -1,0 +1,28 @@
+type: article
+publish_at: '2026-12-27T06:00:00Z'
+edition: '2026-12-27'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 2
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: Thẻ số liệu về đợt tấn công Kyiv sáng 26/12
+  en: Data cards on the 26 December attack on Kyiv
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AP qua The Moscow Times, Kyiv Independent.'
+  en: 'Graphic: Prim. Data: AP via The Moscow Times, Kyiv Independent.'
+low_reliability:
+  vi: Số vụ vi phạm ngừng bắn do hai bên tự công bố, chưa được kiểm chứng độc lập. Các bản tin ghi lệch nhau một ngày về lịch hai đợt ngừng bắn tiếp theo.
+  en: Ceasefire violation counts are each side's own claims and are unverified. Reports differ by one day on the dates of the next two truces.
+sources:
+- title: 'The Moscow Times (AP): One killed as Kyiv hit by missiles after Christmas ceasefire'
+  url: https://www.themoscowtimes.com/2026/12/26/one-killed-as-kyiv-hit-by-missiles-after-christmas-ceasefire-a812620
+- title: 'Kyiv Independent: Russia attacks energy infrastructure shortly after Christmas ceasefire ends'
+  url: https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/
+- title: 'ABC News (Australia): One killed, 13 wounded in Russian airstrikes in Kyiv'
+  url: https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256
+- title: 'PBS NewsHour (AP): Russia hits Kyiv with missiles after Christmas truce ends'
+  url: https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1

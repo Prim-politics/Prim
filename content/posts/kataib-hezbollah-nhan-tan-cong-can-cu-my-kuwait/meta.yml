@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-27T06:00:00Z'
+edition: '2026-12-27'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 9
+read_minutes: 1
+sources:
+- title: 'The Defense Post: Kataib Hezbollah claims drone attack on US base in Kuwait'
+  url: https://thedefensepost.com/2026/12/25/kataib-hezbollah-claims-drone-attack-on-us-base-in-kuwait/
+- title: 'Gulf News: Iraq''s Kataeb Hezbollah claims responsibility for Kuwait drone attack'
+  url: https://gulfnews.com/world/mena/iran-backed-iraqi-group-kataeb-hezbollah-claims-responsibility-for-kuwait-attack-1.500796297
+low_reliability:
+  vi: Tuyên bố của Kataib Hezbollah chưa được kiểm chứng; quân đội Mỹ chưa bình luận.
+  en: Kataib Hezbollah's claim is unverified; the US military has not commented.

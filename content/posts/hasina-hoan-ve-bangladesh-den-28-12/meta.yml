@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-27T06:00:00Z'
+edition: '2026-12-27'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 7
+read_minutes: 1
+sources:
+- title: 'The Express Gazette: Sheikh Hasina defers return to Bangladesh until December 28'
+  url: https://www.express-gazette.com/world/sheikh-hasina-defers-return-to-bangladesh-until-december-28-327096
+- title: 'The Star: Bangladesh tightens security as ex-PM Hasina vows to return'
+  url: https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/24/bangladesh-tightens-security-as-ex-pm-hasina-vows-to-return
+low_reliability:
+  vi: Ngày về mới (28/12) chỉ dựa trên một bản tin dẫn thông báo của đảng Awami League.
+  en: The new return date (28 December) rests on one report citing an Awami League statement.

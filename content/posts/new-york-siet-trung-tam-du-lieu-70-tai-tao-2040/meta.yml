@@ -1,0 +1,25 @@
+type: article
+publish_at: '2026-12-27T06:00:00Z'
+edition: '2026-12-27'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 6
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: Thẻ số liệu về luật trung tâm dữ liệu của New York
+  en: Data cards on New York's data center law
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Washington Times, Văn phòng Thống đốc New York.'
+  en: 'Graphic: Prim. Data: Washington Times, New York Governor''s Office.'
+sources:
+- title: 'The Washington Times: New York enacts data center law requiring renewable power'
+  url: https://www.washingtontimes.com/news/2026/dec/24/new-york-enacts-data-center-law-requiring-renewable-power-community/
+- title: 'ABC7 New York: New data center protections signed into law by Gov. Hochul'
+  url: https://abc7ny.com/story/ny-gov-hochul-signs-new-data-center-protections-law/20193163/
+- title: 'WAMC: Hochul cuts deal to sign data center moratorium bill'
+  url: https://wamc.org/news/2026-12-24/ny-gov-hochul-cuts-deal-to-sign-data-center-moratorium-bill
+- title: 'AI.info: The Daily, Saturday 26 December 2026'
+  url: https://ai.info/daily/2026-12-26

@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-27T06:00:00Z'
+edition: '2026-12-27'
+hold: false
+pick: false
+analysis: true
+category: market
+rank: 5
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Thẻ số liệu thị trường Mỹ tuần kết thúc 24/12
+  en: Data cards on US markets for the week to 24 December
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Reuters qua GSM Global News, WiseView, ValuePlays.'
+  en: 'Graphic: Prim. Data: Reuters via GSM Global News, WiseView, ValuePlays.'
+low_reliability:
+  vi: Cách đọc “bớt nới lỏng” trong thông cáo của PBOC là diễn giải của một nguồn duy nhất. Lợi suất 2 năm chỉ có một nguồn.
+  en: The “less dovish” reading of the PBOC statement is one source's interpretation. The 2-year yield comes from a single source.
+sources:
+- title: 'GSM Global News (Reuters): Wall Street ends higher in shortened Christmas Eve session'
+  url: https://gsmglobalnews.com/article/d20261224-mktclose1.html
+- title: 'WiseView: Stocks close higher on Christmas Eve'
+  url: https://wiseview.ai/news/stock-market-close-2026-12-24
+- title: 'ValuePlays: Weekly Market Brief, Dec 25, 2026'
+  url: https://www.valueplays.net/2026/12/26/weekly-market-brief-dec-25-2026/
+- title: 'Startup Fortune: Japan''s yen sits near 162 as holiday trading raises intervention risk'
+  url: https://startupfortune.com/japans-yen-sits-near-162-as-holiday-trading-raises-intervention-risk/
+- title: 'The Company Chronicle: China''s central bank drops its counter-cyclical pledge'
+  url: https://thecompanychronicle.com/story/china-pboc-drops-counter-cyclical-pledge-december-25-2026
+- title: 'The Rio Times: USA & Canada Intelligence Brief, 26 December 2026'
+  url: https://www.riotimesonline.com/usa-canada-intelligence-brief-saturday-december-26-2026

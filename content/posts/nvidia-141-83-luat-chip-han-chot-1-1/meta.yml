@@ -1,0 +1,26 @@
+type: article
+publish_at: '2026-12-27T06:00:00Z'
+edition: '2026-12-27'
+hold: false
+pick: true
+analysis: true
+category: tech
+rank: 4
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ cột giá Nvidia: 186,50; 239,24; 119,22; 141,83 USD'
+  en: 'Bar chart of Nvidia prices: 186.50, 239.24, 119.22, 141.83 dollars'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: FinanceFeeds.'
+  en: 'Graphic: Prim. Data: FinanceFeeds.'
+low_reliability:
+  vi: Phần lớn số liệu về Nvidia và thông tin SpaceX định chi 250 tỷ USD mua chip chỉ có một nguồn; riêng tin SpaceX dựa trên một nguồn giấu tên.
+  en: Most Nvidia figures and the report that SpaceX plans to spend $250 billion on chips rest on a single source; the SpaceX report cites one unnamed source.
+sources:
+- title: 'FinanceFeeds: Nvidia stock $141.83, chip bill deadline falls on 1 January'
+  url: https://financefeeds.com/nvidia-nvda-stock-141-saturday-week-ahead-chip-bill-deadline-january-1-bull-146-bear-134/
+- title: 'WiseView: Stocks close higher on Christmas Eve'
+  url: https://wiseview.ai/news/stock-market-close-2026-12-24
+- title: 'GSM Global News (Reuters): Wall Street ends higher in shortened Christmas Eve session'
+  url: https://gsmglobalnews.com/article/d20261224-mktclose1.html

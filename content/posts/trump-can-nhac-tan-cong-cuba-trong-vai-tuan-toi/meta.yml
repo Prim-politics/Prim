@@ -1,0 +1,27 @@
+type: article
+publish_at: '2026-12-27T06:00:00Z'
+edition: '2026-12-27'
+hold: false
+pick: true
+analysis: true
+category: geo
+rank: 1
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian sức ép của Mỹ lên Cuba năm 2026
+  en: Timeline of US pressure on Cuba in 2026
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: NBC News, Reuters, France 24.'
+  en: 'Graphic: Prim. Data: NBC News, Reuters, France 24.'
+sources:
+- title: 'Korea Times (Reuters): Trump says weighing whether Cuba military action necessary'
+  url: https://www.koreatimes.co.kr/world/20261225/trump-says-weighing-whether-cuba-military-action-necessary-nbc
+- title: 'France 24: Trump to decide on Cuba intervention in the next couple of weeks'
+  url: https://france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary
+- title: 'Yahoo News: Democratic senators file war powers resolution to check Trump on Cuba'
+  url: https://www.yahoo.com/news/articles/democratic-senators-file-war-powers-040147425.html
+- title: 'Around Prague: Trump News Today, December 26, 2026'
+  url: https://aroundprague.cz/en/news/us/trump-news-today-december-26-2026-cuba-warship-sighting-lawmakers-warnings-on
+- title: 'Yad Val Journal: December 26, 2026 Daily Newsletter'
+  url: https://yadvaljournal.substack.com/p/december-26-2026-daily-newsletter
