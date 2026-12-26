@@ -1,13 +1,5 @@
 [
   {
-    "slug": "anthropic-vuot-2000-ty-usd-pho-wall-tang-tuan",
-    "added": "2026-12-19"
-  },
-  {
-    "slug": "boj-tang-lai-suat-1-5-cao-nhat-31-nam",
-    "added": "2026-12-19"
-  },
-  {
     "slug": "iran-tan-cong-14-tau-bao-hiem-hormuz-tang-40-lan",
     "added": "2026-12-20"
   },
@@ -54,5 +46,13 @@
   {
     "slug": "trump-noi-se-ky-luat-chip-khong-phu-quyet",
     "added": "2026-12-25"
+  },
+  {
+    "slug": "coinbase-bi-khai-thac-loi-nap-tien-80-86-trieu-usd",
+    "added": "2026-12-26"
+  },
+  {
+    "slug": "phan-lan-ban-ha-ten-lua-hanh-trinh-nga-kh-101",
+    "added": "2026-12-26"
   }
 ]
