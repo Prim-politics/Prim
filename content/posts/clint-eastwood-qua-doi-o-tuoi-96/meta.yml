@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-28T06:00:00Z'
+edition: '2026-12-28'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 12
+read_minutes: 1
+sources:
+- title: 'ABC7: Clint Eastwood, legendary actor and director, dies at 96'
+  url: https://abc7.com/story/clint-eastwood-oscar-winning-actor-director-dies-96/20189344/
+- title: 'WSET: Clint Eastwood dies at home in Carmel, California, at 96'
+  url: https://wset.com/news/nation-world/clint-eastwood-dies-at-home-in-carmel-california-at-96
+- title: 'Specialty Digest: World in a Day, 27/12/2026'
+  url: https://specialtydigest.com/world-in-a-day-2026-12-27/

@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-27",
+ "note": {
+  "vi": "Chủ nhật 27/12 (giờ New York): mọi thị trường lớn nghỉ cuối tuần. Bảng hiển thị giá đóng cửa gần nhất: Mỹ, châu Âu, Hồng Kông ngày 24/12; Nikkei 225 và Thượng Hải ngày 25/12. Brent và WTI là giá chốt 24/12; dầu giao dịch lại từ 18h Chủ nhật giờ New York (6h sáng 28/12 giờ Việt Nam), Prim chưa có giá phiên mở cửa. Hợp đồng Brent tháng 2 đáo hạn 30/12. Lợi suất TPCP Mỹ 10 năm 5,04%. Xăng thường Mỹ (AAA, 25/12) 3,35 USD/gallon; diesel dưới 5 USD. Vàng, USD/JPY và EUR/USD là ước tính cuối phiên thưa thớt 25/12. Thị trường Mỹ nghỉ ngày 1/1/2027. Nguồn: Reuters qua GSM Global News, Global Oil Shock, TipRanks, AAA, NPR, Vietstock.",
+  "en": "Sunday 27 Dec (New York time): all major markets were closed for the weekend. The table shows the latest closes: US, Europe and Hong Kong on 24 Dec; the Nikkei 225 and Shanghai on 25 Dec. Brent and WTI are 24 Dec settlements; oil resumes trading at 6pm Sunday New York time (6am 28 Dec Vietnam time) and Prim has no opening prices yet. February Brent expires on 30 Dec. US 10-year Treasury yield 5.04%. US regular gasoline (AAA, 25 Dec) $3.35 a gallon; diesel below $5. Gold, USD/JPY and EUR/USD are estimates from thin trading late on 25 Dec. US markets close on 1 Jan 2027. Sources: Reuters via GSM Global News, Global Oil Shock, TipRanks, AAA, NPR, Vietstock."
+ },
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.430,92",
+      "en": "7,430.92"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Cuối tuần; đóng cửa 24/12; cả tuần +1,78%",
+      "en": "Weekend; 24 Dec close; week +1.78%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "25.187,15",
+      "en": "25,187.15"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Cuối tuần; đóng cửa 24/12; cả tuần +1,2%",
+      "en": "Weekend; 24 Dec close; week +1.2%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "50.539,15",
+      "en": "50,539.15"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Cuối tuần; đóng cửa 24/12; cả tuần +1,95%",
+      "en": "Weekend; 24 Dec close; week +1.95%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "60.245,04",
+      "en": "60,245.04"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Cuối tuần; đóng cửa 25/12 (−0,61%)",
+      "en": "Weekend; 25 Dec close (−0.61%)"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "22.697,41",
+      "en": "22,697.41"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Nghỉ lễ và cuối tuần; đóng cửa 24/12",
+      "en": "Holiday and weekend; 24 Dec close"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.557,74",
+      "en": "3,557.74"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Cuối tuần; đóng cửa 25/12 (−0,72%)",
+      "en": "Weekend; 25 Dec close (−0.72%)"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "658,49",
+      "en": "658.49"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Nghỉ lễ và cuối tuần; đóng cửa 24/12",
+      "en": "Holiday and weekend; 24 Dec close"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, tháng 2)",
+      "en": "Brent crude (ICE, Feb)"
+     },
+     "value": {
+      "vi": "90,80",
+      "en": "90.80"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Giá chốt 24/12; hợp đồng đáo hạn 30/12",
+      "en": "24 Dec settlement; contract expires 30 Dec"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX, tháng 2)",
+      "en": "WTI crude (NYMEX, Feb)"
+     },
+     "value": {
+      "vi": "80,93",
+      "en": "80.93"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Giá chốt 24/12; cả tuần ≈−0,4%",
+      "en": "24 Dec settlement; week ≈−0.4%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng (USD/ounce)",
+      "en": "Gold (USD/oz)"
+     },
+     "value": {
+      "vi": "≈3.650–3.658",
+      "en": "≈3,650–3,658"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Ước tính cuối 25/12; thị trường đóng cuối tuần",
+      "en": "Estimate, late 25 Dec; market closed for weekend"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "≈161,9",
+      "en": "≈161.9"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Quanh 161,8 ngày 25/12; sát mốc 162",
+      "en": "About 161.8 on 25 Dec; near 162"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "≈1,070",
+      "en": "≈1.070"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Thanh khoản mỏng dịp lễ",
+      "en": "Thin holiday liquidity"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.701",
+      "en": "25,701"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN gần nhất (25/12)",
+      "en": "Latest SBV central rate (25 Dec)"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+type: article
+publish_at: '2026-12-28T06:00:00Z'
+edition: '2026-12-28'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 5
+read_minutes: 3
+image_alt:
+  vi: Thẻ số liệu bầu cử tổng thống Serbia
+  en: Data cards on Serbia's presidential election
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AP, CRTA, Euronews.'
+  en: 'Graphic: Prim. Data: AP, CRTA, Euronews.'
+low_reliability:
+  vi: Tỷ lệ 86,6% do phong trào Student List công bố; Ủy ban Bầu cử Cộng hòa chưa ra kết quả chính thức.
+  en: The 86.6% figure was announced by the Student List; the Republic Electoral Commission has not published official results.
+sources:
+- title: 'Nacionale: Saičić wins Serbian presidential election with more than 86% so far'
+  url: https://www.nacionale.com/en/articles/saicic-wins-serbian-presidential-election-with-over-86-percent
+- title: 'Yahoo News (Euronews): Serbia''s student-backed Radomir Saičić claims decisive election victory'
+  url: https://sg.news.yahoo.com/serbias-student-backed-radomir-sai-210523870.html
+- title: 'The Moderate Case: News Brief, Sunday 27/12/2026'
+  url: https://themoderatecase.substack.com/p/news-brief-sunday-december-27-2026
+image: graphic-{lang}.svg

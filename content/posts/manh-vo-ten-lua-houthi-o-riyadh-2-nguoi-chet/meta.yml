@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-28T06:00:00Z'
+edition: '2026-12-28'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 9
+read_minutes: 1
+sources:
+- title: 'KSAT (AP): Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed'
+  url: https://www.ksat.com/news/world/2026/12/26/debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed/
+- title: 'Al Jazeera: Missile debris kills two women in Riyadh as Yemen fighting intensifies'
+  url: https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies

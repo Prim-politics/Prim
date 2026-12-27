@@ -1,0 +1,25 @@
+type: article
+publish_at: '2026-12-28T06:00:00Z'
+edition: '2026-12-28'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 4
+read_minutes: 3
+image_alt:
+  vi: Dòng thời gian các chỉ huy quân sự Hezbollah bị Israel tiêu diệt
+  en: Timeline of Hezbollah military chiefs killed by Israel
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Times of Israel, IntelliNews qua Yahoo News.'
+  en: 'Graphic: Prim. Data: Times of Israel, IntelliNews via Yahoo News.'
+sources:
+- title: 'Times of Israel: IDF kills Hezbollah''s latest military chief in first Beirut-area strike since June'
+  url: https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/
+- title: 'Yahoo News (IntelliNews): Israel kills Hezbollah''s military chief in strike near Beirut'
+  url: https://www.yahoo.com/news/world/articles/israel-kills-hezbollahs-military-chief-143620508.html
+- title: 'Jerusalem Post: IDF kills Hezbollah chief of staff near Beirut, notified US in advance'
+  url: https://www.jpost.com/israel-news/defense-news/article-919420
+- title: 'The Moderate Case: News Brief, Sunday 27/12/2026'
+  url: https://themoderatecase.substack.com/p/news-brief-sunday-december-27-2026
+image: graphic-{lang}.svg

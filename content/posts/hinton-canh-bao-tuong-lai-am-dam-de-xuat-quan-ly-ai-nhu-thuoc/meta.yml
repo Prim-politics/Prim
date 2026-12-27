@@ -1,0 +1,23 @@
+type: article
+publish_at: '2026-12-28T06:00:00Z'
+edition: '2026-12-28'
+hold: false
+pick: false
+analysis: true
+category: tech
+rank: 7
+read_minutes: 4
+image_alt:
+  vi: Thẻ thông tin về cảnh báo AI của Geoffrey Hinton và các mốc chính sách
+  en: Cards on Geoffrey Hinton's AI warning and policy dates
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: ABC News, Anadolu.'
+  en: 'Graphic: Prim. Data: ABC News, Anadolu.'
+sources:
+- title: 'ABC News: ''Godfather of AI'' warns world risks a ''very bleak future'' if AI isn''t adequately controlled'
+  url: https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111
+- title: 'A News: Godfather of AI warns of bleak future, urges stricter AI regulation'
+  url: https://www.anews.com.tr/tech/2026/12/27/godfather-of-ai-warns-of-bleak-future-urges-stricter-ai-regulation
+- title: 'Yahoo News: ''Godfather of AI'' warns AI has little incentive to ''keep us around'''
+  url: https://www.yahoo.com/news/politics/articles/godfather-ai-warns-ai-little-162431399.html
+image: graphic-{lang}.svg

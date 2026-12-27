@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-28T06:00:00Z'
+edition: '2026-12-28'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 8
+read_minutes: 1
+sources:
+- title: 'PBS NewsHour (AP): Congo''s fastest-growing Ebola outbreak tops 7,000 deaths'
+  url: https://www.pbs.org/newshour/health/congos-fastest-growing-ebola-outbreak-tops-7000-deaths-as-violence-hinders-response
+- title: 'ABC News (Australia): Congo''s Ebola death toll pushes past 7,000'
+  url: https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296
+- title: 'Gulf News: DR Congo''s Ebola death toll passes 7,000'
+  url: https://gulfnews.com/world/africa/dr-congos-ebola-death-toll-passes-7000-as-violence-hampers-response-1.500796672

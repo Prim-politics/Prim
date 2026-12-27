@@ -1,0 +1,25 @@
+type: article
+publish_at: '2026-12-28T06:00:00Z'
+edition: '2026-12-28'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 6
+read_minutes: 3
+image_alt:
+  vi: Biểu đồ tăng trưởng lợi nhuận theo ngành của Trung Quốc 11 tháng 2026
+  en: Chart of China's profit growth by sector, Jan–Nov 2026
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Cục Thống kê Quốc gia Trung Quốc (NBS).'
+  en: 'Graphic: Prim. Data: China National Bureau of Statistics (NBS).'
+sources:
+- title: 'CGTN: China''s industrial profits rise 14.8% year on year'
+  url: https://news.cgtn.com/news/2026-12-27/China-s-industrial-profits-rise-14-8-year-on-year--1Td5PoZE0ec/p.html
+- title: 'Mugglehead: China''s industrial profit growth slows to 4.9% in November'
+  url: https://mugglehead.com/china-industrial-profits-november-2026-electronics-metals/
+- title: 'New Straits Times: China''s industrial profit growth slows to three-month low in November'
+  url: https://www.nst.com.my/business/economy/2026/12/1607138/chinas-industrial-profit-growth-slows-three-month-low-november
+- title: 'The Edge: Industrial profits in China grow 14.8% over 11 months'
+  url: https://edgeconsultancykw.com/china-industrial-profits-november-2026/
+image: graphic-{lang}.svg

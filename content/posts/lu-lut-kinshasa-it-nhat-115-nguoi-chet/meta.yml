@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-28T06:00:00Z'
+edition: '2026-12-28'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 10
+read_minutes: 1
+sources:
+- title: 'Al Jazeera: Floods kill at least 115 in DR Congo''s capital'
+  url: https://aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households
+- title: 'Anadolu Agency: Floods kill 115 in DR Congo, 12 remain missing'
+  url: https://aa.com.tr/en/africa/floods-kill-115-in-dr-congo-12-remain-missing/4170593
+- title: 'CP24 (AP): At least 115 people killed in Congo during days of flooding'
+  url: https://www.cp24.com/news/world/2026/12/24/at-least-115-people-killed-in-congo-during-days-of-flooding-in-the-capital-kinshasa/

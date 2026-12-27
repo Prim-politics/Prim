@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-28T06:00:00Z'
+edition: '2026-12-28'
+hold: false
+pick: true
+analysis: false
+category: market
+rank: 3
+read_minutes: 4
+image_alt:
+  vi: Biểu đồ giá chốt Brent từ 18/12 đến 24/12
+  en: Chart of Brent settlements from 18 to 24 December
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: ICE qua Reuters, Global Oil Shock.'
+  en: 'Graphic: Prim. Data: ICE via Reuters, Global Oil Shock.'
+low_reliability:
+  vi: Các tuyên bố tàu trúng thủy lôi chỉ đến từ IRGC và quân đội Iran; Mỹ bác bỏ, và chưa có xác nhận độc lập.
+  en: The mine-strike claims come only from the IRGC and Iran's army; the US disputes them and there is no independent confirmation.
+sources:
+- title: 'Rudaw: Iran says oil tankers hit mines near Hormuz as crude exports approach zero'
+  url: https://www.rudaw.net/english/categories/iran/1080796/iran-says-oil-tankers-hit-mines-near-hormuz-as-crude-exports-approach-zero
+- title: 'Investing.com: Projectile strikes tanker off Saudi Arabia''s Al Jubail, UKMTO says'
+  url: https://investing.com/news/economy-news/projectile-strikes-tanker-off-saudi-arabias-al-jubail-ukmto-says-5104104
+- title: 'Global Oil Shock: Brent $90.80 last close; tanker hit off Jubail'
+  url: https://globaloilshock.com/en/news/brent-crude-price-tanker-hit-jubail-ras-isa-25-december-2026/
+- title: 'KPBS (NPR): Diesel falls below $5 a gallon for the first time in months'
+  url: https://kpbs.org/news/economy/2026/12/24/diesel-falls-below-5-a-gallon-for-the-first-time-in-months
+- title: 'AAA: Gas prices'
+  url: https://gasprices.aaa.com/
+image: graphic-{lang}.svg

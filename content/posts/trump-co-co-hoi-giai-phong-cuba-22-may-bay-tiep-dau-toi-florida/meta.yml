@@ -1,0 +1,28 @@
+type: article
+publish_at: '2026-12-28T06:00:00Z'
+edition: '2026-12-28'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 2
+read_minutes: 4
+image_alt:
+  vi: Dòng thời gian các bước tăng sức ép quân sự của Mỹ quanh Cuba tuần Giáng sinh
+  en: Timeline of US military moves around Cuba in Christmas week
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AFP qua Yahoo News, The Hill qua Benzinga, AP.'
+  en: 'Graphic: Prim. Data: AFP via Yahoo News, The Hill via Benzinga, AP.'
+low_reliability:
+  vi: Câu nói của ông Trump trên Fox News hiện chỉ thấy trong một bài tổng hợp; số máy bay tiếp dầu khác nhau giữa AFP (ít nhất 22) và The Hill (khoảng 16).
+  en: Trump's Fox News remark appears in only one write-up so far; tanker counts differ between AFP (at least 22) and The Hill (about 16).
+sources:
+- title: 'Yahoo News: Lawmakers from both parties warn Trump against attacking Cuba as US military aircraft mass in Florida'
+  url: https://www.yahoo.com/news/politics/article/lawmakers-from-both-parties-warn-trump-against-attacking-cuba-as-us-military-aircraft-mass-in-florida-183824576.html
+- title: 'Benzinga: US moves more than a dozen tankers to Florida as Trump weighs military action against Cuba'
+  url: https://www.benzinga.com/news/politics/26/12/64442333/us-moves-more-than-a-dozen-tankers-to-florida-as-trump-weighs-military-action-against-cuba
+- title: 'NBC News: Lawmakers warn Trump against military action in Cuba'
+  url: https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569
+- title: 'The Moderate Case: News Brief, Sunday 27/12/2026'
+  url: https://themoderatecase.substack.com/p/news-brief-sunday-december-27-2026
+image: graphic-{lang}.svg

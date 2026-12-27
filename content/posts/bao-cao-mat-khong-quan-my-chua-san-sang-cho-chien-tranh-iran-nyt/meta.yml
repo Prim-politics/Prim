@@ -1,0 +1,28 @@
+type: article
+publish_at: '2026-12-28T06:00:00Z'
+edition: '2026-12-28'
+hold: false
+pick: true
+analysis: true
+category: geo
+rank: 1
+read_minutes: 5
+image_alt:
+  vi: 'Thẻ số liệu: lượng bom đạn gấp đôi dự báo, cần 5–10 năm để bổ sung kho'
+  en: 'Data cards: munitions use double the forecast, 5–10 years to restock'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: NYT qua Philadelphia Inquirer, Yahoo News.'
+  en: 'Graphic: Prim. Data: NYT via The Philadelphia Inquirer, Yahoo News.'
+low_reliability:
+  vi: Nội dung báo cáo chỉ được NYT thuật lại qua những người biết về tài liệu; RAND nói không thể xác nhận tính xác thực. Prim chưa đọc được bài gốc.
+  en: The report's contents come only from NYT sources familiar with the document; RAND says it cannot confirm authenticity. Prim has not read the original article.
+sources:
+- title: 'Philadelphia Inquirer (NYT): Secret report found Air Force was unprepared for Iran war'
+  url: https://www.inquirer.com/news/nation-world/iran-war-air-force-secret-report-unprepared-response-munitions-us-israel-trump-netanyahu-china-20261227.html
+- title: 'Yahoo News: Secret internal report finds US Air Force was vastly ''unprepared'' for Iran war'
+  url: https://www.yahoo.com/news/politics/articles/secret-internal-report-finds-us-180847887.html
+- title: 'The Hill: Secret Air Force study found Iran war exposed US military vulnerabilities against China'
+  url: https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/
+- title: 'Ynet: Secret report exposes US failures in Iran war'
+  url: https://www.ynetnews.com/article/rkoq2rcbml
+image: graphic-{lang}.svg
