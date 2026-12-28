@@ -1,0 +1,19 @@
+type: brief
+publish_at: '2026-12-29T06:00:00Z'
+edition: '2026-12-29'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 12
+read_minutes: 1
+low_reliability:
+  vi: Các nguồn ghi mức giảm khác nhau (khoảng 6% đến 14%) và giá khác nhau (2,76–2,96 USD), có thể do khác kỳ hạn hợp đồng và thời điểm.
+  en: Sources give different declines (about 6% to 14%) and prices ($2.76–2.96), possibly reflecting different contracts and times.
+sources:
+- title: 'TheStreet Pro: Stock market today, 28/12/2026'
+  url: https://pro.thestreet.com/stock-market-today/2026-12-28
+- title: TVG Daily Brief, 28/12/2026 (dẫn FinancialMarkets.com)
+  url: https://theverardogroup.substack.com/p/tvg-daily-brief-28-dec-2026
+- title: 'Around Prague: Trump news today, 28/12/2026'
+  url: https://aroundprague.cz/en/news/us/trump-news-today-december-28-2026-u-s-strikes-cuba-havana-cuts-ties-and-a-new

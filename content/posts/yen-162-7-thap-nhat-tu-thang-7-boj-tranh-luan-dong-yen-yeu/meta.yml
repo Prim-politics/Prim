@@ -1,0 +1,27 @@
+type: article
+publish_at: '2026-12-29T06:00:00Z'
+edition: '2026-12-29'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 6
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: Thẻ số liệu về tỷ giá yên, lãi suất BOJ, Fed và lợi suất TPCP Mỹ
+  en: Data cards on the yen, BOJ and Fed rates and US Treasury yields
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Babypips, FXStreet, BOJ, Fed.'
+  en: 'Graphic: Prim. Data: Babypips, FXStreet, BOJ, Federal Reserve.'
+sources:
+- title: 'Babypips: Financial & forex market recap, 28/12/2026'
+  url: https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28
+- title: 'FXStreet: Forex today — US launches attack on Cuba, dollar preserves its strength'
+  url: https://www.fxstreet.com/news/forex-today-us-launches-attack-on-cuba-dollar-preserves-its-strength-202612280755
+- title: 'Bank of Japan: Statement on monetary policy, 18/12/2026'
+  url: https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf
+- title: 'Stock Analysis: Fed raises rates by 0.25% to 4–4.25%, projects two more hikes in 2027'
+  url: https://stockanalysis.com/news/fed-raises-rates-december-2026/
+- title: 'TheStreet Pro: Stock market today, 28/12/2026'
+  url: https://pro.thestreet.com/stock-market-today/2026-12-28

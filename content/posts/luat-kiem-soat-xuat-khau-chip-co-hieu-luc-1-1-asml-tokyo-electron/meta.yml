@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-29T06:00:00Z'
+edition: '2026-12-29'
+hold: false
+pick: true
+analysis: true
+category: tech
+rank: 3
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: Thẻ số liệu về luật kiểm soát xuất khẩu chip của Mỹ
+  en: Data cards on the US chip export controls law
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AP qua ABC News, The Defense Post.'
+  en: 'Graphic: Prim. Data: AP via ABC News, The Defense Post.'
+low_reliability:
+  vi: 'Mức tăng giảm của cổ phiếu ASML khác nhau theo sàn và thời điểm: giảm 1,7% đầu phiên ở châu Âu (Reuters), nhưng TheStreet ghi tăng 4,3% khi Phố Wall đóng cửa.'
+  en: 'ASML''s share move differs by venue and time: down 1.7% early in Europe (Reuters) but up 4.3% at the Wall Street close according to TheStreet.'
+sources:
+- title: 'ABC News (AP): What to know about how new US chip export curbs would impact China and the world'
+  url: https://abcnews.com/International/wireStory/new-us-chip-export-curbs-impact-china-world-139205989
+- title: 'The Moderate Case: News Brief, 28/12/2026 (dẫn NBC, AP)'
+  url: https://themoderatecase.substack.com/p/news-brief-monday-december-28-2026
+- title: TVG Daily Brief, 28/12/2026 (dẫn The Defense Post)
+  url: https://theverardogroup.substack.com/p/tvg-daily-brief-28-dec-2026
+- title: 'Business Recorder (Reuters): European shares muted as energy gains offset tech losses'
+  url: https://www.brecorder.com/news/40455634/european-shares-muted-as-energy-gains-offset-tech-losses
+- title: 'TheStreet Pro: Stock market today, 28/12/2026'
+  url: https://pro.thestreet.com/stock-market-today/2026-12-28
+- title: 'ad-hoc-news: Hang Seng closes 1.38% lower at 22,383.55'
+  url: https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-1-38-prozent-lower-at-22-383-55-on-monday/70705377

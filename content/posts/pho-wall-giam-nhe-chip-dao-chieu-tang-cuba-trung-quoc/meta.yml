@@ -1,0 +1,25 @@
+type: article
+publish_at: '2026-12-29T06:00:00Z'
+edition: '2026-12-29'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 4
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ thay đổi các chỉ số chứng khoán Mỹ ngày 28/12
+  en: Chart of US stock index changes on 28 December
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Reuters, AP, TheStreet.'
+  en: 'Graphic: Prim. Data: Reuters, AP, TheStreet.'
+sources:
+- title: 'The Company Chronicle (Reuters): Stocks close lower on Cuba and China curbs, but the chip index rose 0.8%'
+  url: https://thecompanychronicle.com/story/stocks-close-chip-index-rises-cuba-china-curbs-december-28-2026
+- title: 'Yahoo Finance (AP): How major US stock indexes fared Monday 12/28/2026'
+  url: https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214251417.html
+- title: 'TheStreet Pro: Stock market today, 28/12/2026'
+  url: https://pro.thestreet.com/stock-market-today/2026-12-28
+- title: 'The Boston Report: Stocks slip, oil eases after U.S. strike on Cuba'
+  url: https://thebostonreport.com/2026/12/28/stocks-oil-bonds-december-28-2026-cuba-strike

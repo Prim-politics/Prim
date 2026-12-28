@@ -1,0 +1,19 @@
+type: brief
+publish_at: '2026-12-29T06:00:00Z'
+edition: '2026-12-29'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 10
+read_minutes: 1
+low_reliability:
+  vi: Thông tin về lá thư và các điều kiện của Iran dựa trên một quan chức Iran giấu tên (Reuters) và Axios, chưa được hai chính phủ xác nhận.
+  en: Details of the letter and Iran's conditions rest on an unnamed Iranian official (Reuters) and Axios, and have not been confirmed by either government.
+sources:
+- title: 'Eastern Herald: Oil prices today — US-Iran talks, Hormuz attacks'
+  url: https://easternherald.com/market/oil-prices-today-brent-90-us-iran-talks-hormuz-attacks/
+- title: 'HDFC Sky: Brent rises as Middle East supply risks persist despite US-Iran diplomatic push'
+  url: https://hdfcsky.com/news/brent-crude-oil-price-today-december-28-2026-brent-crude-rises-0-3percent-to-91-1-as-middle-east-supply-risks-persist-despite-us-iran-diplomatic-push
+- title: 'Everything Briefing: Global developments, 28/12/2026 (dẫn Axios, Reuters)'
+  url: https://everythingbriefing.substack.com/p/new-year-news-developments-and-todays

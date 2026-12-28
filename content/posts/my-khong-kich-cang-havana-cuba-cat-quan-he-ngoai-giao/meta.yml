@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-29T06:00:00Z'
+edition: '2026-12-29'
+hold: false
+pick: true
+analysis: false
+category: geo
+rank: 1
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian cuộc không kích của Mỹ vào Cuba và các phản ứng
+  en: Timeline of the US strikes on Cuba and the responses
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: CBS News, Axios, AP.'
+  en: 'Graphic: Prim. Data: CBS News, Axios, AP.'
+low_reliability:
+  vi: Con số 32 quả bom và danh sách các nước lên án hoặc ủng hộ hiện chỉ thấy qua các bản tổng hợp thứ cấp. Cáo buộc Cuba phát triển drone và tên lửa tấn công chưa được kiểm chứng độc lập.
+  en: The figure of 32 bombs and the list of countries condemning or backing the strikes come only from secondary digests. The claim that Cuba is building attack drones and missiles has not been independently verified.
+sources:
+- title: 'CBS News: Cuba live updates — Trump claims "new and deadly threat" led to U.S. strikes'
+  url: https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/
+- title: 'Axios: Trump''s Cuba strikes and calls for freedom echo Iran war rhetoric'
+  url: https://www.axios.com/2026/12/28/trump-cuba-strikes-iran-war-rhetoric
+- title: 'Around Prague: Trump news today, 28/12/2026'
+  url: https://aroundprague.cz/en/news/us/trump-news-today-december-28-2026-u-s-strikes-cuba-havana-cuts-ties-and-a-new
+- title: 'The Moderate Case: News Brief, 28/12/2026 (dẫn NYT, AP)'
+  url: https://themoderatecase.substack.com/p/news-brief-monday-december-28-2026
+- title: TVG Daily Brief, 28/12/2026
+  url: https://theverardogroup.substack.com/p/tvg-daily-brief-28-dec-2026

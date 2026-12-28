@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-28",
+ "note": {
+  "vi": "Thứ Hai 28/12 (giờ New York), phiên đầu tuần cuối năm, thanh khoản mỏng. Mỹ không kích Cuba và luật siết xuất khẩu chip sang Trung Quốc chi phối tâm lý. Nikkei 225 và Thượng Hải lấy từ một nguồn (Armenpress), có thể chưa phải giá đóng cửa cuối cùng. Stoxx 600 chưa có mức đóng cửa chính thức; Prim chỉ có mức thay đổi. Giá chốt WTI chưa thống nhất giữa các nguồn. Lợi suất TPCP Mỹ 10 năm 5,03–5,04%; 2 năm 4,85%. Xăng thường Mỹ (AAA) 3,33 USD/gallon, diesel 4,90 USD. Bitcoin khoảng 48.600–48.900 USD (−1,9%). VN-Index 1.556,94 (−1,03%). Thị trường Mỹ nghỉ ngày 1/1/2027. Nguồn: Reuters qua The Company Chronicle, AP qua Yahoo Finance, TheStreet, CNBC qua Beloud, Babypips, Armenpress, ad-hoc-news, Yahoo Finance, AAA, Thời báo Ngân hàng, Nhân Dân.",
+  "en": "Monday 28 Dec (New York time), the first session of the final week of the year, in thin trading. The US strikes on Cuba and the law curbing chip exports to China set the tone. The Nikkei 225 and Shanghai figures come from one source (Armenpress) and may not be final closes. The Stoxx 600 has no official closing level yet; Prim has only its change. Sources differ on the WTI settlement. US 10-year Treasury yield 5.03–5.04%; 2-year 4.85%. US regular gasoline (AAA) $3.33 a gallon, diesel $4.90. Bitcoin about $48,600–48,900 (−1.9%). VN-Index 1,556.94 (−1.03%). US markets close on 1 Jan 2027. Sources: Reuters via The Company Chronicle, AP via Yahoo Finance, TheStreet, CNBC via Beloud, Babypips, Armenpress, ad-hoc-news, Yahoo Finance, AAA, Thoi bao Ngan hang, Nhan Dan."
+ },
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.418,97",
+      "en": "7,418.97"
+     },
+     "change": {
+      "vi": "−0,16%",
+      "en": "−0.16%"
+     },
+     "note": {
+      "vi": "−11,96 điểm; giữ trên MA50 và MA200",
+      "en": "−11.96 pts; held above 50- and 200-day MAs"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "25.090,63",
+      "en": "25,090.63"
+     },
+     "change": {
+      "vi": "−0,38%",
+      "en": "−0.38%"
+     },
+     "note": {
+      "vi": "−96,52 điểm; chỉ số chip SOX +0,84%",
+      "en": "−96.52 pts; SOX chip index +0.84%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "50.481,92",
+      "en": "50,481.92"
+     },
+     "change": {
+      "vi": "−0,11%",
+      "en": "−0.11%"
+     },
+     "note": {
+      "vi": "−57,23 điểm",
+      "en": "−57.23 pts"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "59.947,27",
+      "en": "59,947.27"
+     },
+     "change": {
+      "vi": "−0,49%",
+      "en": "−0.49%"
+     },
+     "note": {
+      "vi": "Một nguồn; TOPIX +0,14%",
+      "en": "Single source; TOPIX +0.14%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "22.383,55",
+      "en": "22,383.55"
+     },
+     "change": {
+      "vi": "−1,38%",
+      "en": "−1.38%"
+     },
+     "note": {
+      "vi": "Nhóm chip và AI dẫn đầu mức giảm",
+      "en": "Chip and AI stocks led losses"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.553,67",
+      "en": "3,553.67"
+     },
+     "change": {
+      "vi": "−0,11%",
+      "en": "−0.11%"
+     },
+     "note": {
+      "vi": "Một nguồn",
+      "en": "Single source"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "—",
+      "en": "—"
+     },
+     "change": {
+      "vi": "+0,44%",
+      "en": "+0.44%"
+     },
+     "note": {
+      "vi": "Chưa có mức đóng cửa chính thức; DAX +0,57%, CAC 40 +0,23%; London nghỉ lễ",
+      "en": "No official close yet; DAX +0.57%, CAC 40 +0.23%; London closed"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, tháng 2)",
+      "en": "Brent crude (ICE, Feb)"
+     },
+     "value": {
+      "vi": "90,15",
+      "en": "90.15"
+     },
+     "change": {
+      "vi": "−0,7%",
+      "en": "−0.7%"
+     },
+     "note": {
+      "vi": "Giá chốt; giảm 0,65 USD; đáo hạn 30/12",
+      "en": "Settlement; down $0.65; expires 30 Dec"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX, tháng 2)",
+      "en": "WTI crude (NYMEX, Feb)"
+     },
+     "value": {
+      "vi": "≈79,9–80,2",
+      "en": "≈79.9–80.2"
+     },
+     "change": {
+      "vi": "≈−0,9% đến −1,3%",
+      "en": "≈−0.9% to −1.3%"
+     },
+     "note": {
+      "vi": "Các nguồn chưa thống nhất giá chốt",
+      "en": "Sources differ on the settlement"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng (USD/ounce)",
+      "en": "Gold (USD/oz)"
+     },
+     "value": {
+      "vi": "≈3.594–3.608",
+      "en": "≈3,594–3,608"
+     },
+     "change": {
+      "vi": "≈−1,1%",
+      "en": "≈−1.1%"
+     },
+     "note": {
+      "vi": "Hợp đồng tháng 2; đô la mạnh",
+      "en": "February futures; strong dollar"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "≈162,7",
+      "en": "≈162.7"
+     },
+     "change": {
+      "vi": "+0,5%",
+      "en": "+0.5%"
+     },
+     "note": {
+      "vi": "Yên yếu nhất từ cuối tháng 7",
+      "en": "Weakest yen since late July"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "≈1,067",
+      "en": "≈1.067"
+     },
+     "change": {
+      "vi": "−0,3%",
+      "en": "−0.3%"
+     },
+     "note": {
+      "vi": "DXY +0,27% lên ≈106,4",
+      "en": "DXY +0.27% to ≈106.4"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.696",
+      "en": "25,696"
+     },
+     "change": {
+      "vi": "−5 đồng",
+      "en": "−5 dong"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN ngày 28/12",
+      "en": "SBV central rate, 28 Dec"
+     }
+    }
+   ]
+  }
+ ]
+}

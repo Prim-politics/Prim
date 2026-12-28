@@ -1,0 +1,15 @@
+type: brief
+publish_at: '2026-12-29T06:00:00Z'
+edition: '2026-12-29'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 11
+read_minutes: 1
+low_reliability:
+  vi: Tin này chỉ có một nguồn thứ cấp, độ tin cậy chưa cao.
+  en: This story relies on a single secondary source and is not yet verified.
+sources:
+- title: TVG Daily Brief, 28/12/2026 (dẫn The Defense Post)
+  url: https://theverardogroup.substack.com/p/tvg-daily-brief-28-dec-2026

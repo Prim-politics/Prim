@@ -1,0 +1,26 @@
+type: article
+publish_at: '2026-12-29T06:00:00Z'
+edition: '2026-12-29'
+hold: false
+pick: false
+analysis: true
+category: market
+rank: 7
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ thâm hụt thương mại hàng hóa Mỹ tháng 9, 10 và 11 năm 2026
+  en: Chart of the US goods trade deficit in September, October and November 2026
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Cục Thống kê Mỹ qua TheStreet, Babypips.'
+  en: 'Graphic: Prim. Data: US Census Bureau via TheStreet, Babypips.'
+low_reliability:
+  vi: Chi tiết nhập khẩu kỷ lục và ước tính tác động lên GDP quý 4 hiện chỉ có từ một nguồn (TheStreet).
+  en: The record import detail and the estimated hit to fourth-quarter GDP come from a single source (TheStreet).
+sources:
+- title: 'TheStreet Pro: Stock market today, 28/12/2026'
+  url: https://pro.thestreet.com/stock-market-today/2026-12-28
+- title: 'Babypips: Financial & forex market recap, 28/12/2026'
+  url: https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-28
+- title: 'TheStreet Pro: AI imports push goods trade gap to 19-month high, well above forecasts'
+  url: https://pro.thestreet.com/market-commentary/ai-imports-push-goods-trade-gap-to-19-month-high-well-above-forecasts

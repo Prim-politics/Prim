@@ -1,0 +1,27 @@
+type: article
+publish_at: '2026-12-29T06:00:00Z'
+edition: '2026-12-29'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 2
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: Thẻ số liệu về các mốc pháp lý của quyền chiến tranh ở Mỹ
+  en: Data cards on the legal thresholds of US war powers
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Al Jazeera, CBS News.'
+  en: 'Graphic: Prim. Data: Al Jazeera, CBS News.'
+sources:
+- title: 'Al Jazeera: US Congress reacts to Trump''s military attack on Cuba'
+  url: https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba
+- title: 'CBS News: Cuba live updates'
+  url: https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/
+- title: 'Axios: Trump''s Cuba strikes and calls for freedom echo Iran war rhetoric'
+  url: https://www.axios.com/2026/12/28/trump-cuba-strikes-iran-war-rhetoric
+- title: 'Around Prague: Trump news today, 28/12/2026'
+  url: https://aroundprague.cz/en/news/us/trump-news-today-december-28-2026-u-s-strikes-cuba-havana-cuts-ties-and-a-new
+- title: 'Everything Briefing: Global developments, 28/12/2026'
+  url: https://everythingbriefing.substack.com/p/new-year-news-developments-and-todays

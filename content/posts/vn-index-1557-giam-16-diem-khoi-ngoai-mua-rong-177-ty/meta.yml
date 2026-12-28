@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-29T06:00:00Z'
+edition: '2026-12-29'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 9
+read_minutes: 1
+sources:
+- title: 'Nhân Dân: Chứng khoán ngày 28/12 — VN-Index giảm 16,2 điểm, khối ngoại mua ròng gần 177 tỷ đồng'
+  url: https://nhandan.vn/infographic-chung-khoan-ngay-2812-vn-index-giam-162-diem-khoi-ngoai-mua-rong-gan-177-ty-dong-post1013659.html
+- title: 'Vietstock: Theo dấu dòng tiền cá mập 28/12'
+  url: https://vietstock.vn/2026/12/theo-dau-dong-tien-ca-map-2812-khoi-ngoai-va-tu-doanh-cung-mua-rong-ngay-vn-index-mat-16-diem-830-1528632.htm
+- title: 'Thời báo Ngân hàng: Sáng 28/12, tỷ giá trung tâm giảm 5 đồng'
+  url: https://thoibaonganhang.vn/sang-2812-ty-gia-trung-tam-giam-5-dong-192745.html
