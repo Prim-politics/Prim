@@ -1,0 +1,15 @@
+type: brief
+publish_at: '2026-12-30T06:00:00Z'
+edition: '2026-12-30'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 10
+read_minutes: 1
+sources:
+- title: 'Around Prague: Trump news today, 29/12/2026 (dẫn Washington Post, The Independent, SCOTUSblog)'
+  url: https://aroundprague.cz/en/news/us/trump-news-today-december-29-2026-u-n-meets-on-cuba-strikes-and-a-supreme-court
+low_reliability:
+  vi: Tin này chỉ có một nguồn thứ cấp tổng hợp lại bài của Washington Post, độ tin cậy chưa cao.
+  en: This story relies on a single secondary roundup of Washington Post reporting and is not yet verified.

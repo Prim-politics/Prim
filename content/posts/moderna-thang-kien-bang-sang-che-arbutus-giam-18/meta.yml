@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-30T06:00:00Z'
+edition: '2026-12-30'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 11
+read_minutes: 1
+sources:
+- title: 'StockTitan: Stock market today live, 29/12/2026'
+  url: https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026
+- title: 'TheStreet Pro: Stock market today, 29/12/2026'
+  url: https://pro.thestreet.com/stock-market-today/2026-12-29

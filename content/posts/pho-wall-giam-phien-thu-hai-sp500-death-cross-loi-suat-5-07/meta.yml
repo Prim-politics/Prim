@@ -1,0 +1,27 @@
+type: article
+publish_at: '2026-12-30T06:00:00Z'
+edition: '2026-12-30'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 2
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ thay đổi các chỉ số chứng khoán Mỹ ngày 29/12
+  en: Chart of US stock index changes on 29 December
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AP, TheStreet.'
+  en: 'Graphic: Prim. Data: AP, TheStreet.'
+sources:
+- title: 'Yahoo Finance (AP): How major US stock indexes fared Tuesday 12/29/2026'
+  url: https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html
+- title: 'TheStreet Pro: Stock market today, 29/12/2026'
+  url: https://pro.thestreet.com/stock-market-today/2026-12-29
+- title: 'StockTitan: Stock market today live, 29/12/2026'
+  url: https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026
+- title: 'Quartz: Treasury yields rise ahead of 7-year note auction, Fed minutes'
+  url: https://qz.com/treasury-yields-rise-7-year-auction-fed-minutes-122926
+- title: 'FinancialJuice: Stocks slide as AI regulation fears trigger tech selloff'
+  url: https://features.financialjuice.com/2026/12/29/stocks-slide-as-ai-regulation-fears-trigger-tech-selloff-us-market-wrap/

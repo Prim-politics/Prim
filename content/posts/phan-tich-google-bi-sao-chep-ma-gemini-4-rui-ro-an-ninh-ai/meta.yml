@@ -1,0 +1,27 @@
+type: article
+publish_at: '2026-12-30T06:00:00Z'
+edition: '2026-12-30'
+hold: false
+pick: true
+analysis: true
+category: tech
+rank: 3
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian vụ xâm nhập mã Gemini 4 của Google
+  en: Timeline of the Google Gemini 4 code breach
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Google qua The Hacker News, TheStreet, FinancialJuice.'
+  en: 'Graphic: Prim. Data: Google via The Hacker News, TheStreet, FinancialJuice.'
+sources:
+- title: 'The Hacker News: Google confirms hackers stole Gemini 4 AI model code'
+  url: https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
+- title: 'PPC Land: Google had a Christmas break-in. Code for two Gemini models was copied'
+  url: https://ppc.land/google-had-a-christmas-break-in-code-for-two-gemini-models-was-copied/
+- title: 'Business Today: Google Gemini cyberattack — what was stolen and what remained safe'
+  url: https://businesstoday.in/technology/news/story/google-gemini-cyberattack-what-hackers-stole-from-two-ai-models-and-what-remained-safe-576284-2026-12-29
+- title: 'StockTitan: Stock market today live, 29/12/2026'
+  url: https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026
+- title: 'FinancialJuice: Stocks slide as AI regulation fears trigger tech selloff'
+  url: https://features.financialjuice.com/2026/12/29/stocks-slide-as-ai-regulation-fears-trigger-tech-selloff-us-market-wrap/

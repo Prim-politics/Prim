@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-29",
+ "note": {
+  "vi": "Thứ Ba 29/12 (giờ New York), thanh khoản mỏng cuối năm. Vụ Google bị sao chép mã Gemini 4, luật chip sắp có hiệu lực và lợi suất trên 5% kéo nhóm công nghệ giảm; S&P 500 xuất hiện “giao cắt tử thần”. Nikkei 225, Hang Seng và Thượng Hải lấy từ một nguồn (Armenpress), có thể chưa phải giá đóng cửa cuối cùng. Mức đóng cửa Stoxx 600 là gần đúng. Lợi suất TPCP Mỹ 10 năm ≈5,07%; đấu giá 7 năm 4,985%, tỷ lệ đặt mua 2,30 lần. VIX 15,56. Xăng thường Mỹ (AAA) 3,33 USD/gallon, diesel 4,91 USD. Bitcoin (hợp đồng tương lai) ≈48.200 USD (−1,3%). VN-Index 1.571,66 (+0,95%). Biên bản Fed công bố 14h ET 30/12 (2h sáng 31/12 giờ Việt Nam). Nguồn: AP qua Yahoo Finance, TheStreet, StockTitan, Oklahoma Energy Today, The Circuitry, FXStreet, Armenpress, The Private Banker, Energy News Beat, Nhân Dân, CafeF.",
+  "en": "Tuesday 29 Dec (New York time), thin year-end trading. Google's Gemini 4 code breach, the chip law taking effect and yields above 5% weighed on tech; the S&P 500 flashed a “death cross”. The Nikkei 225, Hang Seng and Shanghai figures come from one source (Armenpress) and may not be final closes. The Stoxx 600 close is approximate. US 10-year Treasury yield ≈5.07%; the 7-year auction cleared at 4.985% with a 2.30 bid-to-cover. VIX 15.56. US regular gasoline (AAA) $3.33 a gallon, diesel $4.91. Bitcoin futures ≈$48,200 (−1.3%). VN-Index 1,571.66 (+0.95%). Fed minutes due 2pm ET on 30 Dec (2am on 31 Dec Vietnam time). Sources: AP via Yahoo Finance, TheStreet, StockTitan, Oklahoma Energy Today, The Circuitry, FXStreet, Armenpress, The Private Banker, Energy News Beat, Nhan Dan, CafeF."
+ },
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.393,40",
+      "en": "7,393.40"
+     },
+     "change": {
+      "vi": "−0,34%",
+      "en": "−0.34%"
+     },
+     "note": {
+      "vi": "−25,57 điểm; MA50 cắt xuống MA200",
+      "en": "−25.57 pts; 50-day MA fell below 200-day"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "24.936,33",
+      "en": "24,936.33"
+     },
+     "change": {
+      "vi": "−0,61%",
+      "en": "−0.61%"
+     },
+     "note": {
+      "vi": "−154,30 điểm; SOX −1,9%",
+      "en": "−154.30 pts; SOX −1.9%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "50.455,94",
+      "en": "50,455.94"
+     },
+     "change": {
+      "vi": "−0,05%",
+      "en": "−0.05%"
+     },
+     "note": {
+      "vi": "−25,98 điểm",
+      "en": "−25.98 pts"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "60.755,81",
+      "en": "60,755.81"
+     },
+     "change": {
+      "vi": "+1,35%",
+      "en": "+1.35%"
+     },
+     "note": {
+      "vi": "Một nguồn; TOPIX +1,02%",
+      "en": "Single source; TOPIX +1.02%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "22.496,09",
+      "en": "22,496.09"
+     },
+     "change": {
+      "vi": "+0,50%",
+      "en": "+0.50%"
+     },
+     "note": {
+      "vi": "Một nguồn",
+      "en": "Single source"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.562,50",
+      "en": "3,562.50"
+     },
+     "change": {
+      "vi": "+0,25%",
+      "en": "+0.25%"
+     },
+     "note": {
+      "vi": "Một nguồn",
+      "en": "Single source"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "≈663",
+      "en": "≈663"
+     },
+     "change": {
+      "vi": "≈+0,2%",
+      "en": "≈+0.2%"
+     },
+     "note": {
+      "vi": "Tăng phiên thứ 8; kỷ lục 664,14 (13/11)",
+      "en": "8th straight gain; record 664.14 (13 Nov)"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, tháng 2)",
+      "en": "Brent crude (ICE, Feb)"
+     },
+     "value": {
+      "vi": "89,37",
+      "en": "89.37"
+     },
+     "change": {
+      "vi": "−0,87%",
+      "en": "−0.87%"
+     },
+     "note": {
+      "vi": "Giá chốt; −0,78 USD; tháng 3: 87,18",
+      "en": "Settlement; −$0.78; March: 87.18"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX, tháng 2)",
+      "en": "WTI crude (NYMEX, Feb)"
+     },
+     "value": {
+      "vi": "78,93",
+      "en": "78.93"
+     },
+     "change": {
+      "vi": "−1,2%",
+      "en": "−1.2%"
+     },
+     "note": {
+      "vi": "Giá chốt; −0,96 USD",
+      "en": "Settlement; −$0.96"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng (USD/ounce)",
+      "en": "Gold (USD/oz)"
+     },
+     "value": {
+      "vi": "≈3.554",
+      "en": "≈3,554"
+     },
+     "change": {
+      "vi": "≈−1,4%",
+      "en": "≈−1.4%"
+     },
+     "note": {
+      "vi": "Thấp nhất tháng; đô la mạnh",
+      "en": "Monthly low; strong dollar"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "≈162,9",
+      "en": "≈162.9"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Sát vùng 163 từng bị can thiệp",
+      "en": "Near the 163 intervention zone"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "≈1,066",
+      "en": "≈1.066"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "DXY +0,3% lên 106,69, đỉnh năm",
+      "en": "DXY +0.3% to 106.69, 2026 high"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.696",
+      "en": "25,696"
+     },
+     "change": {
+      "vi": "0",
+      "en": "0"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN ngày 29/12",
+      "en": "SBV central rate, 29 Dec"
+     }
+    }
+   ]
+  }
+ ]
+}

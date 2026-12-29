@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-30T06:00:00Z'
+edition: '2026-12-30'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 8
+read_minutes: 1
+sources:
+- title: 'JNS: US destroys suspected Iranian mine-laying sea drone'
+  url: https://www.jns.org/news/world/us-destroys-suspected-iranian-mine-laying-sea-drone
+- title: 'GMA News (Reuters): Two tankers struck by projectiles near Oman'
+  url: https://www.gmanetwork.com/news/topstories/world/1013985/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says/story/
+- title: 'Energy News Beat: Two more ships struck near Hormuz'
+  url: https://energynewsbeat.co/crude-oil/two-more-ships-struck-near-hormuz-as-brent-holds-near-90-and-diesel-stays-above-4-90/

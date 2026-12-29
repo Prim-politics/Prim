@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-30T06:00:00Z'
+edition: '2026-12-30'
+hold: false
+pick: true
+analysis: false
+category: geo
+rank: 1
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian một ngày sau vụ Mỹ không kích Cuba
+  en: Timeline of the day after the US strikes on Cuba
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AP qua PBS và KSAT, Latin Times.'
+  en: 'Graphic: Prim. Data: AP via PBS and KSAT, Latin Times.'
+low_reliability:
+  vi: Con số 32 quả bom dẫn theo phát biểu của ông Trump với Fox News qua các bản tin thứ cấp. Danh sách lãnh đạo vắng mặt tại Mar-a-Lago chủ yếu dựa trên một nguồn (Latin Times) đăng trước giờ họp.
+  en: The figure of 32 bombs comes from Mr Trump's remarks to Fox News as relayed by secondary reports. The list of leaders missing the Mar-a-Lago meeting rests mainly on one source (Latin Times), published before the meeting.
+sources:
+- title: 'PBS NewsHour (AP): The latest on U.S. strikes on Cuba'
+  url: https://www.pbs.org/newshour/world/the-latest-on-u-s-strikes-on-cuba
+- title: 'KSAT (AP): The Latest: UN holds emergency meeting over US attack on Cuba'
+  url: https://www.ksat.com/news/2026/12/29/the-latest-un-holds-emergency-meeting-over-us-attack-on-cuba/
+- title: 'Security Council Report: Emergency meeting on US military strike in Cuba'
+  url: https://www.securitycouncilreport.org/whatsinblue/2026/12/emergency-meeting-on-us-strikes-in-cuba.php
+- title: 'Latin Times: After Cuba strikes, half of Trump''s invited regional leaders sit out Mar-a-Lago dinner'
+  url: https://www.latintimes.com/after-cuba-strikes-half-trumps-invited-regional-leaders-sit-out-mar-lago-dinner-603628
+- title: 'Around Prague: Trump news today, 29/12/2026 (dẫn NPR, SCOTUSblog, Newsweek)'
+  url: https://aroundprague.cz/en/news/us/trump-news-today-december-29-2026-u-n-meets-on-cuba-strikes-and-a-supreme-court

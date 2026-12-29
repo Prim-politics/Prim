@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-30T06:00:00Z'
+edition: '2026-12-30'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 4
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: Thẻ số liệu giá dầu Brent, WTI, xăng và diesel Mỹ ngày 29/12
+  en: Data cards for Brent, WTI, US gasoline and diesel on 29 December
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: ICE, NYMEX qua Oklahoma Energy Today và The Circuitry; AAA qua Energy News Beat.'
+  en: 'Graphic: Prim. Data: ICE, NYMEX via Oklahoma Energy Today and The Circuitry; AAA via Energy News Beat.'
+low_reliability:
+  vi: Giá xăng và diesel AAA ngày 29/12 chỉ thấy qua một nguồn (Energy News Beat). Iran nói các tàu trúng thủy lôi, còn UKMTO nói trúng vật thể không rõ; chưa có kết luận độc lập về thủ phạm.
+  en: AAA gasoline and diesel prices for 29 Dec come from one source (Energy News Beat). Iran says the ships hit mines while UKMTO says unknown projectiles; there is no independent finding on who was responsible.
+sources:
+- title: 'Oklahoma Energy Today: Oil prices fall below $90 despite more Iranian attacks on tankers'
+  url: https://okenergytoday.com/2026/12/oil-prices-fall-below-90-despite-more-iranian-attacks-on-tankers/
+- title: 'The Circuitry: Brent settles at $89.37 and WTI at $78.93 as Hormuz attacks fail to lift oil'
+  url: https://thecircuitry.to/article/brent-settles-at-8937-and-wti-at-7893-as-hormuz-attacks-fail-to-lift-oil-my983o9t
+- title: 'Energy News Beat: Two more ships struck near Hormuz as Brent holds near $90'
+  url: https://energynewsbeat.co/crude-oil/two-more-ships-struck-near-hormuz-as-brent-holds-near-90-and-diesel-stays-above-4-90/
+- title: 'GMA News (Reuters): Two tankers struck by projectiles near Oman while transiting Hormuz'
+  url: https://www.gmanetwork.com/news/topstories/world/1013985/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says/story/
+- title: 'AAA: Gas prices'
+  url: https://gasprices.aaa.com/

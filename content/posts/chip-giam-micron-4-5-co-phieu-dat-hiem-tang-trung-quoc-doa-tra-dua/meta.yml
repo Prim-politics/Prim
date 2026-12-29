@@ -1,0 +1,28 @@
+type: article
+publish_at: '2026-12-30T06:00:00Z'
+edition: '2026-12-30'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 6
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ biến động cổ phiếu chip, đất hiếm và an ninh mạng ngày 29/12
+  en: Chart of chip, rare earth and cybersecurity stock moves on 29 December
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: StockTitan, TheStreet.'
+  en: 'Graphic: Prim. Data: StockTitan, TheStreet.'
+low_reliability:
+  vi: Thông tin Trung Quốc cân nhắc siết hoặc cấm xuất khẩu đất hiếm hiện chỉ đến từ các bản tin thứ cấp, chưa có văn bản chính thức.
+  en: Reports that China is weighing tighter rare earth curbs or a ban come only from secondary outlets; there is no official document.
+sources:
+- title: 'StockTitan: Stock market today live, 29/12/2026'
+  url: https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026
+- title: 'TheStreet Pro: Stock market today, 29/12/2026'
+  url: https://pro.thestreet.com/stock-market-today/2026-12-29
+- title: 'Kalkine: How China warned of ''resolute countermeasures'' over the new US chip law'
+  url: https://kalkine.com/news/general-news/how-china-warned-of-resolute-countermeasures-over-the-new-us-chip-law
+- title: 'Seoul Economic Daily: China weighs rare earths, robots, law to counter US chip act'
+  url: https://en.sedaily.com/world/2026/12/30/china-weighs-rare-earths-robots-law-to-counter-us-chip-act

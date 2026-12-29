@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2026-12-30T06:00:00Z'
+edition: '2026-12-30'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 9
+read_minutes: 1
+sources:
+- title: 'Nhân Dân: Chứng khoán ngày 29/12, VN-Index hồi 14,76 điểm'
+  url: https://nhandan.vn/infographic-chung-khoan-ngay-2912-vn-index-hoi-1476-diem-khoi-ngoai-mua-rong-hon-550-ty-dong-post1014155.html
+- title: 'CafeF: Khối ngoại trở lại gom cổ phiếu ngân hàng, VN-Index bật tăng'
+  url: https://cafef.vn/khoi-ngoai-tro-lai-gom-co-phieu-ngan-hang-vn-index-bat-tang-188261229184937585.chn
+- title: 'Doanh nghiệp Kinh tế Xanh: Tỷ giá USD hôm nay 29/12/2026'
+  url: https://doanhnghiepkinhtexanh.vn/ty-gia-usd-hom-nay-29122026-vietcombank-ban-ra-26160-dong-a58326.html

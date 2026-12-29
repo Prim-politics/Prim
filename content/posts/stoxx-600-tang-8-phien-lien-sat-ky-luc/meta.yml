@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-30T06:00:00Z'
+edition: '2026-12-30'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 7
+read_minutes: 1
+sources:
+- title: 'The Private Banker: Europe''s Stoxx 600 extends winning streak to eight sessions'
+  url: https://leprivatebanker.com/2026/12/29/europes-stoxx-600-extends-winning-streak-to-eight-sessions-at-663-within-about-0-2-of-its-november-record/
+- title: 'Yahoo Finance (dpa): European stocks close higher again in thin trade'
+  url: https://finance.yahoo.com/markets/world-indices/articles/european-stocks-close-higher-again-191828424.html
+low_reliability:
+  vi: Mức đóng cửa chính xác của Stoxx 600 chủ yếu dựa trên một nguồn; Prim ghi giá trị gần đúng.
+  en: The exact Stoxx 600 close rests mainly on one source; Prim gives an approximate level.

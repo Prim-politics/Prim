@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-30T06:00:00Z'
+edition: '2026-12-30'
+hold: false
+pick: false
+analysis: true
+category: market
+rank: 5
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Thẻ lãi suất điều hành của Fed, ECB, BOE và BOJ sau các cuộc họp tháng 12
+  en: Policy rate cards for the Fed, ECB, BOE and BOJ after their December meetings
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: các ngân hàng trung ương qua FXNX.'
+  en: 'Graphic: Prim. Data: central banks via FXNX.'
+low_reliability:
+  vi: Xác suất 85% Fed tăng lãi tháng 1 chỉ thấy qua một nguồn (FXStreet). Giá vàng giữa các nguồn chênh nhau do khác thời điểm và loại hợp đồng.
+  en: The 85% probability of a January Fed hike comes from one source (FXStreet). Gold prices differ across sources because of timing and contract type.
+sources:
+- title: 'FXStreet: Gold price sinks below $3,600 as US Dollar hits fresh 2026 high'
+  url: https://www.fxstreet.com/news/gold-price-sinks-below-3-600-as-us-dollar-hits-fresh-2026-high-202612291809
+- title: 'USAGOLD: Daily precious metals market report, 29/12/2026'
+  url: https://www.usagold.com/daily-precious-metals-market-report-december-29-2026/
+- title: 'TheStreet Pro: Stock market today, 29/12/2026'
+  url: https://pro.thestreet.com/stock-market-today/2026-12-29
+- title: 'FXNX: Central bank roundup, December 2026'
+  url: https://fxnx.com/en/blog/central-bank-roundup-december-2026-fed-ecb-boe-boj
+- title: 'NAI500: Yen slides to 162.91, but traders still doubt intervention'
+  url: https://nai500.com/blog/2026/12/yen-slides-to-162-91-but-traders-still-doubt-intervention/
