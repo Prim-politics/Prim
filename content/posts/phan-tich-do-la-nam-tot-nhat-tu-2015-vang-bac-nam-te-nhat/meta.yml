@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-31T06:00:00Z'
+edition: '2026-12-31'
+hold: false
+pick: false
+analysis: true
+category: market
+rank: 6
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ thanh thay đổi năm 2026: Brent +43%, DXY +8,8%, vàng −17%, bạc −40%'
+  en: 'Bar chart of 2026 changes: Brent +43%, DXY +8.8%, gold −17%, silver −40%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Reuters, USAGOLD, TipRanks.'
+  en: 'Graphic: Prim. Data: Reuters, USAGOLD, TipRanks.'
+low_reliability:
+  vi: Giá vàng giữa các nguồn chênh nhau (khoảng 3.500–3.560 USD) do khác thời điểm và loại hợp đồng.
+  en: Gold prices differ across sources (about $3,500–3,560) because of timing and contract type.
+sources:
+- title: 'Global Banking & Finance (Reuters): Dollar holds gains after Fed minutes'
+  url: https://www.globalbankingandfinance.com/dollar-holds-gains-fed-meeting-minutes/
+- title: 'USAGOLD: Daily precious metals report, 30/12/2026'
+  url: https://www.usagold.com/daily-precious-metals-market-report-december-30-2026/
+- title: 'VPSI: Gold price tests $3,500 as Fed minutes fuel more rate hike bets'
+  url: https://www.vpsi.org/gold-price-tests-3500-as-fed-minutes-fuel-more-rate-hike-bets/
+- title: 'TipRanks: Oil prices drop over 2% (year-to-date figures)'
+  url: https://www.tipranks.com/news/oil-prices-drop-over-2-after-surprise-u-s-stockpile-build-offsets-saudi-and-cuba-risks
+- title: 'VOV: Tỷ giá trung tâm 30/12 lên 25.702 đồng/USD'
+  url: https://vov.vn/thi-truong/ty-gia-usd-hom-nay-3012-ty-gia-trung-tam-tang-len-25702-vnd-dongusd-post1802009.vov
+- title: 'Archyde: US stocks close lower as AI fears, yields weigh'
+  url: https://www.archyde.com/stocks-close-lower-fears-yields-weigh/

@@ -1,0 +1,30 @@
+type: article
+publish_at: '2026-12-31T06:00:00Z'
+edition: '2026-12-31'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 5
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: chiến sự Mỹ–Iran tháng thứ 11, dòng dầu Hormuz 11,7 triệu thùng/ngày'
+  en: 'Cards: US–Iran war in month 11, Hormuz flows 11.7 million barrels a day'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Kpler qua TipRanks, Bloomberg qua Rigzone.'
+  en: 'Graphic: Prim. Data: Kpler via TipRanks, Bloomberg via Rigzone.'
+low_reliability:
+  vi: Chi tiết cuộc họp ở Mar-a-Lago chỉ dựa trên quan chức giấu tên qua một trang tổng hợp tin; Nhà Trắng chưa bình luận.
+  en: Details of the Mar-a-Lago meeting rest on unnamed officials via a single news aggregator; the White House has not commented.
+sources:
+- title: 'GSM Global News: Trump convenes cabinet-level meeting at Mar-a-Lago on Iran'
+  url: https://gsmglobalnews.com/article/d20261230-iranmeet1.html
+- title: 'Rigzone (Bloomberg): Oil slides as US crude stockpiles surge'
+  url: https://rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article
+- title: 'APA: Axios — Trump may resume large-scale military operations against Iran'
+  url: https://en.apa.az/america/axios-trump-may-resume-large-scale-military-operations-against-iran-in-coming-weeks-545266
+- title: 'TipRanks: Oil prices drop over 2% (Kpler Hormuz flows)'
+  url: https://www.tipranks.com/news/oil-prices-drop-over-2-after-surprise-u-s-stockpile-build-offsets-saudi-and-cuba-risks
+- title: 'Eastern Herald: Houthi threats and Jazan tanker strike'
+  url: https://easternherald.com/market/brent-crude-oil-price-december-30-2026-us-crude-build-houthi-saudi/

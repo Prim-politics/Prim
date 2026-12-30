@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-31T06:00:00Z'
+edition: '2026-12-31'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 11
+read_minutes: 1
+sources:
+- title: 'MLQ.ai: Stoxx 600 edges up into year-end as RS Group sinks 7.7% on cyberattack'
+  url: https://mlq.ai/news/stoxx-600-edges-up-into-year-end-as-rs-group-sinks-77-on-cyberattack/
+- title: 'Irish Times: European stocks extend gains for ninth day'
+  url: https://www.irishtimes.com/business/2026/12/30/european-stocks-extend-gains-for-ninth-day-in-year-end-rally/

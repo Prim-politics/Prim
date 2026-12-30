@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-30",
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.331,44",
+      "en": "7,331.44"
+     },
+     "change": {
+      "vi": "−0,84%",
+      "en": "−0.84%"
+     },
+     "note": {
+      "vi": "−61,96 điểm; giảm phiên thứ 3",
+      "en": "−61.96 pts; third straight loss"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "24.729,82",
+      "en": "24,729.82"
+     },
+     "change": {
+      "vi": "−0,83%",
+      "en": "−0.83%"
+     },
+     "note": {
+      "vi": "Nvidia −2,46%",
+      "en": "Nvidia −2.46%"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "49.962,51",
+      "en": "49,962.51"
+     },
+     "change": {
+      "vi": "−0,98%",
+      "en": "−0.98%"
+     },
+     "note": {
+      "vi": "−493,43 điểm; dưới mốc 50.000",
+      "en": "−493.43 pts; below 50,000"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "61.060,46",
+      "en": "61,060.46"
+     },
+     "change": {
+      "vi": "+0,50%",
+      "en": "+0.50%"
+     },
+     "note": {
+      "vi": "Phiên cuối năm; cả năm ≈ +21%",
+      "en": "Final session; ≈ +21% in 2026"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "22.723,81",
+      "en": "22,723.81"
+     },
+     "change": {
+      "vi": "+1,01%",
+      "en": "+1.01%"
+     },
+     "note": {
+      "vi": "",
+      "en": ""
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.583,57",
+      "en": "3,583.57"
+     },
+     "change": {
+      "vi": "+0,6%",
+      "en": "+0.6%"
+     },
+     "note": {
+      "vi": "",
+      "en": ""
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "662,90",
+      "en": "662.90"
+     },
+     "change": {
+      "vi": "≈ +0,1%",
+      "en": "≈ +0.1%"
+     },
+     "note": {
+      "vi": "Tăng phiên thứ 9 liên tiếp",
+      "en": "Ninth straight gain"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, T2)",
+      "en": "Brent crude (ICE, Feb)"
+     },
+     "value": {
+      "vi": "87,03",
+      "en": "87.03"
+     },
+     "change": {
+      "vi": "−2,62%",
+      "en": "−2.62%"
+     },
+     "note": {
+      "vi": "Giá chốt; −2,34 USD; hợp đồng đáo hạn",
+      "en": "Settlement; −$2.34; contract expiry"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX, T2)",
+      "en": "WTI crude (NYMEX, Feb)"
+     },
+     "value": {
+      "vi": "76,36",
+      "en": "76.36"
+     },
+     "change": {
+      "vi": "−3,26%",
+      "en": "−3.26%"
+     },
+     "note": {
+      "vi": "Giá chốt; tồn kho Mỹ +4,96 triệu thùng",
+      "en": "Settlement; US stocks +4.96m bbl"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng (USD/oz)",
+      "en": "Gold (USD/oz)"
+     },
+     "value": {
+      "vi": "≈ 3.500–3.560",
+      "en": "≈ 3,500–3,560"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Dao động trong ngày; cả năm ≈ −17%",
+      "en": "Intraday range; ≈ −17% in 2026"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "162,28",
+      "en": "162.28"
+     },
+     "change": {
+      "vi": "−0,28%",
+      "en": "−0.28%"
+     },
+     "note": {
+      "vi": "Yên tăng nhẹ; vùng can thiệp",
+      "en": "Yen firmer; intervention zone"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "1,0604",
+      "en": "1.0604"
+     },
+     "change": {
+      "vi": "−0,19%",
+      "en": "−0.19%"
+     },
+     "note": {
+      "vi": "DXY ≈ 106,9",
+      "en": "DXY ≈ 106.9"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.702",
+      "en": "25,702"
+     },
+     "change": {
+      "vi": "+6 đồng",
+      "en": "+6"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN 30/12",
+      "en": "SBV central rate, 30 Dec"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "vi": "Nguồn: Motley Fool, BigGo Finance, AP qua SSBCrack, MLQ.ai, ICE qua Reuters, Reuters qua Global Banking & Finance, USAGOLD, VOV. Giá vàng khác nhau giữa các nguồn do khác thời điểm.",
+  "en": "Sources: Motley Fool, BigGo Finance, AP via SSBCrack, MLQ.ai, ICE via Reuters, Reuters via Global Banking & Finance, USAGOLD, VOV. Gold prices vary across sources because of timing."
+ }
+}

@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2026-12-31T06:00:00Z'
+edition: '2026-12-31'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 7
+read_minutes: 1
+sources:
+- title: 'TimesLIVE (AFP): Russia pounds Ukraine on eve of New Year truce'
+  url: https://www.timeslive.co.za/news/world/2026-12-30-russia-pounds-ukraine-on-eve-of-new-year-truce/
+- title: 'AP via KSAT: Russia hits Ukrainian military and energy sites ahead of POW swap'
+  url: https://www.ksat.com/news/world/2026/12/30/russia-hits-ukrainian-military-and-energy-sites-ahead-of-pow-swap-and-brief-ceasefire/

@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-31T06:00:00Z'
+edition: '2026-12-31'
+hold: false
+pick: false
+analysis: true
+category: tech
+rank: 4
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ thanh: CrowdStrike tăng 3,41%, Nvidia giảm 2,46% ngày 30/12'
+  en: 'Bar chart: CrowdStrike up 3.41%, Nvidia down 2.46% on 30 December'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: BigGo Finance, Motley Fool.'
+  en: 'Graphic: Prim. Data: BigGo Finance, Motley Fool.'
+low_reliability:
+  vi: Khoản vay Oracle–Broadcom là tin báo chí, chưa được hai công ty xác nhận. Tin về Anthropic dựa trên một nguồn giấu tên của Reuters.
+  en: The Oracle–Broadcom financing is a press report not confirmed by either company. The Anthropic report rests on a single unnamed Reuters source.
+sources:
+- title: 'BigGo Finance: Nvidia drops 2.5% as AI chip competition fears spread'
+  url: https://finance.biggo.com/news/a415d2e9-53ab-4783-ac66-cad17a21e291
+- title: 'SiliconANGLE: Oracle reportedly borrowing up to $15.7B from Broadcom to buy OpenAI chips'
+  url: https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips
+- title: 'Seeking Alpha: AMD, Nvidia slump as Broadcom gets new customer for AI chip'
+  url: https://seekingalpha.com/news/4492768-amd-nvidia-slump-as-broadcom-gets-new-customer-for-ai-chip
+- title: 'Reuters via KFGO: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach'
+  url: https://kfgo.com/2026/12/30/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/
+- title: 'Motley Fool: Markets slide, but cybersecurity stocks gain'
+  url: https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/
+- title: 'AP via BNN Bloomberg: Wall Street''s losses mount'
+  url: https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/

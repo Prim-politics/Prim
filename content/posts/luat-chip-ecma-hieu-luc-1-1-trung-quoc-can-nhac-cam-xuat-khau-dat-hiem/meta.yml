@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-31T06:00:00Z'
+edition: '2026-12-31'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 8
+read_minutes: 1
+sources:
+- title: 'CBS News: A new law will bar advanced AI chip sales to China starting Jan. 1'
+  url: https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/
+- title: 'CEO Economy: China weighs rare-earth export ban as chip law nears'
+  url: https://ceoeconomy.com/article/china-weighs-rare-earth-export-ban-as-trump-prepares-to-sign-ai-chip-e
+low_reliability:
+  vi: Thông tin Trung Quốc cân nhắc cấm hoàn toàn xuất khẩu đất hiếm dựa trên nguồn tin giấu tên của Reuters.
+  en: China's possible full rare-earth export ban rests on unnamed sources cited by Reuters.

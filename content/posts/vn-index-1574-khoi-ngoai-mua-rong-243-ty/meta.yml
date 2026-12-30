@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2026-12-31T06:00:00Z'
+edition: '2026-12-31'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 10
+read_minutes: 1
+sources:
+- title: 'Dân Việt: VN-Index xanh điểm nhưng dòng tiền hụt hơi'
+  url: https://danviet.vn/vn-index-xanh-diem-nhung-dong-tien-hut-hoi-thanh-khoan-bat-ngo-boc-hoi-267-d1486595.html
+- title: 'VOV: Tỷ giá trung tâm 30/12 lên 25.702 đồng/USD'
+  url: https://vov.vn/thi-truong/ty-gia-usd-hom-nay-3012-ty-gia-trung-tam-tang-len-25702-vnd-dongusd-post1802009.vov
+low_reliability:
+  vi: Số liệu phiên 30/12 của VN-Index mới thấy qua một nguồn.
+  en: The 30 December VN-Index figures come from a single source so far.

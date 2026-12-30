@@ -1,0 +1,32 @@
+type: article
+publish_at: '2026-12-31T06:00:00Z'
+edition: '2026-12-31'
+hold: false
+pick: true
+analysis: true
+category: geo
+rank: 2
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian Mỹ–Cuba từ 28/12 đến đầu tháng 1
+  en: US–Cuba timeline from 28 December to early January
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Nhà Trắng, Deseret News, Fox News, Spectrum News.'
+  en: 'Graphic: Prim. Data: White House, Deseret News, Fox News, Spectrum News.'
+low_reliability:
+  vi: Tin Ngoại trưởng Rubio trao đổi với phía Cuba dựa trên lời ông Trump; Havana chỉ thừa nhận liên lạc không chính thức.
+  en: The report of Rubio's talks with Cuba rests on Mr Trump's account; Havana acknowledges only informal contacts.
+sources:
+- title: 'White House: Joint Declaration by the Shield of the Americas on Cuba'
+  url: https://www.whitehouse.gov/presidential-actions/2026/12/joint-declaration-by-the-shield-of-the-americas-on-cuba/
+- title: 'Deseret News: Trump finds allies on Cuba among Latin American leaders'
+  url: https://www.deseret.com/politics/2026/12/30/trump-meets-with-world-leaders-in-americas-to-discuss-cuba/
+- title: 'Fox News live: Trump says he wants to ''free Cuba'''
+  url: https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30
+- title: 'Spectrum News: Dems take control of Congress next week, with a Cuba war powers vote planned'
+  url: https://spectrumlocalnews.com/us/snplus/politics/2026/12/30/cuba-war-powers-vote-democrats-congress
+- title: 'Antiwar.com: Democrats plan Cuba war powers vote they expect Trump to veto'
+  url: https://news.antiwar.com/2026/12/30/symbolic-opposition-democrats-plan-vote-on-cuba-war-powers-resolution-they-expect-trump-to-veto/
+- title: 'CNN live: US–Cuba strikes fallout, 30/12/2026'
+  url: https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout

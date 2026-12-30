@@ -1,0 +1,31 @@
+type: article
+publish_at: '2026-12-31T06:00:00Z'
+edition: '2026-12-31'
+hold: false
+pick: true
+analysis: false
+category: market
+rank: 1
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu biên bản Fed: lãi suất 4,00–4,25%, xác suất tăng tháng 1 khoảng 85%'
+  en: 'Fed minutes cards: 4.00–4.25% rate, about 85% odds of a January hike'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Fed qua Reuters, CME FedWatch, Motley Fool.'
+  en: 'Graphic: Prim. Data: Fed via Reuters, CME FedWatch, Motley Fool.'
+sources:
+- title: 'CEO Economy: Fed minutes show nearly all officials back more rate hikes'
+  url: https://ceoeconomy.com/article/fed-minutes-show-nearly-all-officials-back-more-rate-hikes-some-weighe
+- title: 'Newscord: Fed minutes, 23 outlets compared'
+  url: https://newscord.org/article/fed-minutes-show-nearly-all-officials-see-further-rate-hikes-in-2027--Story_20261230_Fedofficialsfloatlar6a0f6ce6
+- title: 'Motley Fool: Stock market today, 30/12/2026'
+  url: https://www.fool.com/coverage/stock-market-today/2026/12/30/stock-market-today-dec-30-markets-slide-but-cybersecurity-stocks-gain/
+- title: 'AP via BNN Bloomberg: Wall Street''s losses mount in final stretch of 2026'
+  url: https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/
+- title: 'Global Banking & Finance (Reuters): Dollar holds gains after Fed minutes'
+  url: https://www.globalbankingandfinance.com/dollar-holds-gains-fed-meeting-minutes/
+- title: 'BigGo Finance: Dow plunges 493 points'
+  url: https://finance.biggo.com/news/a415d2e9-53ab-4783-ac66-cad17a21e291
+- title: 'Eurasia Business News: Stock market today, 30/12/2026'
+  url: https://eurasiabusinessnews.com/2026/12/30/stock-market-today-december-30-2026-wall-street-slips-ahead-of-fed-minutes-as-santa-rally-fades/

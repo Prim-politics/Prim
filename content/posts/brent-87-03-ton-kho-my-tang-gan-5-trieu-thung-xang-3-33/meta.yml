@@ -1,0 +1,34 @@
+type: article
+publish_at: '2026-12-31T06:00:00Z'
+edition: '2026-12-31'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 3
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: Biểu đồ giá Brent giảm từ 90,15 xuống 87,03 USD/thùng
+  en: Chart of Brent falling from 90.15 to 87.03 dollars a barrel
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: ICE qua Reuters, The Circuitry.'
+  en: 'Graphic: Prim. Data: ICE via Reuters, The Circuitry.'
+low_reliability:
+  vi: Các vụ tàu trúng đạn gần Hormuz dựa trên hãng tin nhà nước Iran; tuyên bố tấn công của Houthi chưa được Ả Rập Xê Út xác nhận.
+  en: The Hormuz ship incidents rest on Iranian state media; the Houthi strike claims have not been confirmed by Saudi Arabia.
+sources:
+- title: 'The Circuitry: Brent settles at $87.03 and WTI at $76.36'
+  url: https://thecircuitry.to/article/brent-settles-at-8703-and-wti-at-7636-as-a-us-stock-build-hits-oil-myanhmu1
+- title: 'Rigzone (Bloomberg): Oil slides as US crude stockpiles surge'
+  url: https://rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article
+- title: 'TipRanks: Oil prices drop over 2% after surprise US stockpile build'
+  url: https://www.tipranks.com/news/oil-prices-drop-over-2-after-surprise-u-s-stockpile-build-offsets-saudi-and-cuba-risks
+- title: 'Eastern Herald: Brent crude oil price, 30/12/2026'
+  url: https://easternherald.com/market/brent-crude-oil-price-december-30-2026-us-crude-build-houthi-saudi/
+- title: 'Yahoo/USA Today: Gas prices for 12/30/26'
+  url: https://www.yahoo.com/news/us/articles/gas-prices-12-30-26-162956913.html
+- title: 'FleetOwner: Diesel prices fall for 9th straight week'
+  url: https://www.fleetowner.com/emissions-efficiency/news/55427442/us-diesel-prices-fall-to-471-to-end-2026
+- title: 'AAA: Gas prices'
+  url: https://gasprices.aaa.com/
