@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2027-01-01T06:00:00Z'
+edition: '2027-01-01'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 12
+read_minutes: 1
+sources:
+- title: 'FXStreet: China''s NBS Manufacturing PMI rises to 49.5 in December'
+  url: https://www.fxstreet.com/news/chinas-nbs-manufacturing-pmi-rises-to-495-in-december-non-manufacturing-pmi-improves-to-50-202612310132
+- title: 'SCIO: China''s manufacturing PMI edges up'
+  url: http://english.scio.gov.cn/pressroom/2026-12/31/content_118834928.html

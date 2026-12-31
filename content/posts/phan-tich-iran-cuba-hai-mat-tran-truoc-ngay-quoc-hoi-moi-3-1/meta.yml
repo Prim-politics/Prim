@@ -1,0 +1,32 @@
+type: article
+publish_at: '2027-01-01T06:00:00Z'
+edition: '2027-01-01'
+hold: false
+pick: true
+analysis: true
+category: geo
+rank: 2
+read_minutes: 6
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian các mốc Iran và Cuba từ 28/2 đến 27/2/2027
+  en: Timeline of Iran and Cuba milestones from 28 February to 27 February 2027
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: NYT qua TWZ, AP, The Company Chronicle.'
+  en: 'Graphic: Prim. Data: NYT via TWZ, AP, The Company Chronicle.'
+low_reliability:
+  vi: Đánh giá của CIA về tầm bay drone Cuba dựa trên quan chức giấu tên (CNN, CBS); chưa có tài liệu công khai.
+  en: The CIA drone-range assessment rests on unnamed officials (CNN, CBS); no document has been made public.
+sources:
+- title: 'The War Zone: Trump mulls new Iran strikes while Pentagon reworks Cuba plans'
+  url: https://www.twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba
+- title: 'Yahoo News: Iran ''locked and loaded'', FM warns'
+  url: https://www.yahoo.com/news/world/articles/iran-locked-loaded-fm-warns-123322035.html
+- title: 'ABC News (AP): Cuban military increases Havana presence'
+  url: https://abcnews.com/US/wireStory/cuban-military-increases-havana-presence-days-after-trump-139288274
+- title: 'The Company Chronicle: Trump''s Cuba letter starts a war powers clock'
+  url: https://thecompanychronicle.com/story/trump-cuba-war-powers-letter-december-30-2026
+- title: 'AOL (CBS): CIA assessed Cuban-made drones couldn''t reach US'
+  url: https://www.aol.com/articles/cia-assessed-cuban-made-drones-033530000.html
+- title: 'The Defense Post: Trump letter says forces remain postured to defend Guantanamo'
+  url: https://thedefensepost.com/2026/12/31/trump-letter-congress-forces-guantanamo/

@@ -1,0 +1,25 @@
+type: article
+publish_at: '2027-01-01T06:00:00Z'
+edition: '2027-01-01'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 3
+read_minutes: 4
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ thanh: thay đổi cả năm 2026 của các chỉ số và tài sản'
+  en: 'Bar chart: full-year 2026 changes in indices and assets'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Yahoo Finance, AP.'
+  en: 'Graphic: Prim. Data: Yahoo Finance, AP.'
+sources:
+- title: 'Yahoo Finance: Dow, S&P 500, Nasdaq notch single-digit gains in 2026'
+  url: https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html
+- title: 'SSBCrack (AP): US stocks fall on final trading day of 2026'
+  url: https://news.ssbcrack.com/us-stocks-fall-on-final-trading-day-of-2026-as-oil-surges-on-iran-strike-fears/
+- title: 'Business Recorder (Reuters): European shares end 2026 with fourth straight annual gain'
+  url: https://www.brecorder.com/news/40456196/european-shares-end-2026-with-fourth-straight-annual-gain
+- title: 'Crypto Briefing: Tesla shares fall 13% in 2026'
+  url: https://cryptobriefing.com/tesla-shares-fall-13-percent-2026

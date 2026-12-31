@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2027-01-01T06:00:00Z'
+edition: '2027-01-01'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 11
+read_minutes: 1
+sources:
+- title: 'VietnamPlus: VN-Index tăng phiên cuối năm 2026 nhưng cả năm giảm hơn 11%'
+  url: https://www.vietnamplus.vn/chung-khoan-khep-nam-2026-trong-sac-xanh-vn-index-van-mat-hon-11-post1157732.vnp
+- title: 'Thời báo Ngân hàng: Tỷ giá trung tâm 31/12 ở mức 25.706 đồng'
+  url: https://thoibaonganhang.vn/sang-3112-nhnn-niem-yet-ty-gia-trung-tam-o-muc-25706-dong-192901.html

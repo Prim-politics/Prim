@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2027-01-01T06:00:00Z'
+edition: '2027-01-01'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 8
+read_minutes: 1
+sources:
+- title: 'The Defense Post: UN peacekeepers begin withdrawal from Lebanon after 48 years'
+  url: https://thedefensepost.com/2026/12/31/un-peacekeepers-withdrawal-lebanon/
+- title: 'Times of Israel: UNIFIL confirms it will start leaving south Lebanon on 31 Dec'
+  url: https://www.timesofisrael.com/unifil-confirms-it-will-start-leaving-south-lebanon-when-mandate-ends-on-dec-31/

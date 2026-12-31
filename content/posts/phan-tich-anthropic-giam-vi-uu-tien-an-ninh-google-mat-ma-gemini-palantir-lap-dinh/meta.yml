@@ -1,0 +1,30 @@
+type: article
+publish_at: '2027-01-01T06:00:00Z'
+edition: '2027-01-01'
+hold: false
+pick: false
+analysis: true
+category: tech
+rank: 5
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ thanh: an ninh mạng +143%, bộ nhớ +140%, SOX +31,8%, Tesla −13% năm 2026'
+  en: 'Bar chart: cybersecurity +143%, memory +140%, SOX +31.8%, Tesla −13% in 2026'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Yahoo Finance, AP.'
+  en: 'Graphic: Prim. Data: Yahoo Finance, AP.'
+low_reliability:
+  vi: Mức giảm của cổ phiếu Anthropic khác nhau giữa các nguồn (4–7%) và là giá trong phiên; mức trung bình của nhóm ngành chỉ từ một nguồn.
+  en: Anthropic's share drop differs across sources (4–7%) and is intraday; the sector averages come from a single source.
+sources:
+- title: 'Invezz: Why Anthropic shares are tumbling on Thursday'
+  url: https://invezz.com/news/2026/12/31/why-anthropic-shares-are-tumbling-on-thursday/
+- title: 'Cybersecurity News: Anthropic confirms hackers tried to breach its systems'
+  url: https://cybersecuritynews.com/anthropic-hacking-attempts/
+- title: 'The Hacker News: Google confirms hackers stole Gemini AI model code'
+  url: https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
+- title: 'SSBCrack (AP): US stocks fall on final trading day of 2026'
+  url: https://news.ssbcrack.com/us-stocks-fall-on-final-trading-day-of-2026-as-oil-surges-on-iran-strike-fears/
+- title: 'Yahoo Finance: Stock market today, 31/12/2026'
+  url: https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html

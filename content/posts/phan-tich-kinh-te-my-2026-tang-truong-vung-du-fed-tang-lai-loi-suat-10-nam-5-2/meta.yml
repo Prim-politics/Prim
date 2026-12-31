@@ -1,0 +1,27 @@
+type: article
+publish_at: '2027-01-01T06:00:00Z'
+edition: '2027-01-01'
+hold: false
+pick: false
+analysis: true
+category: market
+rank: 6
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu kinh tế Mỹ: GDP 2,3–2,7%, lãi suất Fed 4,00–4,25%, lợi suất 10 năm 5,20%'
+  en: 'US economy data cards: GDP 2.3–2.7%, Fed funds 4.00–4.25%, 10-year yield 5.20%'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: WSJ, Yahoo Finance, Bộ Lao động Mỹ.'
+  en: 'Graphic: Prim. Data: WSJ, Yahoo Finance, US Labor Department.'
+sources:
+- title: 'Political Wire (WSJ): A remarkably good economy has only more room to run'
+  url: https://politicalwire.com/2026/12/31/a-remarkably-good-economy-has-only-more-room-to-run/
+- title: 'Yahoo Finance: Fed signals more rate hikes in 2027'
+  url: https://finance.yahoo.com/economy/policy/articles/fed-signals-more-rate-hikes-100000532.html
+- title: 'CTOL: US jobless claims 188,000 in Christmas week'
+  url: https://www.ctol.digital/news/us-jobless-claims-188000-christmas-cyberattacks-fed-rates-2026/
+- title: 'EconoTimes: Europe roundup, 31/12/2026'
+  url: https://econotimes.com/Europe-Roundup-Euro-heads-for-9-9-annual-loss-European-shares-ends-lower-Gold-on-track-for-fourth-successive-monthly-loss-Dec-31st-2026-1791170
+- title: 'The Private Banker: Dollar index''s best year since 2015'
+  url: https://leprivatebanker.com/2026/12/31/dollar-index-closes-in-on-107-for-its-best-year-since-2015-up-9-as-the-euro-heads-for-a-9-9-loss/

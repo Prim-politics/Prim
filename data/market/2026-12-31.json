@@ -1,0 +1,259 @@
+{
+ "date": "2026-12-31",
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.265,61",
+      "en": "7,265.61"
+     },
+     "change": {
+      "vi": "−0,90%",
+      "en": "−0.90%"
+     },
+     "note": {
+      "vi": "−65,83 điểm; cả năm +6,1%",
+      "en": "−65.83 pts; +6.1% in 2026"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "24.493,17",
+      "en": "24,493.17"
+     },
+     "change": {
+      "vi": "−0,96%",
+      "en": "−0.96%"
+     },
+     "note": {
+      "vi": "Cả năm +5,3%",
+      "en": "+5.3% in 2026"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "49.520,78",
+      "en": "49,520.78"
+     },
+     "change": {
+      "vi": "−0,88%",
+      "en": "−0.88%"
+     },
+     "note": {
+      "vi": "−441,73 điểm; cả năm +3%",
+      "en": "−441.73 pts; +3% in 2026"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "61.060,46",
+      "en": "61,060.46"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Nghỉ lễ; giá chốt 30/12",
+      "en": "Holiday; 30 Dec close"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "22.773",
+      "en": "22,773"
+     },
+     "change": {
+      "vi": "+0,2%",
+      "en": "+0.2%"
+     },
+     "note": {
+      "vi": "+49 điểm; cả năm −11,15%",
+      "en": "+49 pts; −11.15% in 2026"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.610,97",
+      "en": "3,610.97"
+     },
+     "change": {
+      "vi": "+0,76%",
+      "en": "+0.76%"
+     },
+     "note": {
+      "vi": "+27,40 điểm",
+      "en": "+27.40 pts"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "662,73",
+      "en": "662.73"
+     },
+     "change": {
+      "vi": "−0,05%",
+      "en": "−0.05%"
+     },
+     "note": {
+      "vi": "Cả năm +11,9%",
+      "en": "+11.9% in 2026"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, T3)",
+      "en": "Brent crude (ICE, Mar)"
+     },
+     "value": {
+      "vi": "90,33",
+      "en": "90.33"
+     },
+     "change": {
+      "vi": "+7,13%",
+      "en": "+7.13%"
+     },
+     "note": {
+      "vi": "Giá chốt; +6,01 USD; cả năm ≈ +48%",
+      "en": "Settlement; +$6.01; ≈ +48% in 2026"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX, T2)",
+      "en": "WTI crude (NYMEX, Feb)"
+     },
+     "value": {
+      "vi": "80,87",
+      "en": "80.87"
+     },
+     "change": {
+      "vi": "+5,91%",
+      "en": "+5.91%"
+     },
+     "note": {
+      "vi": "Giá chốt; +4,51 USD; cả năm ≈ +41%",
+      "en": "Settlement; +$4.51; ≈ +41% in 2026"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng (USD/oz)",
+      "en": "Gold (USD/oz)"
+     },
+     "value": {
+      "vi": "≈ 3.550",
+      "en": "≈ 3,550"
+     },
+     "change": {
+      "vi": "≈ +0,8%",
+      "en": "≈ +0.8%"
+     },
+     "note": {
+      "vi": "Giá giao ngay sáng 31/12 (NY); cả năm ≈ −17,8%",
+      "en": "Spot, morning 31 Dec (NY); ≈ −17.8% in 2026"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "162,67",
+      "en": "162.67"
+     },
+     "change": {
+      "vi": "+0,14%",
+      "en": "+0.14%"
+     },
+     "note": {
+      "vi": "Cả năm USD +3,9% so với yên",
+      "en": "USD +3.9% vs yen in 2026"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "1,0582",
+      "en": "1.0582"
+     },
+     "change": {
+      "vi": "−0,15%",
+      "en": "−0.15%"
+     },
+     "note": {
+      "vi": "Euro cả năm ≈ −9,9%; DXY ≈ 107",
+      "en": "Euro ≈ −9.9% in 2026; DXY ≈ 107"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.706",
+      "en": "25,706"
+     },
+     "change": {
+      "vi": "+4 đồng",
+      "en": "+4"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN 31/12",
+      "en": "SBV central rate, 31 Dec"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "vi": "Nguồn: Yahoo Finance, AP, RTHK, Ad-hoc News, Reuters qua Business Recorder, Global Eye, Longbridge, Fortune/Yahoo (vàng), The Private Banker, EconoTimes, Thời báo Ngân hàng. Giá vàng và tỷ giá là mức trong ngày, có thể khác giá đóng cửa. Thị trường Mỹ, Nhật nghỉ ngày 1/1/2027.",
+  "en": "Sources: Yahoo Finance, AP, RTHK, Ad-hoc News, Reuters via Business Recorder, Global Eye, Longbridge, Fortune/Yahoo (gold), The Private Banker, EconoTimes, Thoi bao Ngan hang. Gold and FX are intraday levels and may differ from closes. US and Japanese markets are closed on 1 January 2027."
+ }
+}

@@ -1,0 +1,17 @@
+type: brief
+publish_at: '2027-01-01T06:00:00Z'
+edition: '2027-01-01'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 9
+read_minutes: 1
+low_reliability:
+  vi: Tuyên bố của Houthi chưa được Ả Rập Xê Út xác nhận; tuyên bố của cả hai bên chưa được kiểm chứng độc lập.
+  en: The Houthi claims have not been confirmed by Saudi Arabia; neither side's claims have been independently verified.
+sources:
+- title: 'The Defense Post: Saudi-led coalition says it intercepted Houthi missile fired at Riyadh'
+  url: https://thedefensepost.com/2026/12/31/saudi-houthi-missile-riyadh/
+- title: 'Anadolu: Saudi Arabia briefly issues warning for Riyadh amid Houthi threat'
+  url: https://www.aa.com.tr/en/middle-east/saudi-arabia-briefly-issues-warning-for-riyadh-amid-houthi-threat-to-strike-commercial-tower/4176349

@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2027-01-01T06:00:00Z'
+edition: '2027-01-01'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 10
+read_minutes: 1
+sources:
+- title: 'UPI: Trump signs the DEATH BETS Act to rein in prediction markets'
+  url: https://www.upi.com/Top_News/US/2026/12/30/trump-signs-death-bets-act-prediction-markets/9921798663518
+- title: 'SiliconANGLE: Trump signs the DEATH BETS Act'
+  url: https://siliconangle.com/2026/12/30/trump-signs-the-death-bets-act-outlawing-prediction-markets-on-war-terrorism-and-people-dying

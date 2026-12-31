@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2027-01-01T06:00:00Z'
+edition: '2027-01-01'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 7
+read_minutes: 1
+sources:
+- title: 'Fox News: Putin vows victory in New Year''s address as ceasefire takes effect'
+  url: https://www.foxnews.com/world/putin-rallies-troops-sons-daughters-fatherland-vows-victory-defiant-new-years-address
+- title: 'Local10 (AP): Russia and Ukraine enter 2-day New Year ceasefire'
+  url: https://www.local10.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-and-swap-hundreds-more-prisoners/

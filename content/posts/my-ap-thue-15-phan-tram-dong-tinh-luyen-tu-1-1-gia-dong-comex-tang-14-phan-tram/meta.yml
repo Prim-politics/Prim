@@ -1,0 +1,28 @@
+type: article
+publish_at: '2027-01-01T06:00:00Z'
+edition: '2027-01-01'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 4
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ thanh: giá đồng COMEX +14,3%, SHFE +8,2%, LME +6,2% ngày 31/12'
+  en: 'Bar chart: COMEX copper +14.3%, SHFE +8.2%, LME +6.2% on 31 December'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: SMM, Yahoo Finance.'
+  en: 'Graphic: Prim. Data: SMM, Yahoo Finance.'
+low_reliability:
+  vi: Giá đồng trong bài là giá trong phiên, các nguồn ghi khác nhau (COMEX tăng 11–15%); chưa có giá chốt chính thức.
+  en: Copper prices here are intraday and vary by source (COMEX up 11–15%); official settlements were not yet available.
+sources:
+- title: 'White House: Fact sheet on the American copper refining industry'
+  url: https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/
+- title: 'Yahoo Finance (24/7 Wall St.): Trump''s tariff flipped copper''s whole year in one night'
+  url: https://finance.yahoo.com/markets/commodities/articles/trump-tariff-flipped-copper-whole-123728989.html
+- title: 'SMM: COMEX, LME and SHFE copper all surge on the last trading day'
+  url: https://news.metal.com/newscontent/U4DYJN5I4YEZ2XSUXN4WABQ5IEJMS46HWSJ3VCA-will-tariffs-rewrite-coppers-yearly-chart-comex-lme-and-shfe-copper-all-surge-on-the-last-trading-day
+- title: 'Tribune India (Reuters): Trump imposes 15% tariff on refined copper'
+  url: https://tribuneindia.com/news/15-tariff-2027/trump-imposes-15-tariff-on-refined-copper-imports-from-january-1-plans-30-hike-in-2028
