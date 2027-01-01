@@ -1,0 +1,16 @@
+type: brief
+publish_at: '2027-01-02T06:00:00Z'
+edition: '2027-01-02'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 7
+read_minutes: 1
+sources:
+- title: 'PBS NewsHour (AP): Trump says he''ll sign chips export bill after truce extension'
+  url: https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china
+- title: 'CNBC: U.S., China extend trade truce by six months as Trump weighs AI chip export bill'
+  url: https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html
+- title: 'Euronews: US and China extend trade truce until July 2027'
+  url: https://www.euronews.com/2026/12/24/us-and-china-extend-trade-truce-until-july-2027-despite-tensions-over-chip-restrictions

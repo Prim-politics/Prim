@@ -1,0 +1,15 @@
+type: brief
+publish_at: '2027-01-02T06:00:00Z'
+edition: '2027-01-02'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 8
+read_minutes: 1
+low_reliability:
+  vi: Tin này chỉ có một nguồn thứ cấp, chưa có thông cáo của chính phủ Anh.
+  en: This story relies on a single secondary source; there is no UK government statement yet.
+sources:
+- title: 'The New Arab: US, Israel resume large-scale strikes against Iran'
+  url: https://www.newarab.com/news/us-israel-resume-large-scale-strikes-against-iran

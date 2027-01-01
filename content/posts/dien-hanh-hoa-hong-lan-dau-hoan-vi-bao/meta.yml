@@ -1,0 +1,14 @@
+type: brief
+publish_at: '2027-01-02T06:00:00Z'
+edition: '2027-01-02'
+hold: false
+pick: false
+analysis: false
+category: geo
+rank: 10
+read_minutes: 1
+sources:
+- title: 'NBC Palm Springs: Rose Parade expected to be postponed to January 2'
+  url: https://www.nbcpalmsprings.com/local-and-community/2026/12/30/rose-parade-expected-to-be-postponed-to-january-2-due-to-powerful-california-storm
+- title: 'Plain News: Top news, 1 January 2027'
+  url: https://plain.news/

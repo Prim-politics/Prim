@@ -1,0 +1,23 @@
+type: article
+publish_at: '2027-01-02T06:00:00Z'
+edition: '2027-01-02'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 5
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian và các điểm chính của dự thảo Luật AI Trung Quốc
+  en: Timeline and key points of China's draft AI law
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AP, Bloomberg, Business Standard.'
+  en: 'Graphic: Prim. Data: AP, Bloomberg, Business Standard.'
+sources:
+- title: 'ABC News (AP): China calls for strict controls on AI to curb ''extreme risks'''
+  url: https://abcnews.com/Business/wireStory/china-calls-strict-controls-ai-curb-extreme-risks-139296001
+- title: 'Bloomberg: China stresses safety, vows to counter foreign curbs in AI bill'
+  url: https://www.bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law
+- title: 'Business Standard: China proposes strict AI controls in draft law'
+  url: https://www.business-standard.com/technology/artificial-intelligence/china-proposes-strict-ai-controls-to-curb-extreme-risks-in-draft-law-127010100383_1.html

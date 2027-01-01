@@ -1,0 +1,259 @@
+{
+ "date": "2027-01-01",
+ "tables": [
+  {
+   "title": {
+    "vi": "Chỉ số chứng khoán",
+    "en": "Stock indices"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "S&P 500",
+      "en": "S&P 500"
+     },
+     "value": {
+      "vi": "7.265,61",
+      "en": "7,265.61"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Nghỉ lễ 1/1; giá chốt 31/12",
+      "en": "Closed 1 Jan; 31 Dec close"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nasdaq Composite",
+      "en": "Nasdaq Composite"
+     },
+     "value": {
+      "vi": "24.493,17",
+      "en": "24,493.17"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Nghỉ lễ 1/1; giá chốt 31/12",
+      "en": "Closed 1 Jan; 31 Dec close"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dow Jones",
+      "en": "Dow Jones"
+     },
+     "value": {
+      "vi": "49.520,78",
+      "en": "49,520.78"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Nghỉ lễ 1/1; giá chốt 31/12",
+      "en": "Closed 1 Jan; 31 Dec close"
+     }
+    },
+    {
+     "name": {
+      "vi": "Nikkei 225",
+      "en": "Nikkei 225"
+     },
+     "value": {
+      "vi": "61.060,46",
+      "en": "61,060.46"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Nghỉ lễ; giá chốt 30/12, mở lại 5/1",
+      "en": "Closed; 30 Dec close, reopens 5 Jan"
+     }
+    },
+    {
+     "name": {
+      "vi": "Hang Seng",
+      "en": "Hang Seng"
+     },
+     "value": {
+      "vi": "22.773",
+      "en": "22,773"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Nghỉ lễ 1/1; giá chốt 31/12",
+      "en": "Closed 1 Jan; 31 Dec close"
+     }
+    },
+    {
+     "name": {
+      "vi": "Shanghai Composite",
+      "en": "Shanghai Composite"
+     },
+     "value": {
+      "vi": "3.610,97",
+      "en": "3,610.97"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Nghỉ lễ 1/1; giá chốt 31/12",
+      "en": "Closed 1 Jan; 31 Dec close"
+     }
+    },
+    {
+     "name": {
+      "vi": "Stoxx 600",
+      "en": "Stoxx 600"
+     },
+     "value": {
+      "vi": "662,73",
+      "en": "662.73"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Nghỉ lễ 1/1; giá chốt 31/12",
+      "en": "Closed 1 Jan; 31 Dec close"
+     }
+    }
+   ]
+  },
+  {
+   "title": {
+    "vi": "Hàng hóa và tỷ giá",
+    "en": "Commodities and currencies"
+   },
+   "rows": [
+    {
+     "name": {
+      "vi": "Dầu Brent (ICE, T3)",
+      "en": "Brent crude (ICE, Mar)"
+     },
+     "value": {
+      "vi": "90,33",
+      "en": "90.33"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Nghỉ lễ 1/1; giá chốt 31/12 (trước đòn đánh Iran)",
+      "en": "Closed 1 Jan; 31 Dec settlement (before the Iran strikes)"
+     }
+    },
+    {
+     "name": {
+      "vi": "Dầu WTI (NYMEX, T2)",
+      "en": "WTI crude (NYMEX, Feb)"
+     },
+     "value": {
+      "vi": "80,87",
+      "en": "80.87"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Nghỉ lễ 1/1; giá chốt 31/12 (trước đòn đánh Iran)",
+      "en": "Closed 1 Jan; 31 Dec settlement (before the Iran strikes)"
+     }
+    },
+    {
+     "name": {
+      "vi": "Vàng (USD/oz)",
+      "en": "Gold (USD/oz)"
+     },
+     "value": {
+      "vi": "—",
+      "en": "—"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Giao dịch nghỉ lễ, không có giá chốt tin cậy; sáng 31/12 ≈ 3.550",
+      "en": "Holiday trading, no reliable close; ≈ 3,550 on 31 Dec morning"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/JPY",
+      "en": "USD/JPY"
+     },
+     "value": {
+      "vi": "162,67",
+      "en": "162.67"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Thanh khoản mỏng ngày 1/1; mức 31/12",
+      "en": "Thin trading on 1 Jan; 31 Dec level"
+     }
+    },
+    {
+     "name": {
+      "vi": "EUR/USD",
+      "en": "EUR/USD"
+     },
+     "value": {
+      "vi": "1,0582",
+      "en": "1.0582"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Thanh khoản mỏng ngày 1/1; mức 31/12",
+      "en": "Thin trading on 1 Jan; 31 Dec level"
+     }
+    },
+    {
+     "name": {
+      "vi": "USD/VND",
+      "en": "USD/VND"
+     },
+     "value": {
+      "vi": "25.706",
+      "en": "25,706"
+     },
+     "change": {
+      "vi": "—",
+      "en": "—"
+     },
+     "note": {
+      "vi": "Tỷ giá trung tâm NHNN 31/12; nghỉ Tết Dương lịch",
+      "en": "SBV central rate, 31 Dec; New Year holiday"
+     }
+    }
+   ]
+  }
+ ],
+ "note": {
+  "vi": "Ngày 1/1/2027 các thị trường chứng khoán lớn ở Mỹ, châu Âu, Nhật Bản, Hồng Kông và Trung Quốc đại lục đều nghỉ lễ nên bảng giữ mức chốt phiên gần nhất. Mỹ và Israel không kích Iran tối 1/1 (giờ New York), sau khi thị trường đóng cửa; phản ứng giá sẽ xuất hiện từ phiên 4/1. Nguồn: như bảng ngày 31/12 (Yahoo Finance, AP, Reuters, NHNN).",
+  "en": "On 1 January 2027 the major stock markets in the US, Europe, Japan, Hong Kong and mainland China were closed, so the table keeps the latest closes. The US and Israel struck Iran on the evening of 1 January (New York time), after markets had shut; prices will react from the 4 January session. Sources: as for the 31 December table (Yahoo Finance, AP, Reuters, SBV)."
+ }
+}

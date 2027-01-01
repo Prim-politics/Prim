@@ -1,0 +1,23 @@
+type: article
+publish_at: '2027-01-02T06:00:00Z'
+edition: '2027-01-02'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 4
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Biểu đồ cột: xuất khẩu Hàn Quốc tháng 12/2026 đạt 141,3 tỷ USD, chip 74,45 tỷ USD'
+  en: 'Bar chart: South Korea''s December 2026 exports of $141.3bn, chips $74.45bn'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Bộ Thương mại Hàn Quốc qua Korea Times, JoongAng Daily.'
+  en: 'Graphic: Prim. Data: Korea''s trade ministry via Korea Times, JoongAng Daily.'
+sources:
+- title: 'Korea Times: Korea''s monthly exports hit $141.3 bil. in Dec. on record chip sales'
+  url: https://www.koreatimes.co.kr/economy/20270101/koreas-monthly-exports-hit-1413-bil-in-dec-on-record-chip-sales
+- title: 'Korea JoongAng Daily: Chip boom drives Korea exports to record $141.3 billion'
+  url: https://www.koreajoongangdaily.com/business/chip-boom-drives-korea-exports-to-record-1413-billion-in-december/13049874
+- title: 'Seoul Economic Daily: Korea''s 2026 exports hit record $1.19 trillion'
+  url: https://en.sedaily.com/economy/2027/01/01/koreas-2026-exports-hit-record-119-trillion-on-chip-boom

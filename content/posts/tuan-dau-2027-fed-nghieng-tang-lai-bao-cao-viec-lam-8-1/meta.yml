@@ -1,0 +1,23 @@
+type: article
+publish_at: '2027-01-02T06:00:00Z'
+edition: '2027-01-02'
+hold: false
+pick: false
+analysis: false
+category: market
+rank: 6
+read_minutes: 3
+image: graphic-{lang}.svg
+image_alt:
+  vi: Lịch dữ liệu kinh tế tuần 4–8/1/2027
+  en: Economic data calendar for 4–8 January 2027
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: FX Leaders.'
+  en: 'Graphic: Prim. Data: FX Leaders.'
+sources:
+- title: 'FX Leaders: Week ahead, US jobs report, ISM and eurozone inflation open 2027'
+  url: https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/
+- title: 'investingLive: Fed has room for two rate hikes in 2027, GSAM says'
+  url: https://investinglive.com/central-banks/fed-has-room-for-two-rate-hikes-in-2027-goldman-sachs-asset-management-says/
+- title: 'FXEmpire: Interest rate forecast 2027, two Fed hikes could lift the dollar'
+  url: https://www.fxempire.com/forecasts/article/interest-rate-forecast-2027-two-fed-hikes-could-lift-the-us-dollar-1657249

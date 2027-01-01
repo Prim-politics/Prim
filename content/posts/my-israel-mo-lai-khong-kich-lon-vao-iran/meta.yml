@@ -1,0 +1,32 @@
+type: article
+publish_at: '2027-01-02T06:00:00Z'
+edition: '2027-01-02'
+hold: false
+pick: true
+analysis: false
+category: geo
+rank: 1
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: Dòng thời gian các mốc của cuộc chiến Iran đến đợt không kích tối 1/1
+  en: Timeline of the Iran war up to the strikes on the evening of 1 January
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: AP, Axios, Times of Israel.'
+  en: 'Graphic: Prim. Data: AP, Axios, Times of Israel.'
+low_reliability:
+  vi: Mục tiêu ám sát một lãnh đạo cấp cao ở Mashhad và tin Iran phóng tên lửa về phía Israel chỉ dựa trên nguồn giấu tên hoặc truyền thông Iran; Lầu Năm Góc và IDF chưa công bố chi tiết khi Prim viết bài.
+  en: The reported assassination target in Mashhad and Iran's missile launches towards Israel rest on unnamed sources or Iranian media; the Pentagon and the IDF had not given details when Prim went to press.
+sources:
+- title: 'Boston Globe (AP): Iranian state media reports explosions in Tehran and Mashhad'
+  url: https://www.bostonglobe.com/2027/01/01/world/iran-strikes-explosions/
+- title: 'The New Arab: US, Israel resume large-scale strikes against Iran'
+  url: https://www.newarab.com/news/us-israel-resume-large-scale-strikes-against-iran
+- title: 'Times of Israel: Israel and US reportedly conducting joint strikes in Iran'
+  url: https://www.timesofisrael.com/liveblog_entry/israel-and-us-reportedly-conducting-joint-strikes-against-multiple-targets-in-iran/
+- title: 'Türkiye Today: US launches new airstrikes on Iran'
+  url: https://www.turkiyetoday.com/region/us-launches-new-airstrikes-on-iran-as-explosions-rock-tehran-mashhad-and-other-cities-3235704
+- title: 'Jerusalem Post: Trump says new Iran strikes are not imminent'
+  url: https://www.jpost.com/international/article-920024
+- title: 'Just the News: Trump launches airstrikes on Iran over New Year''s Day'
+  url: https://justthenews.com/world/middle-east/trump-launches-airstrikes-iran-over-new-years-day

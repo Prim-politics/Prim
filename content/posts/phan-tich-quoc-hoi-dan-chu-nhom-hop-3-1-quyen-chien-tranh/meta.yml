@@ -1,0 +1,28 @@
+type: article
+publish_at: '2027-01-02T06:00:00Z'
+edition: '2027-01-02'
+hold: false
+pick: false
+analysis: true
+category: geo
+rank: 3
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu Quốc hội khóa 120: Hạ viện 260/435, Thượng viện 56/100'
+  en: 'Cards on the 120th Congress: House 260/435, Senate 56/100'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: Around Prague, Marketplace.'
+  en: 'Graphic: Prim. Data: Around Prague, Marketplace.'
+low_reliability:
+  vi: Số ghế 260/435 và 56/100, số nghị sĩ mới và kết quả thăm dò Washington Post lấy từ một nguồn tổng hợp; Prim chưa đối chiếu được với nguồn gốc.
+  en: The 260/435 and 56/100 seat counts, the freshman numbers and the Washington Post poll come from a single aggregator; Prim could not check them against the originals.
+sources:
+- title: 'Marketplace: How Congress'' 2027 priorities will shift in the wake of the Cuba attack'
+  url: https://www.marketplace.org/story/2027/01/01/with-cuba-attack-congress-2027-priorities-shift
+- title: 'Around Prague: When do Democrats take over Congress?'
+  url: https://aroundprague.cz/en/news/us/when-do-democrats-take-over-congress-sunday-and-what-they-plan-first
+- title: 'The Company Chronicle: Trump''s Cuba letter starts a war powers clock'
+  url: https://thecompanychronicle.com/story/trump-cuba-war-powers-letter-december-30-2026
+- title: 'The New Arab: US, Israel resume large-scale strikes against Iran'
+  url: https://www.newarab.com/news/us-israel-resume-large-scale-strikes-against-iran

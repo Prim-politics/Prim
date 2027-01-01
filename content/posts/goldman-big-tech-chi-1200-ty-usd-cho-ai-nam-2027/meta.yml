@@ -1,0 +1,15 @@
+type: brief
+publish_at: '2027-01-02T06:00:00Z'
+edition: '2027-01-02'
+hold: false
+pick: false
+analysis: false
+category: tech
+rank: 9
+read_minutes: 1
+low_reliability:
+  vi: Các dự báo được dẫn qua một bài tổng hợp của Al Jazeera; Prim chưa đọc được báo cáo gốc.
+  en: The forecasts are cited via an Al Jazeera round-up; Prim has not seen the original reports.
+sources:
+- title: 'Al Jazeera: AI in 2027, what experts and investment banks predict'
+  url: https://www.aljazeera.com/news/2026/12/31/ai-in-2027-what-experts-and-investment-banks-predict

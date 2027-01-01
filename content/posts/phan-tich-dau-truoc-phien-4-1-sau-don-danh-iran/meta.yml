@@ -1,0 +1,30 @@
+type: article
+publish_at: '2027-01-02T06:00:00Z'
+edition: '2027-01-02'
+hold: false
+pick: true
+analysis: true
+category: market
+rank: 2
+read_minutes: 5
+image: graphic-{lang}.svg
+image_alt:
+  vi: 'Thẻ số liệu: Brent 90,33, WTI 80,87, dự báo Brent 2027 82,33, xăng Mỹ 3,338, diesel 4,877'
+  en: 'Cards: Brent 90.33, WTI 80.87, 2027 Brent forecast 82.33, US gasoline 3.338, diesel 4.877'
+image_credit:
+  vi: 'Đồ họa: Prim. Số liệu: ICE/NYMEX qua Reuters, thăm dò Reuters, AAA.'
+  en: 'Graphic: Prim. Data: ICE/NYMEX via Reuters, Reuters poll, AAA.'
+low_reliability:
+  vi: Tuyên bố của hải quân Iran về bốn tàu dầu trúng thủy lôi chưa được xác nhận độc lập; CENTCOM từng bác bỏ các tuyên bố tương tự. Giá AAA lấy qua một nguồn thứ cấp.
+  en: Iran's navy claim that four tankers hit mines has not been independently confirmed; CENTCOM has denied similar claims before. AAA prices come via a secondary source.
+sources:
+- title: 'Global Banking & Finance (Reuters poll): Oil prices seen easing in 2027'
+  url: https://www.globalbankingandfinance.com/oil-prices-seen-easing-2027-supply-set-grow-reuters-poll/
+- title: 'VuFine: Oil price today, 1 January 2027'
+  url: https://vufine.com/oil-price-today-january-1-2027/
+- title: 'Motoring Chronicle (AAA): Diesel starts 2027 up $1.31 on the year'
+  url: https://motoringchronicle.com/diesel-starts-2027-up-1-31-on-the-year-with-every-state-paying-more/
+- title: 'Boston Globe (AP): Explosions in Tehran and Mashhad'
+  url: https://www.bostonglobe.com/2027/01/01/world/iran-strikes-explosions/
+- title: 'The New Arab: US, Israel resume large-scale strikes against Iran'
+  url: https://www.newarab.com/news/us-israel-resume-large-scale-strikes-against-iran
