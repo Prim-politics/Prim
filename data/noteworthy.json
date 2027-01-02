@@ -1,13 +1,5 @@
 [
   {
-    "slug": "coinbase-bi-khai-thac-loi-nap-tien-80-86-trieu-usd",
-    "added": "2026-12-26"
-  },
-  {
-    "slug": "phan-lan-ban-ha-ten-lua-hanh-trinh-nga-kh-101",
-    "added": "2026-12-26"
-  },
-  {
     "slug": "nvidia-141-83-luat-chip-han-chot-1-1",
     "added": "2026-12-27"
   },
@@ -54,5 +46,13 @@
   {
     "slug": "phan-tich-iran-cuba-hai-mat-tran-truoc-ngay-quoc-hoi-moi-3-1",
     "added": "2027-01-01"
+  },
+  {
+    "slug": "my-israel-mo-lai-khong-kich-lon-vao-iran",
+    "added": "2027-01-02"
+  },
+  {
+    "slug": "phan-tich-dau-truoc-phien-4-1-sau-don-danh-iran",
+    "added": "2027-01-02"
   }
 ]
